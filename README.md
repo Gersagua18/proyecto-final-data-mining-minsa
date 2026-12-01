@@ -25,6 +25,7 @@ El corte es **mayo de 2026**. Los seis meses de junio–noviembre de 2026 consti
 | Fase_05_Evaluacion | Prueba 2025, contraste parcial 2026, criterios e iteraciones propuestas. |
 | Fase_06_Despliegue | Consulta local, modelos reajustados, manual, informe final y sustentación. |
 
+- [Explicación de la fase 4 y cómo ejecutar el modelo](Fase_04_Modelado/explicacion/README.md)
 - [Informe de fase 6](Fase_06_Despliegue/Informe_Fase_06_Despliegue_MINSA.pdf)
 - [Informe final del proyecto](Fase_06_Despliegue/Informe_Final_Proyecto_MINSA.pdf)
 - [Manual de uso y actualización](Fase_06_Despliegue/Manual_Uso_y_Actualizacion_MINSA.pdf)

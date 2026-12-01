@@ -378,6 +378,10 @@ Programas principales por fase:
 | 5 | `evaluar.py`, `revisar_criterios.py`, `graficar_evaluacion.py`, `verificar_evaluacion.py`. |
 | 6 | `generar_demostracion.py`, `generar_tablero.py`, `verificar_despliegue.py`; aplicación HTML/CSS/JS. |
 
+### Guía didáctica de fase 4 — 01/12/2026
+
+El usuario pidió una carpeta `explicacion` dentro de fase 4, con MD o TXT que explique qué es la fase, qué es y hace el modelo, cómo funciona y cómo correrlo. Se agregó [Fase_04_Modelado/explicacion/README.md](Fase_04_Modelado/explicacion/README.md) y la misma explicación en `EXPLICACION_FASE_4.txt`. Incluye inicio por `Consultar_modelo.cmd`, interpretación de ETS/SARIMA/REF_12, ejemplo Moquegua, instalación en otro equipo, consulta guardada frente a reproducción, repetición del entrenamiento en carpeta nueva y diferencia con el tablero de fase 6. Es documentación complementaria; se conservan los modelos, configuración, parámetros y resultados del experimento.
+
 ## 18. GitHub, autorización y colaboración
 
 El usuario pidió poner el proyecto en GitHub y confirmó el nombre **`proyecto-final-data-mining-minsa`** y visibilidad **privada**, porque lo compartirá con otra persona. La cuenta autenticada y propietaria es **Gersagua18**; remoto `https://github.com/Gersagua18/proyecto-final-data-mining-minsa.git`, rama `main`.

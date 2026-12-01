@@ -473,5 +473,15 @@
     "archivo": "resultados/verificacion_tecnica.json",
     "bytes": 1452,
     "sha256": "8ee56d90d7dcfa88bd1e0b81da45b8b107dbd6e32fe0b6fbb1d16c63db9d090d"
+  },
+  {
+    "archivo": "explicacion/EXPLICACION_FASE_4.txt",
+    "bytes": 21208,
+    "sha256": "19040cb098efc9570e5c7c166540eca5a8c45244cf64ce9a844896c64ed11024"
+  },
+  {
+    "archivo": "explicacion/README.md",
+    "bytes": 21208,
+    "sha256": "19040cb098efc9570e5c7c166540eca5a8c45244cf64ce9a844896c64ed11024"
   }
 ]
