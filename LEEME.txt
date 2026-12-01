@@ -1,0 +1,23 @@
+PROYECTO FINAL DATA MINING — CNV / MINSA
+
+Las seis fases de CRISP-DM están desarrolladas en alcance académico.
+
+PARA CONSULTAR EL RESULTADO
+Abra Abrir_proyecto.cmd o Fase_06_Despliegue/Abrir_tablero.cmd.
+No requiere servidor ni conexión web. El corte es mayo de 2026 y la demostración junio–noviembre de 2026 es histórica, sin observados de ese horizonte.
+
+INFORMES PRINCIPALES
+Fase_06_Despliegue/Informe_Fase_06_Despliegue_MINSA.pdf
+Fase_06_Despliegue/Informe_Final_Proyecto_MINSA.pdf
+Fase_06_Despliegue/Manual_Uso_y_Actualizacion_MINSA.pdf
+Fase_06_Despliegue/Sustentacion_Proyecto_MINSA.pdf y .pptx
+Los Word son editables y MD/TXT conservan contexto.
+
+MODELO Y PRUEBAS
+Fase_04_Modelado conserva modelos entrenados y consulta de evaluación; Fase_05_Evaluacion contiene las pruebas. Fase_06_Despliegue guarda los 26 modelos reajustados de demostración y sus156pronósticos. .venv_modelo permite reproducir en esta computadora; para otra instale requirements de fase4 en un entorno nuevo.
+
+En 2025 el WAPE conjunto territorial fue4,22%vs6,07% de referencia; seis territorios empeoraron. El contraste nacional2026 fue desfavorable1,77%vs1,01%. La entrega no acredita utilidad institucional.
+
+Los informes de fases1–5 y los originales permanecen en sus carpetas. El cronograma XML/PDF está en Fase_01_Comprension_Negocio/cronograma, conservando04/11–04/12/2026. Para Project abra el XML como proyecto nuevo y guarde como .mpp si lo necesita.
+
+Consulte CONTEXTO_PROYECTO.md para decisiones y continuidad. No elimine la fuente ni sustituya versiones de demostración sin registrar un corte nuevo.

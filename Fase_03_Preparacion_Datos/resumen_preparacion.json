@@ -1,0 +1,1285 @@
+{
+  "fecha": "2026-11-30",
+  "fuente": "DATOS_ABIERTOS_CNV_31052026.CSV",
+  "sha256": "9872da47c0b39e086176ef88cb0b283594f206033f0f8c5f1a82a72aa159705a",
+  "registros": 5065065,
+  "campos_originales": 22,
+  "campos_seleccionados": 3,
+  "reglas_limpieza": [
+    {
+      "regla": "L01",
+      "proceso": "Lectura estructural",
+      "accion": "Interpretar separadores adicionales en ocupación para recuperar la estructura de 22 campos",
+      "afectados": 402,
+      "unidad": "líneas",
+      "registros_eliminados": 0
+    },
+    {
+      "regla": "L02",
+      "proceso": "Espacios de campos seleccionados",
+      "accion": "Eliminar espacios laterales solo en año, mes y domicilio antes de validar",
+      "afectados": 0,
+      "unidad": "celdas",
+      "registros_eliminados": 0
+    },
+    {
+      "regla": "L03",
+      "proceso": "Año y mes",
+      "accion": "Comprobar formato y rango dentro del corte; no corregir por suposición",
+      "afectados": 0,
+      "unidad": "valores inválidos",
+      "registros_eliminados": 0
+    },
+    {
+      "regla": "L04",
+      "proceso": "Domicilio desconocido",
+      "accion": "Conservar aparte, sin imputar ni redistribuir",
+      "afectados": 9181,
+      "unidad": "registros",
+      "registros_eliminados": 0
+    },
+    {
+      "regla": "L05",
+      "proceso": "Atributos clínicos y duplicación",
+      "accion": "No filtrar nacimientos por peso, talla, edad o coincidencia de atributos",
+      "afectados": 0,
+      "unidad": "registros eliminados",
+      "registros_eliminados": 0
+    }
+  ],
+  "estructura_reconstruida": 402,
+  "espacios_campos_seleccionados": 0,
+  "registros_excluidos": 0,
+  "imputaciones": 0,
+  "deduplicaciones": 0,
+  "conocidos": 5055884,
+  "desconocidos": 9181,
+  "filas_panel": 3425,
+  "filas_nacional": 137,
+  "filas_desconocidos": 137,
+  "meses": 137,
+  "campos_preparados": [
+    "id_serie",
+    "departamento",
+    "fecha_mes",
+    "anio",
+    "mes",
+    "nacidos_vivos"
+  ],
+  "volumen": [
+    {
+      "etapa": "Fuente original",
+      "filas": 5065065,
+      "columnas": 22,
+      "nacimientos_representados": 5065065,
+      "unidad": "registro individual"
+    },
+    {
+      "etapa": "Después de seleccionar",
+      "filas": 5065065,
+      "columnas": 3,
+      "nacimientos_representados": 5065065,
+      "unidad": "registro seleccionado durante lectura"
+    },
+    {
+      "etapa": "Después de limpiar",
+      "filas": 5065065,
+      "columnas": 3,
+      "nacimientos_representados": 5065065,
+      "unidad": "registro seleccionado durante lectura"
+    },
+    {
+      "etapa": "Panel departamental",
+      "filas": 3425,
+      "columnas": 6,
+      "nacimientos_representados": 5055884,
+      "unidad": "territorio-mes"
+    },
+    {
+      "etapa": "Domicilio desconocido",
+      "filas": 137,
+      "columnas": 6,
+      "nacimientos_representados": 9181,
+      "unidad": "mes de domicilio desconocido"
+    },
+    {
+      "etapa": "Serie nacional",
+      "filas": 137,
+      "columnas": 6,
+      "nacimientos_representados": 5065065,
+      "unidad": "mes nacional; no sumar al panel"
+    }
+  ],
+  "ventanas": [
+    {
+      "codigo": "V2024_S1",
+      "uso": "validacion",
+      "origen": "2023-12",
+      "primer_objetivo": "2024-01",
+      "ultimo_objetivo": "2024-06",
+      "horizonte": 6,
+      "meses_historia": 108,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "V2024_S2",
+      "uso": "validacion",
+      "origen": "2024-06",
+      "primer_objetivo": "2024-07",
+      "ultimo_objetivo": "2024-12",
+      "horizonte": 6,
+      "meses_historia": 114,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "T2025_S1",
+      "uso": "prueba",
+      "origen": "2024-12",
+      "primer_objetivo": "2025-01",
+      "ultimo_objetivo": "2025-06",
+      "horizonte": 6,
+      "meses_historia": 120,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "T2025_S2",
+      "uso": "prueba",
+      "origen": "2025-06",
+      "primer_objetivo": "2025-07",
+      "ultimo_objetivo": "2025-12",
+      "horizonte": 6,
+      "meses_historia": 126,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "C2026_PARCIAL",
+      "uso": "contraste",
+      "origen": "2025-12",
+      "primer_objetivo": "2026-01",
+      "ultimo_objetivo": "2026-05",
+      "horizonte": 5,
+      "meses_historia": 132,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "DEMO2026",
+      "uso": "demostracion",
+      "origen": "2026-05",
+      "primer_objetivo": "2026-06",
+      "ultimo_objetivo": "2026-11",
+      "horizonte": 6,
+      "meses_historia": 137,
+      "objetivos_disponibles": false
+    }
+  ],
+  "conciliacion": [
+    {
+      "periodo": "2015-01",
+      "original": 32402,
+      "panel_departamental": 32342,
+      "domicilio_desconocido": 60,
+      "reconstruido": 32402,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-02",
+      "original": 30354,
+      "panel_departamental": 30291,
+      "domicilio_desconocido": 63,
+      "reconstruido": 30354,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-03",
+      "original": 34445,
+      "panel_departamental": 34371,
+      "domicilio_desconocido": 74,
+      "reconstruido": 34445,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-04",
+      "original": 33104,
+      "panel_departamental": 33040,
+      "domicilio_desconocido": 64,
+      "reconstruido": 33104,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-05",
+      "original": 34286,
+      "panel_departamental": 34225,
+      "domicilio_desconocido": 61,
+      "reconstruido": 34286,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-06",
+      "original": 33947,
+      "panel_departamental": 33895,
+      "domicilio_desconocido": 52,
+      "reconstruido": 33947,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-07",
+      "original": 35268,
+      "panel_departamental": 35196,
+      "domicilio_desconocido": 72,
+      "reconstruido": 35268,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-08",
+      "original": 35468,
+      "panel_departamental": 35403,
+      "domicilio_desconocido": 65,
+      "reconstruido": 35468,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-09",
+      "original": 37999,
+      "panel_departamental": 37933,
+      "domicilio_desconocido": 66,
+      "reconstruido": 37999,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-10",
+      "original": 37305,
+      "panel_departamental": 37248,
+      "domicilio_desconocido": 57,
+      "reconstruido": 37305,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-11",
+      "original": 36007,
+      "panel_departamental": 35939,
+      "domicilio_desconocido": 68,
+      "reconstruido": 36007,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2015-12",
+      "original": 36829,
+      "panel_departamental": 36769,
+      "domicilio_desconocido": 60,
+      "reconstruido": 36829,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-01",
+      "original": 38690,
+      "panel_departamental": 38629,
+      "domicilio_desconocido": 61,
+      "reconstruido": 38690,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-02",
+      "original": 37996,
+      "panel_departamental": 37939,
+      "domicilio_desconocido": 57,
+      "reconstruido": 37996,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-03",
+      "original": 39695,
+      "panel_departamental": 39631,
+      "domicilio_desconocido": 64,
+      "reconstruido": 39695,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-04",
+      "original": 39448,
+      "panel_departamental": 39375,
+      "domicilio_desconocido": 73,
+      "reconstruido": 39448,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-05",
+      "original": 38620,
+      "panel_departamental": 38545,
+      "domicilio_desconocido": 75,
+      "reconstruido": 38620,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-06",
+      "original": 37976,
+      "panel_departamental": 37910,
+      "domicilio_desconocido": 66,
+      "reconstruido": 37976,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-07",
+      "original": 38850,
+      "panel_departamental": 38783,
+      "domicilio_desconocido": 67,
+      "reconstruido": 38850,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-08",
+      "original": 38560,
+      "panel_departamental": 38489,
+      "domicilio_desconocido": 71,
+      "reconstruido": 38560,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-09",
+      "original": 39136,
+      "panel_departamental": 39066,
+      "domicilio_desconocido": 70,
+      "reconstruido": 39136,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-10",
+      "original": 37267,
+      "panel_departamental": 37193,
+      "domicilio_desconocido": 74,
+      "reconstruido": 37267,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-11",
+      "original": 35709,
+      "panel_departamental": 35645,
+      "domicilio_desconocido": 64,
+      "reconstruido": 35709,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2016-12",
+      "original": 37791,
+      "panel_departamental": 37720,
+      "domicilio_desconocido": 71,
+      "reconstruido": 37791,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-01",
+      "original": 40340,
+      "panel_departamental": 40287,
+      "domicilio_desconocido": 53,
+      "reconstruido": 40340,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-02",
+      "original": 38611,
+      "panel_departamental": 38561,
+      "domicilio_desconocido": 50,
+      "reconstruido": 38611,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-03",
+      "original": 43403,
+      "panel_departamental": 43353,
+      "domicilio_desconocido": 50,
+      "reconstruido": 43403,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-04",
+      "original": 41059,
+      "panel_departamental": 40995,
+      "domicilio_desconocido": 64,
+      "reconstruido": 41059,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-05",
+      "original": 41634,
+      "panel_departamental": 41567,
+      "domicilio_desconocido": 67,
+      "reconstruido": 41634,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-06",
+      "original": 39810,
+      "panel_departamental": 39751,
+      "domicilio_desconocido": 59,
+      "reconstruido": 39810,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-07",
+      "original": 40236,
+      "panel_departamental": 40171,
+      "domicilio_desconocido": 65,
+      "reconstruido": 40236,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-08",
+      "original": 39799,
+      "panel_departamental": 39726,
+      "domicilio_desconocido": 73,
+      "reconstruido": 39799,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-09",
+      "original": 40194,
+      "panel_departamental": 40129,
+      "domicilio_desconocido": 65,
+      "reconstruido": 40194,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-10",
+      "original": 39329,
+      "panel_departamental": 39273,
+      "domicilio_desconocido": 56,
+      "reconstruido": 39329,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-11",
+      "original": 37446,
+      "panel_departamental": 37389,
+      "domicilio_desconocido": 57,
+      "reconstruido": 37446,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2017-12",
+      "original": 38627,
+      "panel_departamental": 38560,
+      "domicilio_desconocido": 67,
+      "reconstruido": 38627,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-01",
+      "original": 41902,
+      "panel_departamental": 41819,
+      "domicilio_desconocido": 83,
+      "reconstruido": 41902,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-02",
+      "original": 39760,
+      "panel_departamental": 39684,
+      "domicilio_desconocido": 76,
+      "reconstruido": 39760,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-03",
+      "original": 44521,
+      "panel_departamental": 44435,
+      "domicilio_desconocido": 86,
+      "reconstruido": 44521,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-04",
+      "original": 42373,
+      "panel_departamental": 42291,
+      "domicilio_desconocido": 82,
+      "reconstruido": 42373,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-05",
+      "original": 42842,
+      "panel_departamental": 42747,
+      "domicilio_desconocido": 95,
+      "reconstruido": 42842,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-06",
+      "original": 40541,
+      "panel_departamental": 40455,
+      "domicilio_desconocido": 86,
+      "reconstruido": 40541,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-07",
+      "original": 41606,
+      "panel_departamental": 41508,
+      "domicilio_desconocido": 98,
+      "reconstruido": 41606,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-08",
+      "original": 40996,
+      "panel_departamental": 40898,
+      "domicilio_desconocido": 98,
+      "reconstruido": 40996,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-09",
+      "original": 41772,
+      "panel_departamental": 41646,
+      "domicilio_desconocido": 126,
+      "reconstruido": 41772,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-10",
+      "original": 40601,
+      "panel_departamental": 40484,
+      "domicilio_desconocido": 117,
+      "reconstruido": 40601,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-11",
+      "original": 36948,
+      "panel_departamental": 36862,
+      "domicilio_desconocido": 86,
+      "reconstruido": 36948,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2018-12",
+      "original": 40173,
+      "panel_departamental": 40101,
+      "domicilio_desconocido": 72,
+      "reconstruido": 40173,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-01",
+      "original": 42088,
+      "panel_departamental": 41996,
+      "domicilio_desconocido": 92,
+      "reconstruido": 42088,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-02",
+      "original": 38991,
+      "panel_departamental": 38909,
+      "domicilio_desconocido": 82,
+      "reconstruido": 38991,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-03",
+      "original": 43632,
+      "panel_departamental": 43547,
+      "domicilio_desconocido": 85,
+      "reconstruido": 43632,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-04",
+      "original": 41256,
+      "panel_departamental": 41165,
+      "domicilio_desconocido": 91,
+      "reconstruido": 41256,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-05",
+      "original": 42238,
+      "panel_departamental": 42158,
+      "domicilio_desconocido": 80,
+      "reconstruido": 42238,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-06",
+      "original": 39856,
+      "panel_departamental": 39784,
+      "domicilio_desconocido": 72,
+      "reconstruido": 39856,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-07",
+      "original": 40294,
+      "panel_departamental": 40205,
+      "domicilio_desconocido": 89,
+      "reconstruido": 40294,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-08",
+      "original": 39729,
+      "panel_departamental": 39642,
+      "domicilio_desconocido": 87,
+      "reconstruido": 39729,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-09",
+      "original": 41109,
+      "panel_departamental": 41026,
+      "domicilio_desconocido": 83,
+      "reconstruido": 41109,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-10",
+      "original": 39382,
+      "panel_departamental": 39308,
+      "domicilio_desconocido": 74,
+      "reconstruido": 39382,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-11",
+      "original": 37143,
+      "panel_departamental": 37071,
+      "domicilio_desconocido": 72,
+      "reconstruido": 37143,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2019-12",
+      "original": 39553,
+      "panel_departamental": 39475,
+      "domicilio_desconocido": 78,
+      "reconstruido": 39553,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-01",
+      "original": 42129,
+      "panel_departamental": 42014,
+      "domicilio_desconocido": 115,
+      "reconstruido": 42129,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-02",
+      "original": 40514,
+      "panel_departamental": 40439,
+      "domicilio_desconocido": 75,
+      "reconstruido": 40514,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-03",
+      "original": 41192,
+      "panel_departamental": 41094,
+      "domicilio_desconocido": 98,
+      "reconstruido": 41192,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-04",
+      "original": 38354,
+      "panel_departamental": 38271,
+      "domicilio_desconocido": 83,
+      "reconstruido": 38354,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-05",
+      "original": 38476,
+      "panel_departamental": 38374,
+      "domicilio_desconocido": 102,
+      "reconstruido": 38476,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-06",
+      "original": 36404,
+      "panel_departamental": 36321,
+      "domicilio_desconocido": 83,
+      "reconstruido": 36404,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-07",
+      "original": 37736,
+      "panel_departamental": 37655,
+      "domicilio_desconocido": 81,
+      "reconstruido": 37736,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-08",
+      "original": 37045,
+      "panel_departamental": 36967,
+      "domicilio_desconocido": 78,
+      "reconstruido": 37045,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-09",
+      "original": 38511,
+      "panel_departamental": 38442,
+      "domicilio_desconocido": 69,
+      "reconstruido": 38511,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-10",
+      "original": 39063,
+      "panel_departamental": 38988,
+      "domicilio_desconocido": 75,
+      "reconstruido": 39063,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-11",
+      "original": 38248,
+      "panel_departamental": 38170,
+      "domicilio_desconocido": 78,
+      "reconstruido": 38248,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2020-12",
+      "original": 34082,
+      "panel_departamental": 34026,
+      "domicilio_desconocido": 56,
+      "reconstruido": 34082,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-01",
+      "original": 33851,
+      "panel_departamental": 33797,
+      "domicilio_desconocido": 54,
+      "reconstruido": 33851,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-02",
+      "original": 33199,
+      "panel_departamental": 33157,
+      "domicilio_desconocido": 42,
+      "reconstruido": 33199,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-03",
+      "original": 38475,
+      "panel_departamental": 38427,
+      "domicilio_desconocido": 48,
+      "reconstruido": 38475,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-04",
+      "original": 38941,
+      "panel_departamental": 38895,
+      "domicilio_desconocido": 46,
+      "reconstruido": 38941,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-05",
+      "original": 39993,
+      "panel_departamental": 39944,
+      "domicilio_desconocido": 49,
+      "reconstruido": 39993,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-06",
+      "original": 39450,
+      "panel_departamental": 39410,
+      "domicilio_desconocido": 40,
+      "reconstruido": 39450,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-07",
+      "original": 40709,
+      "panel_departamental": 40669,
+      "domicilio_desconocido": 40,
+      "reconstruido": 40709,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-08",
+      "original": 40202,
+      "panel_departamental": 40132,
+      "domicilio_desconocido": 70,
+      "reconstruido": 40202,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-09",
+      "original": 41597,
+      "panel_departamental": 41548,
+      "domicilio_desconocido": 49,
+      "reconstruido": 41597,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-10",
+      "original": 38636,
+      "panel_departamental": 38585,
+      "domicilio_desconocido": 51,
+      "reconstruido": 38636,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-11",
+      "original": 38020,
+      "panel_departamental": 37982,
+      "domicilio_desconocido": 38,
+      "reconstruido": 38020,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2021-12",
+      "original": 39585,
+      "panel_departamental": 39515,
+      "domicilio_desconocido": 70,
+      "reconstruido": 39585,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-01",
+      "original": 41362,
+      "panel_departamental": 41311,
+      "domicilio_desconocido": 51,
+      "reconstruido": 41362,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-02",
+      "original": 38934,
+      "panel_departamental": 38880,
+      "domicilio_desconocido": 54,
+      "reconstruido": 38934,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-03",
+      "original": 43852,
+      "panel_departamental": 43803,
+      "domicilio_desconocido": 49,
+      "reconstruido": 43852,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-04",
+      "original": 40873,
+      "panel_departamental": 40824,
+      "domicilio_desconocido": 49,
+      "reconstruido": 40873,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-05",
+      "original": 40962,
+      "panel_departamental": 40916,
+      "domicilio_desconocido": 46,
+      "reconstruido": 40962,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-06",
+      "original": 38821,
+      "panel_departamental": 38780,
+      "domicilio_desconocido": 41,
+      "reconstruido": 38821,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-07",
+      "original": 39299,
+      "panel_departamental": 39251,
+      "domicilio_desconocido": 48,
+      "reconstruido": 39299,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-08",
+      "original": 39139,
+      "panel_departamental": 39097,
+      "domicilio_desconocido": 42,
+      "reconstruido": 39139,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-09",
+      "original": 37883,
+      "panel_departamental": 37842,
+      "domicilio_desconocido": 41,
+      "reconstruido": 37883,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-10",
+      "original": 36159,
+      "panel_departamental": 36129,
+      "domicilio_desconocido": 30,
+      "reconstruido": 36159,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-11",
+      "original": 33921,
+      "panel_departamental": 33883,
+      "domicilio_desconocido": 38,
+      "reconstruido": 33921,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2022-12",
+      "original": 34841,
+      "panel_departamental": 34802,
+      "domicilio_desconocido": 39,
+      "reconstruido": 34841,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-01",
+      "original": 36289,
+      "panel_departamental": 36251,
+      "domicilio_desconocido": 38,
+      "reconstruido": 36289,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-02",
+      "original": 33155,
+      "panel_departamental": 33120,
+      "domicilio_desconocido": 35,
+      "reconstruido": 33155,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-03",
+      "original": 37304,
+      "panel_departamental": 37259,
+      "domicilio_desconocido": 45,
+      "reconstruido": 37304,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-04",
+      "original": 34150,
+      "panel_departamental": 34112,
+      "domicilio_desconocido": 38,
+      "reconstruido": 34150,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-05",
+      "original": 35362,
+      "panel_departamental": 35311,
+      "domicilio_desconocido": 51,
+      "reconstruido": 35362,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-06",
+      "original": 33984,
+      "panel_departamental": 33947,
+      "domicilio_desconocido": 37,
+      "reconstruido": 33984,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-07",
+      "original": 34384,
+      "panel_departamental": 34323,
+      "domicilio_desconocido": 61,
+      "reconstruido": 34384,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-08",
+      "original": 33526,
+      "panel_departamental": 33473,
+      "domicilio_desconocido": 53,
+      "reconstruido": 33526,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-09",
+      "original": 34584,
+      "panel_departamental": 34535,
+      "domicilio_desconocido": 49,
+      "reconstruido": 34584,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-10",
+      "original": 33767,
+      "panel_departamental": 33719,
+      "domicilio_desconocido": 48,
+      "reconstruido": 33767,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-11",
+      "original": 32132,
+      "panel_departamental": 32086,
+      "domicilio_desconocido": 46,
+      "reconstruido": 32132,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2023-12",
+      "original": 31858,
+      "panel_departamental": 31807,
+      "domicilio_desconocido": 51,
+      "reconstruido": 31858,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-01",
+      "original": 33272,
+      "panel_departamental": 33223,
+      "domicilio_desconocido": 49,
+      "reconstruido": 33272,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-02",
+      "original": 32224,
+      "panel_departamental": 32168,
+      "domicilio_desconocido": 56,
+      "reconstruido": 32224,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-03",
+      "original": 35614,
+      "panel_departamental": 35562,
+      "domicilio_desconocido": 52,
+      "reconstruido": 35614,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-04",
+      "original": 34009,
+      "panel_departamental": 33943,
+      "domicilio_desconocido": 66,
+      "reconstruido": 34009,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-05",
+      "original": 33998,
+      "panel_departamental": 33935,
+      "domicilio_desconocido": 63,
+      "reconstruido": 33998,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-06",
+      "original": 32032,
+      "panel_departamental": 31969,
+      "domicilio_desconocido": 63,
+      "reconstruido": 32032,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-07",
+      "original": 33079,
+      "panel_departamental": 33019,
+      "domicilio_desconocido": 60,
+      "reconstruido": 33079,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-08",
+      "original": 32602,
+      "panel_departamental": 32537,
+      "domicilio_desconocido": 65,
+      "reconstruido": 32602,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-09",
+      "original": 32483,
+      "panel_departamental": 32399,
+      "domicilio_desconocido": 84,
+      "reconstruido": 32483,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-10",
+      "original": 31154,
+      "panel_departamental": 31083,
+      "domicilio_desconocido": 71,
+      "reconstruido": 31154,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-11",
+      "original": 29235,
+      "panel_departamental": 29170,
+      "domicilio_desconocido": 65,
+      "reconstruido": 29235,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2024-12",
+      "original": 30390,
+      "panel_departamental": 30332,
+      "domicilio_desconocido": 58,
+      "reconstruido": 30390,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-01",
+      "original": 31965,
+      "panel_departamental": 31887,
+      "domicilio_desconocido": 78,
+      "reconstruido": 31965,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-02",
+      "original": 30156,
+      "panel_departamental": 30086,
+      "domicilio_desconocido": 70,
+      "reconstruido": 30156,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-03",
+      "original": 34188,
+      "panel_departamental": 34114,
+      "domicilio_desconocido": 74,
+      "reconstruido": 34188,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-04",
+      "original": 32238,
+      "panel_departamental": 32163,
+      "domicilio_desconocido": 75,
+      "reconstruido": 32238,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-05",
+      "original": 32908,
+      "panel_departamental": 32818,
+      "domicilio_desconocido": 90,
+      "reconstruido": 32908,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-06",
+      "original": 30776,
+      "panel_departamental": 30700,
+      "domicilio_desconocido": 76,
+      "reconstruido": 30776,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-07",
+      "original": 31212,
+      "panel_departamental": 31143,
+      "domicilio_desconocido": 69,
+      "reconstruido": 31212,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-08",
+      "original": 31288,
+      "panel_departamental": 31215,
+      "domicilio_desconocido": 73,
+      "reconstruido": 31288,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-09",
+      "original": 31977,
+      "panel_departamental": 31898,
+      "domicilio_desconocido": 79,
+      "reconstruido": 31977,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-10",
+      "original": 30750,
+      "panel_departamental": 30678,
+      "domicilio_desconocido": 72,
+      "reconstruido": 30750,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-11",
+      "original": 29371,
+      "panel_departamental": 29300,
+      "domicilio_desconocido": 71,
+      "reconstruido": 29371,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2025-12",
+      "original": 30008,
+      "panel_departamental": 29919,
+      "domicilio_desconocido": 89,
+      "reconstruido": 30008,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2026-01",
+      "original": 32164,
+      "panel_departamental": 32071,
+      "domicilio_desconocido": 93,
+      "reconstruido": 32164,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2026-02",
+      "original": 29900,
+      "panel_departamental": 29820,
+      "domicilio_desconocido": 80,
+      "reconstruido": 29900,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2026-03",
+      "original": 33916,
+      "panel_departamental": 33821,
+      "domicilio_desconocido": 95,
+      "reconstruido": 33916,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2026-04",
+      "original": 31850,
+      "panel_departamental": 31760,
+      "domicilio_desconocido": 90,
+      "reconstruido": 31850,
+      "diferencia": 0
+    },
+    {
+      "periodo": "2026-05",
+      "original": 32407,
+      "panel_departamental": 32313,
+      "domicilio_desconocido": 94,
+      "reconstruido": 32407,
+      "diferencia": 0
+    }
+  ],
+  "verificaciones": {
+    "fuente_identica_a_fase2": true,
+    "registros_conservados": true,
+    "cero_diferencia_en_cada_mes": true,
+    "panel_regular": true,
+    "cero_fechas_fuera_de_corte": true,
+    "catalogo_y_calendario_sin_claves_duplicadas": true,
+    "valores_enteros_no_negativos": true
+  },
+  "correcto": true,
+  "datos_individuales_exportados": false,
+  "duracion_segundos": 37.17
+}

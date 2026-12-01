@@ -1,0 +1,22 @@
+# Entornos locales y cachés
+.venv_modelo/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Credenciales locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Fuente original de 857 MB; procedencia y hash en Datos/Documentacion
+/Datos/Originales/DATOS_ABIERTOS_CNV_31052026.CSV
+# Repeticiones locales de modelos
+/Repeticiones/
+# Archivos temporales de escritorio
+~$*
+*.tmp
+Thumbs.db
+.DS_Store

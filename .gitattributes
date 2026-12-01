@@ -1,0 +1,9 @@
+# Conservar bytes: los contratos y manifiestos utilizan SHA-256.
+* -text
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gz binary

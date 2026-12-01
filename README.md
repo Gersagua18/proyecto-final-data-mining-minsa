@@ -1,0 +1,70 @@
+# Pronóstico de nacidos vivos registrados — MINSA
+
+Proyecto académico de Data Mining desarrollado mediante las seis fases de CRISP-DM. Comparamos ETS y SARIMA con una referencia estacional anual para pronosticar conteos mensuales por departamento de domicilio materno del Perú.
+
+**Integrantes:** Gersael Rojas Quijano (gestor y programador) y Mayerling Dayana Pancca Ccalla (analista). Universidad Nacional de Moquegua, Ingeniería de Sistemas e Informática, curso Data Mining, VII ciclo. Docente: Wildon Rojas Paucar.
+
+## Abrir la aplicación
+
+Descarga o clona el repositorio y abre **[Fase_06_Despliegue/tablero/index.html](Fase_06_Despliegue/tablero/index.html)** en Chrome o Edge. En Windows puedes abrir `Abrir_proyecto.cmd`. El tablero funciona sin servidor y sin conexión a Internet; no necesita Python. Abrir el HTML dentro de la vista de archivos de GitHub muestra su código: para utilizarlo debes descargarlo con el resto de la carpeta.
+
+El corte es **mayo de 2026**. Los seis meses de junio–noviembre de 2026 constituyen una demostración histórica: no tienen observaciones en esta fuente. La consulta distingue esa demostración de la prueba de 2025 y el contraste parcial de enero–mayo de 2026.
+
+## Contenido
+
+| Carpeta | Contenido |
+| --- | --- |
+| Fase_01_Comprension_Negocio | Problema, objetivos, criterios, responsables y cronograma XML/PDF para Project. |
+| Fase_02_Comprension_Datos | Diccionario, descripción, exploración, calidad y volumen. |
+| Fase_03_Preparacion_Datos | Selección, limpieza, construcción, integración y formato; panel y ventanas temporales. |
+| Fase_04_Modelado | Técnicas, diseño de pruebas, modelos, selección fija y evaluación técnica. |
+| Fase_05_Evaluacion | Prueba 2025, contraste parcial 2026, criterios e iteraciones propuestas. |
+| Fase_06_Despliegue | Consulta local, modelos reajustados, manual, informe final y sustentación. |
+
+- [Informe de fase 6](Fase_06_Despliegue/Informe_Fase_06_Despliegue_MINSA.pdf)
+- [Informe final del proyecto](Fase_06_Despliegue/Informe_Final_Proyecto_MINSA.pdf)
+- [Manual de uso y actualización](Fase_06_Despliegue/Manual_Uso_y_Actualizacion_MINSA.pdf)
+- [Sustentación PDF](Fase_06_Despliegue/Sustentacion_Proyecto_MINSA.pdf) y [PowerPoint editable](Fase_06_Despliegue/Sustentacion_Proyecto_MINSA.pptx)
+
+Los informes también están en Word, Markdown y TXT. Los contratos y manifiestos conservan las huellas de los productos. `CONTEXTO_PROYECTO.md` reúne decisiones y antecedentes para continuar el trabajo.
+
+## Datos y alcance
+
+La fuente CNV contiene 5 065 065 registros y 22 campos, de enero de 2015 a mayo de 2026. Se conservan 137 meses por serie, 25 ámbitos territoriales y una serie nacional independiente. Los 9 181 domicilios desconocidos se incluyen en el nacional y se contabilizan aparte del panel territorial conocido.
+
+El repositorio incluye datos agregados, modelos, resultados e informes. El CSV original de 857 244 174 bytes se conserva localmente y **no se versiona** aquí. Su procedencia, enlace y huella están en [Datos/Originales/README.md](Datos/Originales/README.md) y [Procedencia_CNV.json](Datos/Documentacion/Procedencia_CNV.json). El original es necesario para repetir desde la fuente las fases 2 y 3; no hace falta para abrir el tablero ni para verificar los modelos guardados. Tampoco se sube el entorno virtual de esta computadora.
+
+Domicilio materno no identifica el hospital de atención. Los conteos no equivalen a tasas, camas, personal o presupuesto. Los pronósticos nacionales y territoriales no se reconcilian ni deben sumarse entre niveles.
+
+## Resultados principales
+
+En la prueba de 2025, el WAPE territorial conjunto es 4,22 % frente a 6,07 % de la referencia anual. Mejoran 17 ámbitos, seis empeoran y dos igualan. El contraste nacional de enero–mayo de 2026 es desfavorable: 1,77 % frente a 1,01 %. La cobertura territorial de 2025 es 98,67 %, con amplitud media de 423,80 nacimientos; el nivel nominal no garantiza calibración futura.
+
+La demostración dispone de 26 modelos reajustados con 137 meses y 156 pronósticos. Se conservan selección y resultados anteriores por separado. La entrega pasó 90 controles de datos/modelos, 11 de interfaz (78 combinaciones de ámbito/período) y 25 documentales. Los registros están en `Fase_06_Despliegue/resultados/`.
+
+La evaluación es retrospectiva con un único corte, sin fechas de inscripción ni instantáneas históricas; no se afirma prueba ciega o preregistro. Se completa el alcance académico, mientras que la utilidad institucional queda pendiente de evaluación con usuarios.
+
+## Reproducir los modelos
+
+El entorno original usa Python 3.9.10 y las versiones exactas de `requirements.txt`. En otra computadora crea un entorno propio; no copies `.venv_modelo`. Desde la raíz, con el intérprete de esa versión:
+
+```powershell
+python -m venv .venv_modelo
+./.venv_modelo/Scripts/python.exe -m pip install -r requirements.txt
+./.venv_modelo/Scripts/python.exe -B Fase_06_Despliegue/programacion/verificar_despliegue.py
+```
+
+El último comando reproduce 156 puntos e intervalos desde los artefactos guardados y comprueba sus insumos; no reentrena. Solo carga modelos pertenecientes a esta entrega, comprobados mediante sus huellas.
+
+Para repetir el reajuste completo, usa una carpeta nueva, conservando la demostración entregada:
+
+```powershell
+./.venv_modelo/Scripts/python.exe -B Fase_06_Despliegue/programacion/generar_demostracion.py --proyecto . --ventana DEMO2026 --salida ./Repeticiones/DEMO2026_revision
+./.venv_modelo/Scripts/python.exe -B Fase_06_Despliegue/programacion/generar_tablero.py --proyecto . --fase6 ./Repeticiones/DEMO2026_revision
+```
+
+Para que sus enlaces documentales funcionen, copia también los informes de fase 6 a la carpeta de repetición. Una actualización con otra fuente requiere repetir calidad/preparación, registrar un nuevo corte y ventana y revisar las comprobaciones esperadas; cambiar la fecha del tablero no genera un pronóstico actual.
+
+## Colaboración
+
+El repositorio se creará privado. Su propietario puede invitar a otra persona desde la configuración de acceso de GitHub. Esa persona necesitará su propia cuenta y aceptar la invitación. Después podrá descargar el proyecto, consultar los informes y crear ramas para sus cambios. Las invitaciones se gestionan por separado; no se han enviado invitaciones automáticamente.

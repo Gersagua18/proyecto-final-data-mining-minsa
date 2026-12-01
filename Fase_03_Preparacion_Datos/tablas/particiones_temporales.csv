@@ -1,0 +1,7 @@
+﻿"codigo","uso","origen","primer_objetivo","ultimo_objetivo","horizonte","meses_historia","objetivos_disponibles"
+"V2024_S1","validacion","2023-12","2024-01","2024-06",6,108,True
+"V2024_S2","validacion","2024-06","2024-07","2024-12",6,114,True
+"T2025_S1","prueba","2024-12","2025-01","2025-06",6,120,True
+"T2025_S2","prueba","2025-06","2025-07","2025-12",6,126,True
+"C2026_PARCIAL","contraste","2025-12","2026-01","2026-05",5,132,True
+"DEMO2026","demostracion","2026-05","2026-06","2026-11",6,137,False

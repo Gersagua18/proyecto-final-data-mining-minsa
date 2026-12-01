@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-11-30",
+  "modelos": 26,
+  "pronosticos": 156,
+  "filas_historia": 3562,
+  "origen": "2026-05",
+  "horizonte": 6,
+  "respaldos": 0,
+  "familias": {
+    "ETS": 13,
+    "REFERENCIA": 2,
+    "SARIMA": 11
+  },
+  "objetivos_demo_consultados": false,
+  "metricas_demo_calculadas": false,
+  "lecturas_fase3": [
+    "c:\\users\\lenovo\\onedrive\\documentos\\gersael\\data minin\\proyecto final data mining\\fase_03_preparacion_datos\\datos_preparados\\protocolo_temporal.json",
+    "c:\\users\\lenovo\\onedrive\\documentos\\gersael\\data minin\\proyecto final data mining\\fase_03_preparacion_datos\\datos_preparados\\ventanas\\demo2026\\departamental\\entradas.csv",
+    "c:\\users\\lenovo\\onedrive\\documentos\\gersael\\data minin\\proyecto final data mining\\fase_03_preparacion_datos\\datos_preparados\\ventanas\\demo2026\\departamental\\historia.csv",
+    "c:\\users\\lenovo\\onedrive\\documentos\\gersael\\data minin\\proyecto final data mining\\fase_03_preparacion_datos\\datos_preparados\\ventanas\\demo2026\\nacional\\entradas.csv",
+    "c:\\users\\lenovo\\onedrive\\documentos\\gersael\\data minin\\proyecto final data mining\\fase_03_preparacion_datos\\datos_preparados\\ventanas\\demo2026\\nacional\\historia.csv"
+  ],
+  "seleccion_intacta": true,
+  "segundos": 12.17200000000048
+}

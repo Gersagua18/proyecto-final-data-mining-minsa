@@ -1,0 +1,24 @@
+FASE 2 — COMPRENSIÓN DE LOS DATOS
+
+El informe reúne recolección inicial, descripción y volumen, diccionario de 22
+variables, exploración gráfica y verificación de calidad. Cada método incluye
+su justificación y las fórmulas empleadas.
+
+Informe_Fase_02_Comprension_Datos_MINSA.pdf: versión para lectura.
+Informe_Fase_02_Comprension_Datos_MINSA.docx: versión editable.
+Las versiones MD y TXT conservan el contenido para continuar el proyecto.
+
+tablas/: frecuencias, calidad, volumen por período, diccionario, cobertura y
+estadísticas descriptivas.
+graficos/: las cinco figuras del informe.
+perfil_datos.json: resultados completos del perfilado.
+programacion/: programas del análisis y los gráficos.
+
+Reproducción desde la carpeta principal del proyecto:
+python Fase_02_Comprension_Datos/programacion/analizar_datos.py
+python Fase_02_Comprension_Datos/programacion/graficar_datos.py
+
+La fuente se encuentra en Datos/Originales. El análisis no la sobrescribe ni
+exporta registros individuales limpios. Los valores sin información se omiten
+solo de los estadísticos correspondientes, sin retirar nacimientos del volumen.
+La limpieza aplicada y la conciliación antes/después se desarrollarán en fase 3.

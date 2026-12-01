@@ -1,0 +1,7 @@
+﻿"campo","tipo","procedencia","significado"
+"id_serie","Texto de dos caracteres; PE/ND en series separadas","Prefijo del ubigeo","Identifica el ámbito, sin perder ceros iniciales."
+"departamento","Texto","Catálogo territorial de fase 2","Permite interpretar el código territorial."
+"fecha_mes","Fecha YYYY-MM-01","Año y mes del nacimiento","Etiqueta mensual; el día 01 no es el día real del nacimiento."
+"anio","Entero","FecNac_Año","Conserva el año para ordenar y verificar."
+"mes","Entero 1–12","FecNac_Mes","Representa el mes del calendario."
+"nacidos_vivos","Entero no negativo","Conteo de registros por clave","Variable objetivo del pronóstico; no es una tasa."

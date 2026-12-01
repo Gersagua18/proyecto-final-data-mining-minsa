@@ -1,0 +1,44 @@
+FASE 5. EVALUACIÓN
+
+Informe_Fase_05_Evaluacion_MINSA.pdf y .docx: informe académico. .md y .txt conservan el mismo contenido. Metodologias_y_programacion_Fase_05 explica los métodos por separado.
+
+CARPETAS Y PRODUCTOS
+configuracion/protocolo_evaluacion.json: ventanas, métricas, criterio y respaldo conservados.
+configuracion/contrato_evaluacion.json: huellas de 50 insumos y código antes de calcular las métricas.
+predicciones/evaluacion_2025_y_contraste_2026.csv: 884 filas (dos estrategias por 442 observaciones); prueba y contraste identificados por uso.
+resultados/ejecuciones_por_origen.csv: 78 aplicaciones de la selección, con configuración fija, aplicada, origen, historia, advertencias y respaldo.
+resultados/parametros_reajustes.csv: parámetros de los ajustes usados, en escala y/media de historia; sigma2 SARIMA requiere multiplicar por factor_escala^2 para expresarlo en conteos cuadrados.
+resultados/metricas_por_periodo.csv: prueba 2025, dos semestres y contraste de cinco meses.
+resultados/metricas_por_territorio.csv y metricas_por_horizonte.csv: detalle de precisión, sesgo, cobertura y amplitud.
+resultados/comparacion_con_referencia.csv: mejora, empeoramiento o igualdad por ámbito.
+resultados/metricas_por_familia_fija_2025.csv: grupos de territorios ya asignados a ETS/SARIMA/referencia; no comparación de familias sobre las mismas series.
+resultados/criterios_de_exito.csv, objetivos_del_negocio.csv y proximas_iteraciones.csv: evidencia y determinación.
+resultados/decision_continuidad.json: recomendación académica, sin declarar uso institucional ni fase 6 terminada.
+resultados/verificacion_evaluacion.json: 27 controles de reproducción y coherencia.
+graficos/: cuatro figuras.
+
+LECTURA
+CSV UTF-8 con BOM, delimitador coma. Mantener id_serie como texto (01-25; PE para nacional). fecha_mes usa día 01 como etiqueta de mes. pronostico y límites se expresan en nacimientos; no redondear para métricas. error = pronóstico-real. Los valores positivos sobreestiman. WAPE y coberturas se expresan en porcentaje. No sumar nacional a territorios ni mezclar contraste 2026 con el criterio 2025.
+
+La selección permanece fijada en Fase_04_Modelado/configuracion/seleccion_congelada.json. Los modelos de fase 4 siguen intactos. Enero-junio 2025 reutiliza sus pronósticos guardados; las demás ventanas reajustan parámetros con historia hasta su propio origen. Ucayali aplica respaldo REF_12 en contraste 2026 por fallo de reajuste de SARIMA_03. No se reemplaza la selección con los errores de prueba.
+
+EJECUTAR COMPROBACIONES
+Desde esta carpeta, con Python 3.9 y requisitos disponibles:
+python programacion/verificar_evaluacion.py
+python programacion/graficar_evaluacion.py
+python programacion/revisar_criterios.py
+
+En un entorno nuevo:
+python -m venv .venv
+.venv\Scripts\python -m pip install -r programacion/requirements.txt
+.venv\Scripts\python programacion/verificar_evaluacion.py
+
+Se buscan fase 3 y fase 4 como carpetas hermanas. evaluar.py y verificar_evaluacion.py admiten --fase3 "ruta" y --fase4 "ruta".
+
+REPETIR LA EVALUACIÓN
+El ejecutor rechaza sobrescribir contrato_evaluacion.json. Para repetir conservar esta versión, copiar programacion/ a otra carpeta y ejecutar allí evaluar.py con --fase3 y --fase4. El programa crea las subcarpetas de salida. Después ejecutar revisar_criterios.py, verificar_evaluacion.py y graficar_evaluacion.py. Las fechas de ejecución y tiempos pueden cambiar; los pronósticos deben coincidir con el entorno fijado.
+
+PRÓXIMA FASE
+Preparar despliegue académico, demostración histórica junio-noviembre 2026, tablero, ejemplo territorial y manual. Conservar resultados y límites. No retocar la selección a partir de los seis territorios desfavorables: una mejora del modelo requiere otro protocolo y una prueba futura. La utilidad institucional se evaluará con usuarios cuando exista esa revisión.
+
+El manifiesto corresponde a los productos entregados; ejecutar de nuevo un programa puede actualizar sus huellas. Los generadores documentales y revisiones temporales permanecen fuera del proyecto.

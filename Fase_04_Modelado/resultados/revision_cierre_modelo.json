@@ -1,0 +1,262 @@
+{
+  "fecha": "2026-11-30",
+  "estado": "Modelo completo para alcance definido de fase4, probado y consultable.",
+  "repeticion_verificacion_modelado": {
+    "fecha": "2026-11-30",
+    "correcto": true,
+    "controles": 29,
+    "comprobaciones": {
+      "26_series_y_15_opciones": true,
+      "312_observaciones_seleccionadas": true,
+      "156_pronosticos_sin_objetivos": true,
+      "lecturas_solo_validacion": true,
+      "pronosticos_solo_seis_meses": true,
+      "12_insumos_con_huella_verificada": true,
+      "firma_del_experimento_integra": true,
+      "metricas_y_cobertura_recalculadas_sin_api": true,
+      "metricas_seis_horizontes_recalculadas": true,
+      "elegibilidad_reconstruida": true,
+      "390_comparaciones_recalculadas": true,
+      "seleccion_y_respaldo_segun_protocolo": true,
+      "cuatro_ajustes_no_elegibles_documentados": true,
+      "un_respaldo_cusco_documentado": true,
+      "intervalos_y_puntos_validos": true,
+      "sin_pronosticos_crudos_negativos": true,
+      "objetivos_2024_correctos": true,
+      "referencia_igual_mes_del_anio_previo": true,
+      "26_artefactos_con_huella_y_origen_correctos": true,
+      "156_pronosticos_e_intervalos_reproducidos": true,
+      "parametros_coinciden_con_modelos": true,
+      "ljungbox_contrastado_con_formula_independiente": true,
+      "104_diagnosticos_previos_y_2496_correlaciones": true,
+      "seleccion_congelada_coincide": true,
+      "rechaza_historia_futura": true,
+      "rechaza_meses_ausentes": true,
+      "rechaza_duplicados": true,
+      "rechaza_conteos_negativos_o_no_finitos": true,
+      "identificadores_conservan_ceros": true
+    }
+  },
+  "consulta_y_entorno": {
+    "fecha": "2026-11-30",
+    "correcto": true,
+    "controles": 8,
+    "comprobaciones": {
+      "26_modelos_consultados_y_reproducidos": true,
+      "26_evaluaciones_y_unidades_disponibles": true,
+      "nombres_acentos_y_codigos_reconocidos": true,
+      "territorio_desconocido_rechazado": true,
+      "artefacto_alterado_rechazado_antes_de_cargar": true,
+      "dependencias_fuera_del_proyecto_anterior": true,
+      "acceso_cmd_reproduce_sin_pythonpath": true,
+      "menu_interactivo_consulta_dos_ambitos_y_sale": true
+    },
+    "modelos": [
+      {
+        "id_serie": "01",
+        "territorio": "Amazonas",
+        "modelo": "ETS_A_Ad_A",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "02",
+        "territorio": "Áncash",
+        "modelo": "ETS_M_A_M",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "03",
+        "territorio": "Apurímac",
+        "modelo": "ETS_A_Ad_A",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "04",
+        "territorio": "Arequipa",
+        "modelo": "ETS_A_N_A",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "05",
+        "territorio": "Ayacucho",
+        "modelo": "ETS_A_Ad_A",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "06",
+        "territorio": "Cajamarca",
+        "modelo": "REF_12",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "07",
+        "territorio": "Callao",
+        "modelo": "ETS_A_A_A",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "08",
+        "territorio": "Cusco",
+        "modelo": "REF_12",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "09",
+        "territorio": "Huancavelica",
+        "modelo": "SARIMA_06",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "10",
+        "territorio": "Huánuco",
+        "modelo": "SARIMA_06",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "11",
+        "territorio": "Ica",
+        "modelo": "ETS_M_N_M",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "12",
+        "territorio": "Junín",
+        "modelo": "SARIMA_02",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "13",
+        "territorio": "La Libertad",
+        "modelo": "ETS_A_Ad_A",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "14",
+        "territorio": "Lambayeque",
+        "modelo": "ETS_A_N_A",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "15",
+        "territorio": "Lima",
+        "modelo": "ETS_M_A_M",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "16",
+        "territorio": "Loreto",
+        "modelo": "SARIMA_03",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "17",
+        "territorio": "Madre de Dios",
+        "modelo": "SARIMA_02",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "18",
+        "territorio": "Moquegua",
+        "modelo": "SARIMA_02",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "19",
+        "territorio": "Pasco",
+        "modelo": "SARIMA_06",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "20",
+        "territorio": "Piura",
+        "modelo": "ETS_A_N_A",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "21",
+        "territorio": "Puno",
+        "modelo": "ETS_M_A_M",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "22",
+        "territorio": "San Martín",
+        "modelo": "SARIMA_07",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "23",
+        "territorio": "Tacna",
+        "modelo": "SARIMA_05",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "24",
+        "territorio": "Tumbes",
+        "modelo": "SARIMA_03",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "25",
+        "territorio": "Ucayali",
+        "modelo": "SARIMA_03",
+        "reproducido": true,
+        "n": 6
+      },
+      {
+        "id_serie": "PE",
+        "territorio": "PERÚ",
+        "modelo": "ETS_M_A_M",
+        "reproducido": true,
+        "n": 6
+      }
+    ],
+    "entorno": {
+      "python": "3.9.10 (tags/v3.9.10:f2f3f53, Jan 17 2022, 15:14:21) [MSC v.1929 64 bit (AMD64)]",
+      "scipy": "1.13.1",
+      "statsmodels": "0.14.5",
+      "patsy": "1.0.1",
+      "numpy": "2.0.1",
+      "pandas": "2.2.2"
+    },
+    "error_cmd": "",
+    "error_interactivo": ""
+  },
+  "guia": {
+    "correcto": true,
+    "comprobaciones": {
+      "pdf_completo": true,
+      "word_completo": true,
+      "seis_paginas_sin_desborde": true,
+      "todas_paginas_con_contenido": true,
+      "guia_md_txt_identica": true
+    },
+    "paginas": 6
+  },
+  "seleccion_y_parametros_modificados": false,
+  "fase6_iniciada": false
+}

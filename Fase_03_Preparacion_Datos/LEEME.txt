@@ -1,0 +1,45 @@
+FASE 3 — PREPARACIÓN DE LOS DATOS
+
+El informe desarrolla selección, limpieza, construcción, integración y formato.
+Incluye el reporte de limpieza y el control de registros totales estables.
+
+Informe_Fase_03_Preparacion_Datos_MINSA.pdf: versión para lectura.
+Informe_Fase_03_Preparacion_Datos_MINSA.docx: versión editable.
+Las versiones MD y TXT conservan el texto para continuar el proyecto.
+
+datos_preparados/:
+- panel_departamental.csv: 3 425 filas, 25 ámbitos y 137 meses.
+- serie_nacional.csv: 137 meses; ya incluye los domicilios desconocidos.
+- domicilio_desconocido.csv: 137 conteos para conservar los 9 181 registros.
+- calendario_mensual.csv y catalogo_territorial.csv: claves para la integración.
+- ventanas/: historias, entradas y objetivos por origen y nivel.
+- protocolo_temporal.json: fechas y reglas de los conjuntos.
+
+No sumar nuevamente la serie nacional al panel y los desconocidos.
+La columna fecha_mes usa el día 01 como etiqueta mensual, no como fecha de
+nacimiento individual. Los códigos se leen como texto.
+
+tablas/: selección, limpieza, auditoría de 402 líneas, conciliación mensual,
+volumen conservado, diccionario preparado y particiones.
+graficos/: flujo de preparación y diseño de las ventanas.
+resumen_preparacion.json: resultados de la preparación.
+manifiesto_datos.json: SHA-256 de los 40 productos preparados.
+
+Reproducción desde la carpeta principal del proyecto:
+python Fase_03_Preparacion_Datos/programacion/preparar_datos.py
+python Fase_03_Preparacion_Datos/programacion/graficar_preparacion.py
+
+La fuente original y el perfil de fase 2 se leen sin modificarlos.
+La preparación usa Python estándar; los gráficos requieren Matplotlib.
+
+Uso posterior de datos_temporales.py:
+- cargar_panel(nivel="departamental") conserva identificadores y tipos.
+- cargar_entrada(codigo, nivel) entrega historia y entradas; no incluye objetivos.
+- cargar_objetivos(codigo, nivel) permite la validación de 2024.
+- Los objetivos de prueba/contraste requieren permitir_prueba=True y se reservan
+  para evaluación. La demostración de 2026 no contiene objetivos observados.
+
+Validación: V2024_S1 y V2024_S2.
+Prueba: T2025_S1 y T2025_S2.
+Contraste parcial: C2026_PARCIAL.
+Demostración histórica: DEMO2026, junio–noviembre, origen mayo de 2026.

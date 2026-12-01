@@ -1,0 +1,24 @@
+{
+  "fecha": "2026-11-30",
+  "seleccion_sha256": "2e297c09fb677752bd2d3ad3a54f787b40df1790025ab4e9eb456112cc5de3b6",
+  "ventanas": [
+    "T2025_S1",
+    "T2025_S2",
+    "C2026_PARCIAL"
+  ],
+  "prueba_principal": "2025",
+  "contraste_secundario": "2026-01 a 2026-05",
+  "horizontes": [
+    6,
+    6,
+    5
+  ],
+  "busqueda_nueva": false,
+  "regla_respaldo": "REF_12 ante fallo de ajuste o intervalos; no sustituir por un candidato elegido con errores de prueba.",
+  "reutilizar_primer_semestre": "Predicciones inmutables de fase 4",
+  "semillas": "Fase 4 j=2 para T2025_S1; j=3 para T2025_S2; j=4 para C2026_PARCIAL; SHA256(nivel+id) módulo 1000000 +42+j",
+  "exito_precision": "WAPE conjunto territorial 2025 estrictamente menor que referencia; sin umbral adicional.",
+  "incertidumbre": "Reportar método, cobertura y amplitud del 95 % nominal; no fijar umbral retrospectivo.",
+  "sesgo": "pronóstico menos observado; valores positivos indican sobreestimación.",
+  "limite": "Corte único retrospectivo; datos de prueba ya construidos y verificados en fase 3. No evaluación ciega ni preregistro."
+}

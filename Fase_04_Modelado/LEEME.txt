@@ -1,0 +1,60 @@
+ABRIR EL MODELO ENTRENADO
+
+Doble clic en Consultar_modelo.cmd. Escriba código o nombre del territorio (18 o Moquegua; PE o Perú). El programa carga su modelo, reproduce seis pronósticos históricos de enero-junio2025 y muestra el resultado de prueba. Escriba 0 para salir.
+Guia_Modelo_Entrenado_y_Pruebas.pdf explica el modelo, su entrada/salida y un ejemplo completo; también está en Word, MD y TXT.
+
+El acceso utiliza el entorno local .venv_modelo, en la raíz del proyecto, y no depende de bibliotecas del proyecto anterior. El entorno usa el Python local y los paquetes base de este equipo; para otro equipo se instala programacion/requirements.txt en un entorno propio. La biblioteca científica local reproduce las versiones verificadas. --solo-consulta muestra los resultados guardados sin cargar las bibliotecas; se identifica como consulta sin reproducción.
+
+Ejemplos:
+Consultar_modelo.cmd --territorio Moquegua
+Consultar_modelo.cmd --territorio Perú --json
+Consultar_modelo.cmd --listar
+
+La consulta es un acceso al modelo de fase4 ya evaluado, sin nuevo entrenamiento o despliegue de fase6. Los modelos siguen con origen diciembre2024 para conservar la prueba. La demostración desde corte mayo2026 y el tablero corresponden a la fase6, pendiente.
+
+FASE 4. MODELADO
+
+Informe académico: Informe_Fase_04_Modelado_MINSA.pdf y .docx. También se conserva el contenido en .md y .txt. Metodologias_y_programacion_Fase_04 explica los procedimientos por separado.
+
+RESULTADOS
+- Configuración: configuracion/protocolo_modelado.json.
+- Selección fija: configuracion/seleccion_congelada.json.
+- Evidencia del experimento: configuracion/contrato_ejecucion.json y resultados/resumen_modelado.json.
+- Comparación completa: resultados/comparacion_candidatos_2024.csv.
+- Ajustes y advertencias: resultados/ajustes_validacion.csv.
+- Selección territorial/nacional: resultados/seleccion_por_serie.csv.
+- Parámetros en escala del ajuste: resultados/parametros_modelos_refit.csv.
+- Métricas de validación y por horizonte: resultados/metricas_validacion.csv y metricas_horizonte.csv.
+- Diagnóstico previo: resultados/diagnostico_historia_2015_2023.csv y correlaciones_historia_2015_2023.csv.
+- Residuos: resultados/diagnosticos_residuos.csv.
+- 26 modelos finales: modelos/*.pkl.gz, ajustados hasta diciembre 2024.
+- Validación y reserva sin objetivos: predicciones/.
+- 29 controles técnicos: resultados/verificacion_tecnica.json.
+
+Las predicciones emitidas cubren enero-junio de 2025 y no contienen objetivos en ese CSV. La fase 5 ya evaluó estos pronósticos y la segunda ventana de 2025, además del contraste parcial 2026. Sus resultados y respaldos se conservan en Fase_05_Evaluacion.
+
+LECTURA DE CSV
+Codificación UTF-8 con BOM, delimitador coma. Conservar id_serie como texto para mantener 01-25; PE es nacional. fecha_mes representa el mes mediante día 01. real solo aparece en las tablas de validación. pronostico, limite_inferior_95 y limite_superior_95 se expresan en nacimientos. Las métricas usan valores decimales sin redondear. Nacional contiene también domicilios desconocidos y no debe sumarse a los departamentos.
+
+REPRODUCIR LAS COMPROBACIONES
+Desde esta carpeta, con Python 3.9 y las versiones de programacion/requirements.txt disponibles:
+python programacion/verificar_modelos.py
+python programacion/graficar_modelos.py
+python programacion/diagnosticar_historia.py
+
+Si se necesita un entorno nuevo:
+python -m venv .venv
+.venv\Scripts\python -m pip install -r programacion/requirements.txt
+.venv\Scripts\python programacion/verificar_modelos.py
+
+Fase 3 se busca como carpeta hermana Fase_03_Preparacion_Datos. Puede indicarse otra ubicación con --fase3 "ruta de la fase 3" en modelar.py, diagnosticar_historia.py y verificar_modelos.py.
+
+REPETIR EL EXPERIMENTO COMPLETO
+modelar.py rechaza una ejecución si ya existe contrato_ejecucion.json: evita sobrescribir la selección fijada. Para repetir, preparar otra carpeta con programacion/ y configuracion/protocolo_modelado.json, crear sus subcarpetas modelos/, resultados/, predicciones/ y graficos/, y ejecutar:
+python programacion/modelar.py --fase3 "ruta de la fase 3" --procesos 2
+La API y la política de selección son las mismas; las fechas de ejecución, tiempos y bytes comprimidos del artefacto pueden diferir. Los valores de pronóstico deben coincidir dentro de tolerancia con el entorno fijado. Cada repetición conserva su propia evidencia.
+
+USAR LOS MODELOS EN FASE 5
+Añadir programacion/ al sys.path de Python, importar modelos_pronostico, abrir cada .pkl.gz con gzip/pickle y usar pronosticar(bundle,6,...). La semilla de los pronósticos ya emitidos se conserva en predicciones/reservados_2025_S1_sin_objetivos.csv. Para un nuevo origen, obtener su historia desde fase 3, usar la configuración fija de seleccion_congelada.json y llamar ajustar(historia,configuracion,origen). Si falla ajuste o intervalos, usar REF_12 y registrar la causa. No ampliar la búsqueda con los errores de prueba.
+
+El manifiesto registra las huellas de los productos entregados. Ejecutar de nuevo un programa puede actualizar productos y exigir un nuevo manifiesto. No se incluyen generadores de documentos o revisiones temporales en esta carpeta.

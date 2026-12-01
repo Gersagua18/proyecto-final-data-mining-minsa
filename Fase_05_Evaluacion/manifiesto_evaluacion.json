@@ -1,0 +1,167 @@
+[
+  {
+    "archivo": "configuracion/contrato_evaluacion.json",
+    "bytes": 9476,
+    "sha256": "68fad1690cd6b50bed1bbb63becb27eb3f0207bda028ae328b2dc3870406e579"
+  },
+  {
+    "archivo": "configuracion/protocolo_evaluacion.json",
+    "bytes": 1128,
+    "sha256": "a5a031f40143ed88045169a7ce2b554e079daab3da293e8eb8c45a05380edf18"
+  },
+  {
+    "archivo": "graficos/01_wape_prueba_por_territorio.png",
+    "bytes": 130565,
+    "sha256": "46433800da6e03224d9057bfe00c37058f610cbf4736ca7dc3d045984a187efc"
+  },
+  {
+    "archivo": "graficos/02_prueba_nacional_moquegua.png",
+    "bytes": 264410,
+    "sha256": "7b071944a44acef3db218b55c8ab7e1809bc5a226f1956cb00ccf91a0366c3a8"
+  },
+  {
+    "archivo": "graficos/03_error_por_horizonte_2025.png",
+    "bytes": 108529,
+    "sha256": "cbd23f41b825c070b63e259929b7032b025b6e5c0b5625271db8b6c275ee311e"
+  },
+  {
+    "archivo": "graficos/04_contraste_nacional_2026.png",
+    "bytes": 158564,
+    "sha256": "6316d05a2b79244d5768d786334068746711cb34b0240e93a6aac86a85e1a931"
+  },
+  {
+    "archivo": "Informe_Fase_05_Evaluacion_MINSA.docx",
+    "bytes": 707061,
+    "sha256": "25685b71d8bf7b04fd0f3179288d13cc2dac247ef1cdc4b887f6ff5446ff131e"
+  },
+  {
+    "archivo": "Informe_Fase_05_Evaluacion_MINSA.md",
+    "bytes": 29283,
+    "sha256": "40d935db890743a833e2473d442464c6a898efec1d1dd7b37892eeef287e51e3"
+  },
+  {
+    "archivo": "Informe_Fase_05_Evaluacion_MINSA.pdf",
+    "bytes": 878067,
+    "sha256": "99853c07283ea1d27dc206e6fac3828e3abded18328078de0aab3e2e6d4501fd"
+  },
+  {
+    "archivo": "Informe_Fase_05_Evaluacion_MINSA.txt",
+    "bytes": 29283,
+    "sha256": "40d935db890743a833e2473d442464c6a898efec1d1dd7b37892eeef287e51e3"
+  },
+  {
+    "archivo": "LEEME.txt",
+    "bytes": 4131,
+    "sha256": "7b0f17898cd60c2e4aef3bf0981cd490b5e07d1ab3545cab1d939d2e56257909"
+  },
+  {
+    "archivo": "Metodologias_y_programacion_Fase_05.md",
+    "bytes": 7221,
+    "sha256": "f0bc950f31d96112d657f9b6401f3dbc072d23aed383d968ce2eff2818d49158"
+  },
+  {
+    "archivo": "Metodologias_y_programacion_Fase_05.txt",
+    "bytes": 7221,
+    "sha256": "f0bc950f31d96112d657f9b6401f3dbc072d23aed383d968ce2eff2818d49158"
+  },
+  {
+    "archivo": "predicciones/evaluacion_2025_y_contraste_2026.csv",
+    "bytes": 222070,
+    "sha256": "ed658fdaf4baaf36380f11da3bd5ee9ef08d32f6a82dda24072dabbb701bef23"
+  },
+  {
+    "archivo": "programacion/evaluar.py",
+    "bytes": 13582,
+    "sha256": "22b957c3d53db8e83f89dfc7f4d6fee9bf3770da6e52b10c4650f08f3f5a317d"
+  },
+  {
+    "archivo": "programacion/graficar_evaluacion.py",
+    "bytes": 4443,
+    "sha256": "c1b27369a02b617b60bbcd70bd0975b778dc8497d42c3dc63d0e8da917f5a84d"
+  },
+  {
+    "archivo": "programacion/requirements.txt",
+    "bytes": 98,
+    "sha256": "7cd54583fc776bb9f3e718c17ebe320e05f472dd41af42a5652c1ea5e1aff1c7"
+  },
+  {
+    "archivo": "programacion/revisar_criterios.py",
+    "bytes": 8371,
+    "sha256": "b167ea21b0b93ed21a513bde16ae1afb2b2f193dca93047e3f01efa7d8628c2d"
+  },
+  {
+    "archivo": "programacion/verificar_evaluacion.py",
+    "bytes": 10940,
+    "sha256": "449c61bf77befeb9c84a3ee9ff2f659cc0e084fcb8994154e311e0b9e8b30242"
+  },
+  {
+    "archivo": "resultados/comparacion_con_referencia.csv",
+    "bytes": 11842,
+    "sha256": "7b4583413297913a37d8f6663530edef6828c7378b79b94de787de8bf36c2954"
+  },
+  {
+    "archivo": "resultados/criterios_de_exito.csv",
+    "bytes": 1529,
+    "sha256": "ca8d72d710b40db9df92ea8437063bce6279b7acd6f3c13e2ce1ef297965f9c6"
+  },
+  {
+    "archivo": "resultados/decision_continuidad.json",
+    "bytes": 573,
+    "sha256": "4e607d03e0442918f0174b034db1521c7e6b0599b4b46a1fc50068e2df53f89e"
+  },
+  {
+    "archivo": "resultados/ejecuciones_por_origen.csv",
+    "bytes": 15915,
+    "sha256": "deb8575c39e8e591b3033b4913fd705958af6adba56b528c2b71380e3863732f"
+  },
+  {
+    "archivo": "resultados/metricas_por_familia_fija_2025.csv",
+    "bytes": 1143,
+    "sha256": "44c0c348b565dc0ee051a46c443d30bc10da812d95c85b2d65a7394899b7dd47"
+  },
+  {
+    "archivo": "resultados/metricas_por_horizonte.csv",
+    "bytes": 7453,
+    "sha256": "ba7439c396399f82eea5e550af5cc888a86deda404fbc68753f66bd38024af39"
+  },
+  {
+    "archivo": "resultados/metricas_por_periodo.csv",
+    "bytes": 2917,
+    "sha256": "4f51bb89e720e6e136c3792d08aeb92cca2d342e2b147d4dcabb6cc0113bc83a"
+  },
+  {
+    "archivo": "resultados/metricas_por_territorio.csv",
+    "bytes": 18858,
+    "sha256": "18b62798c7a92907bf28fc1ebc6462150687a808914ec742c37e723aa2886f59"
+  },
+  {
+    "archivo": "resultados/objetivos_del_negocio.csv",
+    "bytes": 877,
+    "sha256": "3c6bcf57ae5a563d896cd2ee13390981f9bc5de4c2f8842a8dad947df78efb49"
+  },
+  {
+    "archivo": "resultados/parametros_reajustes.csv",
+    "bytes": 132210,
+    "sha256": "aaa4842642715ba36fa53d5a6ccc6a03881b63011e71129e7d8902fd2621b5fe"
+  },
+  {
+    "archivo": "resultados/proximas_iteraciones.csv",
+    "bytes": 2626,
+    "sha256": "87b6db36bcfea9e6e3aa1881d02b8a98f82e28f18bb7ec9f9887b15c8303b0ab"
+  },
+  {
+    "archivo": "resultados/resumen_evaluacion.json",
+    "bytes": 11808,
+    "sha256": "f2022beb0d00dcb45d7176104b91f29ddf8422a5656bc10e0b6842c5ca250c91"
+  },
+  {
+    "archivo": "resultados/revision_cierre_pruebas.json",
+    "bytes": 1793,
+    "sha256": "1b90b340b19539a7726fe62b572e3b2b6afa807ef1eb8bd4c8dbc6f91bc6b15d"
+  },
+  {
+    "archivo": "resultados/verificacion_evaluacion.json",
+    "bytes": 1475,
+    "sha256": "befea7cc7dd30e642935898fd142b804a8e98a97c14609f6c2d7006605174d5c"
+  }
+]

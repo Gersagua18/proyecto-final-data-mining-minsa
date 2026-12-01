@@ -1,0 +1,36 @@
+{
+  "correcto": true,
+  "fecha": "2026-11-30",
+  "controles_modelos": 90,
+  "controles_interfaz": 11,
+  "combinaciones_interfaz": 78,
+  "controles_documentos": 25,
+  "modelos": 26,
+  "pronosticos": 156,
+  "documentos": [
+    {
+      "documento": "Informe_Fase_06_Despliegue_MINSA",
+      "paginas_pdf": 11,
+      "paginas_planificadas": 11,
+      "tablas": 9
+    },
+    {
+      "documento": "Manual_Uso_y_Actualizacion_MINSA",
+      "paginas_pdf": 7,
+      "paginas_planificadas": 7,
+      "tablas": 4
+    },
+    {
+      "documento": "Informe_Final_Proyecto_MINSA",
+      "paginas_pdf": 9,
+      "paginas_planificadas": 9,
+      "tablas": 7
+    }
+  ],
+  "diapositivas": 10,
+  "origen": "2026-05",
+  "horizonte": "2026-06 a 2026-11",
+  "alcance": "Entrega académica local, sin publicación institucional",
+  "sin_objetivos_futuros": true,
+  "limite_pptx": "Paquete XML y correspondencia de textos comprobados; sin reapertura automatizada en PowerPoint."
+}

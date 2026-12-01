@@ -1,0 +1,128 @@
+{
+  "correcto": true,
+  "pruebas": 25,
+  "documentos": [
+    {
+      "documento": "Informe_Fase_06_Despliegue_MINSA",
+      "paginas_pdf": 11,
+      "paginas_planificadas": 11,
+      "tablas": 9
+    },
+    {
+      "documento": "Manual_Uso_y_Actualizacion_MINSA",
+      "paginas_pdf": 7,
+      "paginas_planificadas": 7,
+      "tablas": 4
+    },
+    {
+      "documento": "Informe_Final_Proyecto_MINSA",
+      "paginas_pdf": 9,
+      "paginas_planificadas": 9,
+      "tablas": 7
+    }
+  ],
+  "diapositivas": 10,
+  "detalle": [
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA contenido completo PDF/Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA dos logos en portada",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA tablas Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA páginas sin desborde",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA sin páginas casi vacías",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA formatos MD/TXT",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA contenido completo PDF/Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA dos logos en portada",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA tablas Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA páginas sin desborde",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA sin páginas casi vacías",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA formatos MD/TXT",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA contenido completo PDF/Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA dos logos en portada",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA tablas Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA páginas sin desborde",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA sin páginas casi vacías",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA formatos MD/TXT",
+      "correcto": true
+    },
+    {
+      "prueba": "Sustentación PDF: diez diapositivas",
+      "correcto": true
+    },
+    {
+      "prueba": "Sustentación PDF: texto dentro de página",
+      "correcto": true
+    },
+    {
+      "prueba": "PPTX: paquete íntegro",
+      "correcto": true
+    },
+    {
+      "prueba": "PPTX: diez diapositivas editables",
+      "correcto": true
+    },
+    {
+      "prueba": "PPTX: relaciones internas válidas",
+      "correcto": true
+    },
+    {
+      "prueba": "PPTX: todos los textos PDF presentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Enlaces PDF locales válidos",
+      "correcto": true
+    }
+  ],
+  "limite_pptx": "Paquete XML y correspondencia de textos comprobados; sin reapertura automatizada en PowerPoint."
+}

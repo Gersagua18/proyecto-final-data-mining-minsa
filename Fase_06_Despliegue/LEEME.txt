@@ -1,0 +1,13 @@
+FASE 6 — DESPLIEGUE ACADÉMICO
+
+Abra Abrir_tablero.cmd, o tablero/index.html, para consultar los pronósticos sin servidor ni Internet.
+
+El corte es mayo de 2026. La demostración de junio–noviembre de 2026 es histórica; no es un pronóstico actual. No existen observaciones de esos meses en el archivo original.
+
+Lea Informe_Fase_06_Despliegue_MINSA.pdf, Manual_Uso_y_Actualizacion_MINSA.pdf e Informe_Final_Proyecto_MINSA.pdf. Sus Word son editables; MD/TXT conservan contexto. Sustentacion_Proyecto_MINSA.pdf y .pptx reúnen diez diapositivas, acompañadas por el guion.
+
+26 modelos reajustados, 156 puntos e intervalos, 25 ámbitos territoriales más Perú independiente. Los resultados de evaluación de 2025/2026 se conservan separados. Los modelos de fase 4 y sus pruebas no se reemplazan.
+
+programacion contiene el reajuste, la construcción del tablero y su verificación. Use .venv_modelo de la raíz para reproducir; no es necesario para abrir el tablero. El manual explica repetición y actualización por versiones. No sobrescriba esta demostración con otra fecha sin nuevos datos.
+
+La entrega completa el alcance académico. No acredita aceptación institucional ni impacto en servicios.

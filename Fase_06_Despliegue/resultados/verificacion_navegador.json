@@ -1,0 +1,52 @@
+{
+  "correcto": true,
+  "pruebas": 11,
+  "detalle": [
+    {
+      "prueba": "Apertura sin servidor: 26 territorios y seis meses",
+      "correcto": true
+    },
+    {
+      "prueba": "Demostración sin observado inventado",
+      "correcto": true
+    },
+    {
+      "prueba": "78 combinaciones de territorio y período",
+      "correcto": true
+    },
+    {
+      "prueba": "Advertencia local para Arequipa",
+      "correcto": true
+    },
+    {
+      "prueba": "Evaluación con cuatro comparaciones",
+      "correcto": true
+    },
+    {
+      "prueba": "Advertencia nacional de contraste inferior a referencia",
+      "correcto": true
+    },
+    {
+      "prueba": "Exportación CSV: seis filas sin objetivos",
+      "correcto": true
+    },
+    {
+      "prueba": "Contexto completo y referencia ocultable",
+      "correcto": true
+    },
+    {
+      "prueba": "Vista móvil sin desbordamiento de página",
+      "correcto": true
+    },
+    {
+      "prueba": "Puntos con acceso de teclado",
+      "correcto": true
+    },
+    {
+      "prueba": "Estilo de impresión disponible",
+      "correcto": true
+    }
+  ],
+  "archivo": "tablero/index.html",
+  "modo": "file:// sin servidor ni conexión web"
+}

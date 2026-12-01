@@ -1,0 +1,27 @@
+﻿nivel,id_serie,departamento,origen,candidato_aplicado,total_puntual_seis_meses,promedio_mensual,referencia_total,intervalo_conjunto
+departamental,01,Amazonas,2026-05,ETS_A_Ad_A,2718.89502431202,453.14917071866995,2568.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,02,Áncash,2026-05,ETS_M_A_M,6682.71228600155,1113.7853810002582,6813.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,03,Apurímac,2026-05,ETS_A_Ad_A,2872.8643561331387,478.8107260221898,2850.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,04,Arequipa,2026-05,ETS_A_N_A,7603.947879710961,1267.3246466184935,7609.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,05,Ayacucho,2026-05,ETS_A_Ad_A,4095.927123764523,682.6545206274205,3931.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,06,Cajamarca,2026-05,REF_12,9329.0,1554.8333333333333,9329.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,07,Callao,2026-05,ETS_A_A_A,5066.677173541742,844.4461955902904,5388.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,08,Cusco,2026-05,REF_12,7892.0,1315.3333333333333,7892.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,09,Huancavelica,2026-05,SARIMA_06,2448.1625063000033,408.0270843833339,2377.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,10,Huánuco,2026-05,SARIMA_06,6006.407952032911,1001.0679920054853,5910.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,11,Ica,2026-05,ETS_M_N_M,6006.684218757641,1001.1140364596068,5935.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,12,Junín,2026-05,SARIMA_02,9374.831442973786,1562.4719071622976,8859.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,13,La Libertad,2026-05,ETS_A_Ad_A,11452.465333793441,1908.7442222989068,11445.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,14,Lambayeque,2026-05,ETS_A_N_A,7172.657379549116,1195.4428965915192,7247.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,15,Lima,2026-05,ETS_M_A_M,47216.33842326988,7869.389737211647,48828.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,16,Loreto,2026-05,SARIMA_03,9783.71457421768,1630.6190957029467,9500.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,17,Madre de Dios,2026-05,SARIMA_02,2167.9502647572153,361.32504412620256,1970.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,18,Moquegua,2026-05,SARIMA_02,823.3432137916861,137.223868965281,854.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,19,Pasco,2026-05,SARIMA_06,1848.9080971892517,308.15134953154194,1854.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,20,Piura,2026-05,ETS_A_N_A,12935.63615579961,2155.939359299935,12319.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,21,Puno,2026-05,ETS_M_A_M,5586.046624856123,931.0077708093539,5628.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,22,San Martín,2026-05,SARIMA_07,7243.358475026891,1207.226412504482,6497.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,23,Tacna,2026-05,SARIMA_05,1554.4840441130416,259.0806740188403,1553.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,24,Tumbes,2026-05,SARIMA_03,1791.1585543677465,298.52642572795776,1725.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+departamental,25,Ucayali,2026-05,SARIMA_03,5892.322273399696,982.0537122332827,6053.0,No calculado; no sumar límites como si fueran intervalo conjunto.
+nacional,PE,PERÚ,2026-05,ETS_M_A_M,185646.30509374244,30941.050848957075,185374.0,No calculado; no sumar límites como si fueran intervalo conjunto.

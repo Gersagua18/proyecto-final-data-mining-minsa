@@ -1,0 +1,79 @@
+﻿nivel,id_serie,departamento,ventana,uso,origen,candidato_fijo,candidato_aplicado,familia_aplicada,n_historia,sha256_historia,procedencia,convergio,respaldo,causa_respaldo,advertencias,semilla
+departamental,01,Amazonas,T2025_S1,prueba,2024-12,ETS_A_Ad_A,ETS_A_Ad_A,ETS,120,9559c4da524a969e743cd1b8e1c18f818322da5f5a015783c5e6659076447004,pronostico_guardado_fase4,True,False,,,493041
+departamental,02,Áncash,T2025_S1,prueba,2024-12,ETS_M_A_M,ETS_M_A_M,ETS,120,c0c8fd1c7b0aebfe20c88a04dee8fbcea6dc14c0d4011181da13f6e5e4455d0b,pronostico_guardado_fase4,True,False,,,939471
+departamental,03,Apurímac,T2025_S1,prueba,2024-12,ETS_A_Ad_A,ETS_A_Ad_A,ETS,120,7b817fd04db4d0747cb4bde3fe4c458592b1672401466af6e2becf617d878f14,pronostico_guardado_fase4,True,False,,,508551
+departamental,04,Arequipa,T2025_S1,prueba,2024-12,ETS_A_N_A,ETS_A_N_A,ETS,120,02b8b23eccb2c320a0f0c6949af0fb1f722f618b2aa8167a5a8643d68dc42a73,pronostico_guardado_fase4,True,False,,,534980
+departamental,05,Ayacucho,T2025_S1,prueba,2024-12,ETS_A_Ad_A,ETS_A_Ad_A,ETS,120,09a56839b9b6d7caada85714e7619a93242cce8e950fc6aaef14de6364106f88,pronostico_guardado_fase4,True,False,,,772220
+departamental,06,Cajamarca,T2025_S1,prueba,2024-12,REF_12,REF_12,REFERENCIA,120,6c1ee3d6b7430b67693a34cffea542364972616874a178910fc47e16b4312a6f,pronostico_guardado_fase4,True,False,,,284711
+departamental,07,Callao,T2025_S1,prueba,2024-12,ETS_A_A_A,ETS_A_A_A,ETS,120,2ce7a61dbd3522ef2e5e90005b90031e75ef208defd8539f01247622b9e18fb3,pronostico_guardado_fase4,True,False,,,475948
+departamental,08,Cusco,T2025_S1,prueba,2024-12,REF_12,REF_12,REFERENCIA,120,97ef0f03dd781f78ef19aebdf5f6d105d84e3597cb6087c7462252aba84f13fe,pronostico_guardado_fase4,True,False,,,115749
+departamental,09,Huancavelica,T2025_S1,prueba,2024-12,SARIMA_06,SARIMA_06,SARIMA,120,bbafab8d2d91ae6f7ef97a7e527735dbe71bc34674f9535dc834f054225028bc,pronostico_guardado_fase4,True,False,,,11307
+departamental,10,Huánuco,T2025_S1,prueba,2024-12,SARIMA_06,SARIMA_06,SARIMA,120,5c0064e721590ed58956745e4ff94839d9a0427110239153607f7dc66c5dfd4f,pronostico_guardado_fase4,True,False,,,423504
+departamental,11,Ica,T2025_S1,prueba,2024-12,ETS_M_N_M,ETS_M_N_M,ETS,120,aa904599720f3d45658c34d998cb154f23402854a347888285b679aed6561f8c,pronostico_guardado_fase4,True,False,,,158496
+departamental,12,Junín,T2025_S1,prueba,2024-12,SARIMA_02,SARIMA_02,SARIMA,120,6fa0f5a9068e0b630836e280f8fb5ce79cdddef90688ea9fbc042d99946eb2f3,pronostico_guardado_fase4,True,False,,,621408
+departamental,13,La Libertad,T2025_S1,prueba,2024-12,ETS_A_Ad_A,ETS_A_Ad_A,ETS,120,3e3dde43e1796815bc8e007357233774f4d4c354dc5babd4f65868b1971c640a,pronostico_guardado_fase4,True,False,,,665437
+departamental,14,Lambayeque,T2025_S1,prueba,2024-12,ETS_A_N_A,ETS_A_N_A,ETS,120,3b3e1f99d577fbb3e73ccc256bf12c9d6cc90ecf1ff4a3d2f536efadacc649b7,pronostico_guardado_fase4,True,False,,,101240
+departamental,15,Lima,T2025_S1,prueba,2024-12,ETS_M_A_M,ETS_M_A_M,ETS,120,037218bbd2a364f2cc7dc12b114d2a38bc24bc142e3b558469d5ac9be4f1abe5,pronostico_guardado_fase4,True,False,,,399447
+departamental,16,Loreto,T2025_S1,prueba,2024-12,SARIMA_03,SARIMA_03,SARIMA,120,35edcb8574b3b0b230f5135f6c397fa1a9745a0051c501ab8608bc1ea392f100,pronostico_guardado_fase4,True,False,,UserWarning: Non-stationary starting seasonal autoregressive Using zeros as starting parameters.,195086
+departamental,17,Madre de Dios,T2025_S1,prueba,2024-12,SARIMA_02,SARIMA_02,SARIMA,120,b3847216fc6c057573a3e81082c3987288a40d6bc4b81a6e95b718eed010640d,pronostico_guardado_fase4,True,False,,,316729
+departamental,18,Moquegua,T2025_S1,prueba,2024-12,SARIMA_02,SARIMA_02,SARIMA,120,aa418d2cf95b6376333cd38c2c75434bc9348dc06874646448d9c6ad980cbdb2,pronostico_guardado_fase4,True,False,,,566101
+departamental,19,Pasco,T2025_S1,prueba,2024-12,SARIMA_06,SARIMA_06,SARIMA,120,ef39c104cfa2f6497d35c9353b27ab0e195e40afa6c682a3980d9487c44fe4f7,pronostico_guardado_fase4,True,False,,,52673
+departamental,20,Piura,T2025_S1,prueba,2024-12,ETS_A_N_A,ETS_A_N_A,ETS,120,40397b5a5e7c403f9653191fb04722b58069ca695784e217c42c3f2e64b0237e,pronostico_guardado_fase4,True,False,,,231570
+departamental,21,Puno,T2025_S1,prueba,2024-12,ETS_M_A_M,ETS_M_A_M,ETS,120,c3b8db5070e0a2c581ab79fc0cd4989dfa4bb0675e4549c3bf1dad3a138e5764,pronostico_guardado_fase4,True,False,,,340112
+departamental,22,San Martín,T2025_S1,prueba,2024-12,SARIMA_07,SARIMA_07,SARIMA,120,ded160aa398c5683a6dbe7083269711839dfe654280da9bdc83e7f7ac057cc22,pronostico_guardado_fase4,True,False,,,245704
+departamental,23,Tacna,T2025_S1,prueba,2024-12,SARIMA_05,SARIMA_05,SARIMA,120,44027742457ff3789e6ca80696c81a6c1fd81d339bba4927911cfa17b4a09daf,pronostico_guardado_fase4,True,False,,,935299
+departamental,24,Tumbes,T2025_S1,prueba,2024-12,SARIMA_03,SARIMA_03,SARIMA,120,c65d2f45aa38ae31374997cf7d7da38bd33543bdc5bb9289afa1aace07ef5580,pronostico_guardado_fase4,True,False,,,755510
+departamental,25,Ucayali,T2025_S1,prueba,2024-12,SARIMA_03,SARIMA_03,SARIMA,120,4e7ced03e4950c3171f71c30eaf44d4355dcbd5809fb9aeaf83690f68e7894ec,pronostico_guardado_fase4,True,False,,UserWarning: Non-stationary starting seasonal autoregressive Using zeros as starting parameters.,854245
+nacional,PE,PERÚ,T2025_S1,prueba,2024-12,ETS_M_A_M,ETS_M_A_M,ETS,120,3722de367f9c25591b60f9b43d0747bba92e0e4e7f75d5de9fb68abf9e47f5d7,pronostico_guardado_fase4,True,False,,,267154
+departamental,01,Amazonas,T2025_S2,prueba,2025-06,ETS_A_Ad_A,ETS_A_Ad_A,ETS,126,26df4032e82422609fc5cd2bddee230b9dfd514dc052ba00d0dd05ba6d82d027,reajuste_configuracion_fija,True,False,,,493042
+departamental,02,Áncash,T2025_S2,prueba,2025-06,ETS_M_A_M,ETS_M_A_M,ETS,126,6bf7480122cd142702ec456bca40536e66b2f72e92e892b6f11ec051a370203a,reajuste_configuracion_fija,True,False,,,939472
+departamental,03,Apurímac,T2025_S2,prueba,2025-06,ETS_A_Ad_A,ETS_A_Ad_A,ETS,126,f2d757a83cc1f1df7c67de47a65f08c8fa1773eda532cca8dc9d0356bf6f065e,reajuste_configuracion_fija,True,False,,,508552
+departamental,04,Arequipa,T2025_S2,prueba,2025-06,ETS_A_N_A,ETS_A_N_A,ETS,126,c96df0874a10b8ea94c7b4396d1756621854dd27b0d41d9693d6dca7ae977ac4,reajuste_configuracion_fija,True,False,,,534981
+departamental,05,Ayacucho,T2025_S2,prueba,2025-06,ETS_A_Ad_A,ETS_A_Ad_A,ETS,126,b612b9ad3ad659aa37dcd351a8f6a8e407744c753f957eeea76fc2d680fe8335,reajuste_configuracion_fija,True,False,,,772221
+departamental,06,Cajamarca,T2025_S2,prueba,2025-06,REF_12,REF_12,REFERENCIA,126,4be0ea2800d4d5917279423d8006aef88e5562f36e57fe5518ede2dc1a9638c5,reajuste_configuracion_fija,True,False,,,284712
+departamental,07,Callao,T2025_S2,prueba,2025-06,ETS_A_A_A,ETS_A_A_A,ETS,126,21827ded37d5c79d6900653d168418ea03f740fdb275fae5f6ff4035c975379f,reajuste_configuracion_fija,True,False,,,475949
+departamental,08,Cusco,T2025_S2,prueba,2025-06,REF_12,REF_12,REFERENCIA,126,6ffb06085e4264fc0307cf415aa3fd7a06b17b16218143bfbbbcfc0c8b97fd27,reajuste_configuracion_fija,True,False,,,115750
+departamental,09,Huancavelica,T2025_S2,prueba,2025-06,SARIMA_06,SARIMA_06,SARIMA,126,b78fc2b06d87079afea3597112a7c2201ea88058beeff63982b6a3eaabbd74f6,reajuste_configuracion_fija,True,False,,,11308
+departamental,10,Huánuco,T2025_S2,prueba,2025-06,SARIMA_06,SARIMA_06,SARIMA,126,ed689093fe4ada9e17e51238dc80289927401fd1406543f34f37c854e5a5eecc,reajuste_configuracion_fija,True,False,,,423505
+departamental,11,Ica,T2025_S2,prueba,2025-06,ETS_M_N_M,ETS_M_N_M,ETS,126,3bb628f5ef1c9943491514b970b0cdfcb917278cbd438f0b2cee37f9f2f9f3c4,reajuste_configuracion_fija,True,False,,,158497
+departamental,12,Junín,T2025_S2,prueba,2025-06,SARIMA_02,SARIMA_02,SARIMA,126,4233cd2d5baca5c65a2de72cde74570432f34d2779fd132c1c65b2cdcec70268,reajuste_configuracion_fija,True,False,,,621409
+departamental,13,La Libertad,T2025_S2,prueba,2025-06,ETS_A_Ad_A,ETS_A_Ad_A,ETS,126,9ccadf9dc5b1b7bb8b918da33de24f0f811767cb8bbdbc84588ca76df5d0b269,reajuste_configuracion_fija,True,False,,,665438
+departamental,14,Lambayeque,T2025_S2,prueba,2025-06,ETS_A_N_A,ETS_A_N_A,ETS,126,c6a35797ffb5c068777fa9da2eeb5f0a9441ed05199f47bc0b7059182f9ff0fc,reajuste_configuracion_fija,True,False,,,101241
+departamental,15,Lima,T2025_S2,prueba,2025-06,ETS_M_A_M,ETS_M_A_M,ETS,126,29f9dc7a1dec951ba5769ba2f254364fab3623cd0a58088815eada768463bdd0,reajuste_configuracion_fija,True,False,,,399448
+departamental,16,Loreto,T2025_S2,prueba,2025-06,SARIMA_03,SARIMA_03,SARIMA,126,fed5a5fcc63c1407afa25378498eb79dbcfff351196aff507df0cada07c92398,reajuste_configuracion_fija,True,False,,UserWarning: Non-stationary starting seasonal autoregressive Using zeros as starting parameters.,195087
+departamental,17,Madre de Dios,T2025_S2,prueba,2025-06,SARIMA_02,SARIMA_02,SARIMA,126,f364b920bfaff3ab7b35d21bb8f8dee5c12a33aa85cb65ef93a5ea88b77e5de6,reajuste_configuracion_fija,True,False,,,316730
+departamental,18,Moquegua,T2025_S2,prueba,2025-06,SARIMA_02,SARIMA_02,SARIMA,126,c3e09c7f3e9c38040380fd2e6c75e94c485893c69eec657f1909c8442d677776,reajuste_configuracion_fija,True,False,,,566102
+departamental,19,Pasco,T2025_S2,prueba,2025-06,SARIMA_06,SARIMA_06,SARIMA,126,e2ada0b89aec586939788987f5ea0ad082d33bf7b7665ae4ed58b12167662e94,reajuste_configuracion_fija,True,False,,,52674
+departamental,20,Piura,T2025_S2,prueba,2025-06,ETS_A_N_A,ETS_A_N_A,ETS,126,34db18c6a1c37caf381653cd3f57cf98c5ee0169d1635cdcfcb557fbb8698eb4,reajuste_configuracion_fija,True,False,,,231571
+departamental,21,Puno,T2025_S2,prueba,2025-06,ETS_M_A_M,ETS_M_A_M,ETS,126,e3c4e6e2997f371f7b73c394bb1879fb13d56e0c7597ce5c38535802f50b4301,reajuste_configuracion_fija,True,False,,,340113
+departamental,22,San Martín,T2025_S2,prueba,2025-06,SARIMA_07,SARIMA_07,SARIMA,126,a8bc9fe38bec1856e9def704aa0e28ad511ef48e8905cc24121e536710d2e278,reajuste_configuracion_fija,True,False,,,245705
+departamental,23,Tacna,T2025_S2,prueba,2025-06,SARIMA_05,SARIMA_05,SARIMA,126,2d7a1202c1cd891c38f49fbe3247906e0c3a4cf11d841ea0f2750191ec5e0718,reajuste_configuracion_fija,True,False,,,935300
+departamental,24,Tumbes,T2025_S2,prueba,2025-06,SARIMA_03,SARIMA_03,SARIMA,126,c02cf6d3617678f9d5de96384e0c72318059d76087aaef67f8b9ed7a1713ecfb,reajuste_configuracion_fija,True,False,,,755511
+departamental,25,Ucayali,T2025_S2,prueba,2025-06,SARIMA_03,SARIMA_03,SARIMA,126,b301bd54947ec2112b5a8a669445ea803f2665f53b5448d96e94c3d2a9b5dc75,reajuste_configuracion_fija,True,False,,UserWarning: Non-stationary starting seasonal autoregressive Using zeros as starting parameters.,854246
+nacional,PE,PERÚ,T2025_S2,prueba,2025-06,ETS_M_A_M,ETS_M_A_M,ETS,126,7b7fa5703a5e4c332320fd83e1d1b45b11d9b84d08e92bea7cdde0ad95e26003,reajuste_configuracion_fija,True,False,,,267155
+departamental,01,Amazonas,C2026_PARCIAL,contraste,2025-12,ETS_A_Ad_A,ETS_A_Ad_A,ETS,132,43f7999356e09f351a09473ebf8d2ba01799eea62b16d032b73c8c6c8b41c8bf,reajuste_configuracion_fija,True,False,,,493043
+departamental,02,Áncash,C2026_PARCIAL,contraste,2025-12,ETS_M_A_M,ETS_M_A_M,ETS,132,159c7b82f81fb2c991f88b8e337c86417c305fa1503e7263e0013d2db9e44e19,reajuste_configuracion_fija,True,False,,,939473
+departamental,03,Apurímac,C2026_PARCIAL,contraste,2025-12,ETS_A_Ad_A,ETS_A_Ad_A,ETS,132,e44ff00ea5bada84090c47c1639138843a201a6e865718ad17de9c5c0ab22fa6,reajuste_configuracion_fija,True,False,,,508553
+departamental,04,Arequipa,C2026_PARCIAL,contraste,2025-12,ETS_A_N_A,ETS_A_N_A,ETS,132,f35846d237a9d666d2f870a691e9cf30187efd2d5036030e80cf1992fd05b3c6,reajuste_configuracion_fija,True,False,,,534982
+departamental,05,Ayacucho,C2026_PARCIAL,contraste,2025-12,ETS_A_Ad_A,ETS_A_Ad_A,ETS,132,4c873393c1190bd01012a4bd32b7d3f1c5dd3d448a1fd8eee97c4abe80f67fa4,reajuste_configuracion_fija,True,False,,,772222
+departamental,06,Cajamarca,C2026_PARCIAL,contraste,2025-12,REF_12,REF_12,REFERENCIA,132,04007b17b58ba73b359caa9849fbb248ba924fccc5fef728b3745ccaac47cd66,reajuste_configuracion_fija,True,False,,,284713
+departamental,07,Callao,C2026_PARCIAL,contraste,2025-12,ETS_A_A_A,ETS_A_A_A,ETS,132,b24fe88363eb0f1fda5e26089f277175ee4cb5c332287e54d3d9f94d13a9859f,reajuste_configuracion_fija,True,False,,,475950
+departamental,08,Cusco,C2026_PARCIAL,contraste,2025-12,REF_12,REF_12,REFERENCIA,132,7f4aca2d62d5a83c2327d30ff308a0c6c4b8d85f5ac6cb38c8cced8ce66ecad1,reajuste_configuracion_fija,True,False,,,115751
+departamental,09,Huancavelica,C2026_PARCIAL,contraste,2025-12,SARIMA_06,SARIMA_06,SARIMA,132,36322e41c51f499d4b29e500acacc196b7815041a96c6b306e155bdf08cbee17,reajuste_configuracion_fija,True,False,,,11309
+departamental,10,Huánuco,C2026_PARCIAL,contraste,2025-12,SARIMA_06,SARIMA_06,SARIMA,132,def56e85b468fa165d8ac33b3402b74a9a82277cfbaf6b37a785a8a3e1fc4db8,reajuste_configuracion_fija,True,False,,,423506
+departamental,11,Ica,C2026_PARCIAL,contraste,2025-12,ETS_M_N_M,ETS_M_N_M,ETS,132,286fd25b3d76d4653991cd791e65eba75ed57639c4b73d36b35e8a85b5e9c9bd,reajuste_configuracion_fija,True,False,,,158498
+departamental,12,Junín,C2026_PARCIAL,contraste,2025-12,SARIMA_02,SARIMA_02,SARIMA,132,da3e79f01389fee6d41227b51011ea6d733421fc318d230033191d014a95a6f6,reajuste_configuracion_fija,True,False,,,621410
+departamental,13,La Libertad,C2026_PARCIAL,contraste,2025-12,ETS_A_Ad_A,ETS_A_Ad_A,ETS,132,58381b3d8a0f38c8a6f2ac7081e768b04ef346c46f3915f85f42db18e42868eb,reajuste_configuracion_fija,True,False,,,665439
+departamental,14,Lambayeque,C2026_PARCIAL,contraste,2025-12,ETS_A_N_A,ETS_A_N_A,ETS,132,c17844f8e740f9e390636f85e40fc7c9be76c0a4dff0f87e0ee37b6081d432f6,reajuste_configuracion_fija,True,False,,,101242
+departamental,15,Lima,C2026_PARCIAL,contraste,2025-12,ETS_M_A_M,ETS_M_A_M,ETS,132,9eadd02d8b7d2564ed148f997ef482e0d99b040778e24dfdca6be21ebc8c963f,reajuste_configuracion_fija,True,False,,,399449
+departamental,16,Loreto,C2026_PARCIAL,contraste,2025-12,SARIMA_03,SARIMA_03,SARIMA,132,e8022fdfcbc5b1bb275a23cdad6009a2bcd5d462b672dc33fd2a225e78b904f7,reajuste_configuracion_fija,True,False,,UserWarning: Non-stationary starting seasonal autoregressive Using zeros as starting parameters.,195088
+departamental,17,Madre de Dios,C2026_PARCIAL,contraste,2025-12,SARIMA_02,SARIMA_02,SARIMA,132,f67916f05b8098984f48ed86e60760c7336f640eb9a1804ffeca7a0528e3b8ca,reajuste_configuracion_fija,True,False,,,316731
+departamental,18,Moquegua,C2026_PARCIAL,contraste,2025-12,SARIMA_02,SARIMA_02,SARIMA,132,fd1add1649418950c457f3ee2148325a94fb190b0229d6d7f997ccd7ef7d6a40,reajuste_configuracion_fija,True,False,,,566103
+departamental,19,Pasco,C2026_PARCIAL,contraste,2025-12,SARIMA_06,SARIMA_06,SARIMA,132,1110f03c313471a238ec04ff33ed76bbefe6819fc584c4b1e6f6706c6c906504,reajuste_configuracion_fija,True,False,,,52675
+departamental,20,Piura,C2026_PARCIAL,contraste,2025-12,ETS_A_N_A,ETS_A_N_A,ETS,132,ed03481080f35b0a0ad1256963a8d2b78fdec7be320c8f901e92c8775c25c0ee,reajuste_configuracion_fija,True,False,,,231572
+departamental,21,Puno,C2026_PARCIAL,contraste,2025-12,ETS_M_A_M,ETS_M_A_M,ETS,132,52b630dcf19f262a469897c751a853e95512b0d9d7eb11560d83395a331d76cb,reajuste_configuracion_fija,True,False,,,340114
+departamental,22,San Martín,C2026_PARCIAL,contraste,2025-12,SARIMA_07,SARIMA_07,SARIMA,132,8eeb55f8b2a6abe50d80e318faac0711ac5ddfe4d086ac95eb6cc113ce4dc418,reajuste_configuracion_fija,True,False,,,245706
+departamental,23,Tacna,C2026_PARCIAL,contraste,2025-12,SARIMA_05,SARIMA_05,SARIMA,132,5e53991cffbbf385f5d45b72d4883c159c7ed4efc2b28b5e36a7f63356aa37ac,reajuste_configuracion_fija,True,False,,,935301
+departamental,24,Tumbes,C2026_PARCIAL,contraste,2025-12,SARIMA_03,SARIMA_03,SARIMA,132,bc3108f957c24794476878cc1c370c7c79468dacde0ceaa4b6d34c1cf112daa2,reajuste_configuracion_fija,True,False,,,755512
+departamental,25,Ucayali,C2026_PARCIAL,contraste,2025-12,SARIMA_03,REF_12,REFERENCIA,132,012b6d58f7cf8bae671447edf6758fe74221e1518219fb8945d6a5d8b977b6ca,reajuste_configuracion_fija,True,True,AjusteRechazado: Convergencia o parámetros no válidos.,,854247
+nacional,PE,PERÚ,C2026_PARCIAL,contraste,2025-12,ETS_M_A_M,ETS_M_A_M,ETS,132,a197024e0553fe2c0a4d757f8c26f3788375aac2f4a61a24641179e2c69fc3ac,reajuste_configuracion_fija,True,False,,,267156

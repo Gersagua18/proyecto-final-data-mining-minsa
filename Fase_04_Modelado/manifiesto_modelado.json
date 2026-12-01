@@ -1,0 +1,477 @@
+[
+  {
+    "archivo": "configuracion/contrato_ejecucion.json",
+    "bytes": 2448,
+    "sha256": "a421d16d537de136f8978d8be26b33156f0e54de0ebbde85207a2e5cead51f67"
+  },
+  {
+    "archivo": "configuracion/protocolo_modelado.json",
+    "bytes": 6058,
+    "sha256": "c0293507aa09ea58f71947e65092fb8d68117fe55159d847add7ff2810d7a494"
+  },
+  {
+    "archivo": "configuracion/seleccion_congelada.json",
+    "bytes": 28173,
+    "sha256": "2e297c09fb677752bd2d3ad3a54f787b40df1790025ab4e9eb456112cc5de3b6"
+  },
+  {
+    "archivo": "Consultar_modelo.cmd",
+    "bytes": 433,
+    "sha256": "f01e6656e5dbfb5e579f6453aa1cda6f12094dd87e7feb9cd2b31eb1af8f401e"
+  },
+  {
+    "archivo": "graficos/01_wape_por_territorio.png",
+    "bytes": 129332,
+    "sha256": "cf422c9da9fb493cee9151390f48845ac6ac7c536cf9837cb93293fa6195f8fb"
+  },
+  {
+    "archivo": "graficos/02_validacion_nacional_moquegua.png",
+    "bytes": 264842,
+    "sha256": "32d96a03c7782e953bb3cca6d4dcc1d291caf511026a2457166f82bb5649ba6d"
+  },
+  {
+    "archivo": "graficos/03_error_por_horizonte.png",
+    "bytes": 98180,
+    "sha256": "83dcb7f18859b3df460aba694a522160f5426d485a8d582aa70d6711a461ede4"
+  },
+  {
+    "archivo": "graficos/04_residuos_y_acf.png",
+    "bytes": 242498,
+    "sha256": "f717e54ae8e8de32c09f30665cc117e3c18892ba4f60c12f61fab026d7661bbb"
+  },
+  {
+    "archivo": "Guia_Modelo_Entrenado_y_Pruebas.docx",
+    "bytes": 102863,
+    "sha256": "638b998e6f43d09286600ceab49fe957f6258abf117273ff5e6ea75e936fd4c1"
+  },
+  {
+    "archivo": "Guia_Modelo_Entrenado_y_Pruebas.md",
+    "bytes": 9858,
+    "sha256": "e541f9964671dc8eac44768cb1a210d13b6f198f3a66e5894cbfb80d1c97826c"
+  },
+  {
+    "archivo": "Guia_Modelo_Entrenado_y_Pruebas.pdf",
+    "bytes": 184853,
+    "sha256": "e617ccfb3ba742c6d4bafe12deee9128772e418f9a7d91637a5b5ebf2789a8f9"
+  },
+  {
+    "archivo": "Guia_Modelo_Entrenado_y_Pruebas.txt",
+    "bytes": 9858,
+    "sha256": "e541f9964671dc8eac44768cb1a210d13b6f198f3a66e5894cbfb80d1c97826c"
+  },
+  {
+    "archivo": "Informe_Fase_04_Modelado_MINSA.docx",
+    "bytes": 776373,
+    "sha256": "e7d5ac51334ae979919061b6d4c27c513384c18088d6c04d3746dd883711d5bb"
+  },
+  {
+    "archivo": "Informe_Fase_04_Modelado_MINSA.md",
+    "bytes": 32466,
+    "sha256": "ab3817411694e8dd70ac7d6846eccd94393d9fa948642e99e44e40193a0f7e50"
+  },
+  {
+    "archivo": "Informe_Fase_04_Modelado_MINSA.pdf",
+    "bytes": 1003259,
+    "sha256": "778d19e0b4318c5bc06323fe8bb63ab327db17019e4c88ea938c0af8adb63e99"
+  },
+  {
+    "archivo": "Informe_Fase_04_Modelado_MINSA.txt",
+    "bytes": 32466,
+    "sha256": "ab3817411694e8dd70ac7d6846eccd94393d9fa948642e99e44e40193a0f7e50"
+  },
+  {
+    "archivo": "LEEME.txt",
+    "bytes": 5287,
+    "sha256": "b1b470d771773b222b5222bbc058365045e8342ec21a7e71a2fa362d02b2e36f"
+  },
+  {
+    "archivo": "Metodologias_y_programacion_Fase_04.md",
+    "bytes": 6414,
+    "sha256": "5daf2fc8d60170ee2fea02c44cc022bb62719750897f90b083b4f9b154c99b56"
+  },
+  {
+    "archivo": "Metodologias_y_programacion_Fase_04.txt",
+    "bytes": 6414,
+    "sha256": "5daf2fc8d60170ee2fea02c44cc022bb62719750897f90b083b4f9b154c99b56"
+  },
+  {
+    "archivo": "modelos/departamental_01.pkl.gz",
+    "bytes": 16232,
+    "sha256": "0940bd643b8ad02dc90501a494872c372acda20cb610025734bddb6f25b0a4ba"
+  },
+  {
+    "archivo": "modelos/departamental_02.pkl.gz",
+    "bytes": 16043,
+    "sha256": "1adabe960c1a8a895031875e968a7944b0489ad634a464ba14ca6df4939f7599"
+  },
+  {
+    "archivo": "modelos/departamental_03.pkl.gz",
+    "bytes": 16127,
+    "sha256": "097d35842299372f929b2b9f378c052a5868dd8b3ed870c58e1eaaf08c71e80d"
+  },
+  {
+    "archivo": "modelos/departamental_04.pkl.gz",
+    "bytes": 13412,
+    "sha256": "3ebf7f647ca6650c2532794060be6964138ebe4cc08263df1ca7a5955bb8e99d"
+  },
+  {
+    "archivo": "modelos/departamental_05.pkl.gz",
+    "bytes": 16360,
+    "sha256": "6bdfb810e3a8f801d6749cef204563f7b4c528a0bbf5bac10ee2a9648a65c963"
+  },
+  {
+    "archivo": "modelos/departamental_06.pkl.gz",
+    "bytes": 1047,
+    "sha256": "68861c7648d965350260f189eafe9a789b1bfa34598d69491db75ae1f46b0672"
+  },
+  {
+    "archivo": "modelos/departamental_07.pkl.gz",
+    "bytes": 15875,
+    "sha256": "3fc6c981bf0f1ce79c42a286b416bd9438688326eb35943b74df2365b9f92a0e"
+  },
+  {
+    "archivo": "modelos/departamental_08.pkl.gz",
+    "bytes": 1038,
+    "sha256": "33e6be52ece1ec1aadf43374284caa50af7b1d7905c02c10324fbe81d740719f"
+  },
+  {
+    "archivo": "modelos/departamental_09.pkl.gz",
+    "bytes": 300748,
+    "sha256": "7609b5666aba1629ec316683c6ddb7c521f5ce8a6e42b1ffdf0309b694dc8240"
+  },
+  {
+    "archivo": "modelos/departamental_10.pkl.gz",
+    "bytes": 301872,
+    "sha256": "f62f9f816a89e812ebfd21559f98bd2099fa1fd7ef264b32039bada49984dc34"
+  },
+  {
+    "archivo": "modelos/departamental_11.pkl.gz",
+    "bytes": 13376,
+    "sha256": "7f519161cabbfe64e2fbe95490ec5d78704932fc75338b2c9ccdf75b3197d897"
+  },
+  {
+    "archivo": "modelos/departamental_12.pkl.gz",
+    "bytes": 3589994,
+    "sha256": "abc8210d494afd07167ed38883b116f35d0e721c40556bd73f9054b98d9e7182"
+  },
+  {
+    "archivo": "modelos/departamental_13.pkl.gz",
+    "bytes": 15555,
+    "sha256": "53c54694c583cf87fba1f834a765f538e1c618bfba02b62f6019978c19fa3779"
+  },
+  {
+    "archivo": "modelos/departamental_14.pkl.gz",
+    "bytes": 12574,
+    "sha256": "86b7d52d24daeaf9128bdbcb09f02c4299b184a19567cc1b642d07e712eab2aa"
+  },
+  {
+    "archivo": "modelos/departamental_15.pkl.gz",
+    "bytes": 14996,
+    "sha256": "ea268a26307c4230a64e8661b242eea4da25fec2c2b240c53d939c8f87675d5d"
+  },
+  {
+    "archivo": "modelos/departamental_16.pkl.gz",
+    "bytes": 392786,
+    "sha256": "2e5385fbdb865b90c6ee6ec7a8b82e0251fc7bd915bda1193217b1c09824ff06"
+  },
+  {
+    "archivo": "modelos/departamental_17.pkl.gz",
+    "bytes": 4032392,
+    "sha256": "d98628a166e06c8637215935806525dc0c3d2930dfcc0d5bd685a77adcd98fec"
+  },
+  {
+    "archivo": "modelos/departamental_18.pkl.gz",
+    "bytes": 4178662,
+    "sha256": "0114e3ce156ca4d63cd5c667052cff7e857cd93861c8efbeb795ffce296c1488"
+  },
+  {
+    "archivo": "modelos/departamental_19.pkl.gz",
+    "bytes": 298117,
+    "sha256": "161a42e56a8cb26739575fc036b6cbfb11300a47bda44a5e6567f69a7f8ed1c1"
+  },
+  {
+    "archivo": "modelos/departamental_20.pkl.gz",
+    "bytes": 12609,
+    "sha256": "e2397a462eb503018cd7e14f38ddf1ea5e3b80fc39d5d642eda391688f3bb59a"
+  },
+  {
+    "archivo": "modelos/departamental_21.pkl.gz",
+    "bytes": 16134,
+    "sha256": "40aecbca10898d2bdff522204bdd604778b8b261f270115f345f7dcaefa07f35"
+  },
+  {
+    "archivo": "modelos/departamental_22.pkl.gz",
+    "bytes": 1503032,
+    "sha256": "f4630c59cd706ad4c5fad28973fbe81e52329a437f5c109fcc403235d565b552"
+  },
+  {
+    "archivo": "modelos/departamental_23.pkl.gz",
+    "bytes": 569304,
+    "sha256": "c27253da5c491db15cb566f1909c686f09c8202e2af1365489c27491982e048f"
+  },
+  {
+    "archivo": "modelos/departamental_24.pkl.gz",
+    "bytes": 272052,
+    "sha256": "7fbde1134016f064432653bb74d68e155faac25f3338ae6da18112d3c9e6cf62"
+  },
+  {
+    "archivo": "modelos/departamental_25.pkl.gz",
+    "bytes": 479831,
+    "sha256": "5a1c2ed990afdc56bd43f755b2868580e4a6d94ab38a2411d46b49b231dad744"
+  },
+  {
+    "archivo": "modelos/nacional_PE.pkl.gz",
+    "bytes": 15925,
+    "sha256": "a38fe0129ba61e5ae9fb74f62ad40d95c13bf702baf605134382a3768aae1531"
+  },
+  {
+    "archivo": "predicciones/reservados_2025_S1_sin_objetivos.csv",
+    "bytes": 28485,
+    "sha256": "500fd7b7b318bd0134527027e3361c9995791f4d6a1718bb51b5f994d3a4bd0c"
+  },
+  {
+    "archivo": "predicciones/validacion_referencia.csv",
+    "bytes": 59105,
+    "sha256": "95c74362531e4b09e8f611ae7c38a1bc4b464a842cf7f863f2b2cefce7d946a4"
+  },
+  {
+    "archivo": "predicciones/validacion_seleccionados.csv",
+    "bytes": 59668,
+    "sha256": "b3004f66a829908ec1cbf449388dcb7b3c7cd7dbab9042c4c516cfe4ef337aa9"
+  },
+  {
+    "archivo": "predicciones/validacion_todos_candidatos.csv",
+    "bytes": 603531,
+    "sha256": "f9defef08c48dea41a80af2aed790a200444e9ce142dc915597a63d8c21adacd"
+  },
+  {
+    "archivo": "programacion/consultar_modelo.py",
+    "bytes": 7632,
+    "sha256": "ac0b8f42fafc726b70a8bdf052ab2269006fbda835a82c94f68bfee20df643be"
+  },
+  {
+    "archivo": "programacion/diagnosticar_historia.py",
+    "bytes": 2198,
+    "sha256": "2852d40f2c3064f6a40caded7be07d9e65043fdefbe4879ad39d0647f265b333"
+  },
+  {
+    "archivo": "programacion/graficar_modelos.py",
+    "bytes": 5323,
+    "sha256": "9f5458af876440f31ed00439676610a6e41f5ebc80a3c6e382e9e7a640565e7f"
+  },
+  {
+    "archivo": "programacion/modelar.py",
+    "bytes": 14789,
+    "sha256": "d618687103cad478e70df3633c5b5ef12abc5e671b2e08603933e62fa4af4969"
+  },
+  {
+    "archivo": "programacion/modelos_pronostico.py",
+    "bytes": 8237,
+    "sha256": "46321f960c74e87d635d48a7f9c8d3de35abcf49037d9ae8ba6cf5bd47ca488f"
+  },
+  {
+    "archivo": "programacion/requirements.txt",
+    "bytes": 98,
+    "sha256": "7cd54583fc776bb9f3e718c17ebe320e05f472dd41af42a5652c1ea5e1aff1c7"
+  },
+  {
+    "archivo": "programacion/verificar_modelos.py",
+    "bytes": 10855,
+    "sha256": "3823c5e53815e42ea59378e5648b2c519e73a64485a2f5b375cb983304c3ba32"
+  },
+  {
+    "archivo": "resultados/ajustes_validacion.csv",
+    "bytes": 1117648,
+    "sha256": "f27ef50eec00ef0893c540ba635bf6c164494bb78d103b0da1d205013abf95d1"
+  },
+  {
+    "archivo": "resultados/comparacion_candidatos_2024.csv",
+    "bytes": 44965,
+    "sha256": "2863d4d4064dfa01a9062c6490f09b01546bfe73ead3b54853ddf2ea2ccec818"
+  },
+  {
+    "archivo": "resultados/correlaciones_historia_2015_2023.csv",
+    "bytes": 190461,
+    "sha256": "1a93319c62474cd8906f0afc95b43c2ea0856cd55179af9be5dec4c3d7f0eec6"
+  },
+  {
+    "archivo": "resultados/diagnostico_historia_2015_2023.csv",
+    "bytes": 18984,
+    "sha256": "cac3a0982e6b05e77d176b77fffb2f871917bbaf5373a9ac500af3bf4204d78e"
+  },
+  {
+    "archivo": "resultados/diagnosticos_residuos.csv",
+    "bytes": 5800,
+    "sha256": "8b1ad62c4927b527ebf72f8189b6616dab309305614db6268d182675c3591f84"
+  },
+  {
+    "archivo": "resultados/entorno_modelado.json",
+    "bytes": 192,
+    "sha256": "c3b47693953b4b61a9c062713fd7930541c32217ea2aabf56acdc637655db077"
+  },
+  {
+    "archivo": "resultados/metricas_horizonte.csv",
+    "bytes": 2552,
+    "sha256": "5a047880f5790843b05b5d786e3eef1e32afcd83a1d41f72c08f9d2459befa05"
+  },
+  {
+    "archivo": "resultados/metricas_validacion.csv",
+    "bytes": 1504,
+    "sha256": "e182ed8909b226abac5bc7901757eccb3532ea3c638146b030812732a6e218e7"
+  },
+  {
+    "archivo": "resultados/parametros_modelos_refit.csv",
+    "bytes": 37022,
+    "sha256": "87eb2bcf1ffa782491a5c971723983b07916cca6fc65a5c7baa0dd81b575c4c7"
+  },
+  {
+    "archivo": "resultados/resumen_modelado.json",
+    "bytes": 6857,
+    "sha256": "77b76e6519e76d0db23b63d08a578dfa4823bc745a4f39f223f160ecc92ddac9"
+  },
+  {
+    "archivo": "resultados/revision_cierre_modelo.json",
+    "bytes": 7058,
+    "sha256": "2994ab0466294aede544ba2a5fceb1c0c4e60183c7a79ff9d7196272e6e99ded"
+  },
+  {
+    "archivo": "resultados/seleccion_por_serie.csv",
+    "bytes": 13224,
+    "sha256": "6a801573cd3313a390c6314a74427df9631210dfe53361f18f0f6c43abe19ca5"
+  },
+  {
+    "archivo": "resultados/series/departamental_01.json",
+    "bytes": 163179,
+    "sha256": "5a1479a690febb52bc4a9d5abad5e910f2957708c7618028f169d3f83e951e38"
+  },
+  {
+    "archivo": "resultados/series/departamental_02.json",
+    "bytes": 163217,
+    "sha256": "6132fa054869ff1d5123d13ecb6fa87edb9649a2d462ee5c9bb67881f69d33b5"
+  },
+  {
+    "archivo": "resultados/series/departamental_03.json",
+    "bytes": 163563,
+    "sha256": "67969e9b030d1b8a8db442838d5e410a42967bde465cb7e72013ded7749a09d7"
+  },
+  {
+    "archivo": "resultados/series/departamental_04.json",
+    "bytes": 162720,
+    "sha256": "de095aea0b2951dee766979a84cb7babb9259faa1683d0c5d38fed32a3ad952f"
+  },
+  {
+    "archivo": "resultados/series/departamental_05.json",
+    "bytes": 163184,
+    "sha256": "6f9f9ed1eb24617df31d02604c57e81d004109f8f0f645a711a35cf9e7c4995f"
+  },
+  {
+    "archivo": "resultados/series/departamental_06.json",
+    "bytes": 158212,
+    "sha256": "fb827008c1cc9fa759dff45e8a7cbdbd027bb168c8ebc68c1e956363ed01515a"
+  },
+  {
+    "archivo": "resultados/series/departamental_07.json",
+    "bytes": 162421,
+    "sha256": "959aefa613a6610a63da559e4fbda15bbe40ca5b2673696a5949353252e1f32b"
+  },
+  {
+    "archivo": "resultados/series/departamental_08.json",
+    "bytes": 156935,
+    "sha256": "55d179d0184097948613f96f04a73646218f1cfbc0143f2e0d88c7cca24a2b0c"
+  },
+  {
+    "archivo": "resultados/series/departamental_09.json",
+    "bytes": 159297,
+    "sha256": "d5c013b732642ef91c9d4cd1e5d8e84e3ce2060d9454dce28b4226d8348f6292"
+  },
+  {
+    "archivo": "resultados/series/departamental_10.json",
+    "bytes": 158685,
+    "sha256": "13a5027c63aa3ffbad0b38806b9428ce5dac9f03cfbb7e57d2118e0c9ce3ef36"
+  },
+  {
+    "archivo": "resultados/series/departamental_11.json",
+    "bytes": 161245,
+    "sha256": "6f2204b9eac50024f17ba26991fa75e3d6bdd5fda95c4202d3ca15d98ca640d3"
+  },
+  {
+    "archivo": "resultados/series/departamental_12.json",
+    "bytes": 158503,
+    "sha256": "a6d3de79bdfd833082fb1516d1a15c820fc83c2f3dd9f356020cb01e90b65305"
+  },
+  {
+    "archivo": "resultados/series/departamental_13.json",
+    "bytes": 164794,
+    "sha256": "00f93169a1cc3156017c359a45a49f152386a6f72ededc9cb508f68c89ea7b38"
+  },
+  {
+    "archivo": "resultados/series/departamental_14.json",
+    "bytes": 162925,
+    "sha256": "4d0a8bfc2e47728e974dea3568ecd3e71442efbfc397916b6b9edef4641cc681"
+  },
+  {
+    "archivo": "resultados/series/departamental_15.json",
+    "bytes": 162031,
+    "sha256": "816233fb25090d1f7963a636316bd69a9cc4afa932eb7420669f7c3d27228f30"
+  },
+  {
+    "archivo": "resultados/series/departamental_16.json",
+    "bytes": 158974,
+    "sha256": "961f4389769e9ae78c03b0e78e5fa8e3ddbc8f11ee615f276452858d66f827d3"
+  },
+  {
+    "archivo": "resultados/series/departamental_17.json",
+    "bytes": 159996,
+    "sha256": "fb7be936dd31f2c9f3c9823ad9d3f99741d28f6bcfb84c45ac457a9ccfea550c"
+  },
+  {
+    "archivo": "resultados/series/departamental_18.json",
+    "bytes": 158384,
+    "sha256": "cacf437c2df93283fca1620a961c013c814c18cebcc0dfb6d739e9b2c5fe78f5"
+  },
+  {
+    "archivo": "resultados/series/departamental_19.json",
+    "bytes": 154595,
+    "sha256": "f3cc06b349e02d6916b3416a6dc5a9a8b957728dfd94b974163ae7b7b7c437be"
+  },
+  {
+    "archivo": "resultados/series/departamental_20.json",
+    "bytes": 161526,
+    "sha256": "6f0c51022c6805ea1ccf08fdbb58da08371b2e2a6736e3c1f120968df8013a33"
+  },
+  {
+    "archivo": "resultados/series/departamental_21.json",
+    "bytes": 162297,
+    "sha256": "f27f9168018428c07dba8fa86d2d4b65f286cc23f3bd211ddaec3bc9809160df"
+  },
+  {
+    "archivo": "resultados/series/departamental_22.json",
+    "bytes": 153485,
+    "sha256": "cc786d05ac8fd63995e1ac34b4e2696868f212164d180d437b53c99304f2bb04"
+  },
+  {
+    "archivo": "resultados/series/departamental_23.json",
+    "bytes": 157633,
+    "sha256": "a9dead7212f605ae4c82ec8b3f1329918300e3b95df6a17ff3ab6cf1849e76cb"
+  },
+  {
+    "archivo": "resultados/series/departamental_24.json",
+    "bytes": 157935,
+    "sha256": "849ba134e1504f375ab9ded291f521c8a945ccc6e8a24e5478b2fa6ae6f0dca0"
+  },
+  {
+    "archivo": "resultados/series/departamental_25.json",
+    "bytes": 158865,
+    "sha256": "c34bfcb1329662f8b43d618894b994609064399cc27aa600275e3f36aeec62e9"
+  },
+  {
+    "archivo": "resultados/series/nacional_PE.json",
+    "bytes": 158722,
+    "sha256": "754ab73796ce21b10363e54e99170fc5010c78e5c6c4aa60f0ba34441472754e"
+  },
+  {
+    "archivo": "resultados/verificacion_tecnica.json",
+    "bytes": 1452,
+    "sha256": "8ee56d90d7dcfa88bd1e0b81da45b8b107dbd6e32fe0b6fbb1d16c63db9d090d"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-11-30",
+  "origen": "2026-05",
+  "horizonte": 6,
+  "uso": "Demostración histórica académica",
+  "seleccion_sha256": "2e297c09fb677752bd2d3ad3a54f787b40df1790025ab4e9eb456112cc5de3b6",
+  "codigo_sha256": "0efcd8e372ab03534b5d494f4aa02fb10374c73b9c463276b46d85d219f04b77",
+  "insumos": [
+    {
+      "archivo": "Fase_04_Modelado/configuracion/seleccion_congelada.json",
+      "sha256": "2e297c09fb677752bd2d3ad3a54f787b40df1790025ab4e9eb456112cc5de3b6"
+    },
+    {
+      "archivo": "Fase_04_Modelado/programacion/modelos_pronostico.py",
+      "sha256": "46321f960c74e87d635d48a7f9c8d3de35abcf49037d9ae8ba6cf5bd47ca488f"
+    },
+    {
+      "archivo": "Fase_03_Preparacion_Datos/programacion/datos_temporales.py",
+      "sha256": "150e219d8a114ed322f57cbe1d58c100a4da2989792426a52d439e084fdb096d"
+    },
+    {
+      "archivo": "Fase_03_Preparacion_Datos/datos_preparados/protocolo_temporal.json",
+      "sha256": "a062abfd9128177556016d99a1aa65ff6b91ebc28a55d3dad8c0b963d5455a0a"
+    },
+    {
+      "archivo": "Fase_03_Preparacion_Datos/datos_preparados/ventanas/DEMO2026/departamental/historia.csv",
+      "sha256": "cb1d6ba554bb8fd99dfed9740e2b17572e94a9e47fe83fb3265d24039a42b49a"
+    },
+    {
+      "archivo": "Fase_03_Preparacion_Datos/datos_preparados/ventanas/DEMO2026/departamental/entradas.csv",
+      "sha256": "6a79312fad26ac6dfc9d509cf0ceb7d77774a13461fa6a424e5315ae5f2551c4"
+    },
+    {
+      "archivo": "Fase_03_Preparacion_Datos/datos_preparados/ventanas/DEMO2026/nacional/historia.csv",
+      "sha256": "83a450f1f44ad607389f178870d0a125e11fa5874825cad097406d5ce8ec2d49"
+    },
+    {
+      "archivo": "Fase_03_Preparacion_Datos/datos_preparados/ventanas/DEMO2026/nacional/entradas.csv",
+      "sha256": "c790ba9c79fc881b16a4b382b70e17c9c8cb9bf083a39144a24dd485b39ae1ed"
+    }
+  ],
+  "ventana": "DEMO2026",
+  "regla_respaldo": "REF_12 si falla ajuste o intervalos, sin nueva búsqueda.",
+  "objetivos_observados": false
+}

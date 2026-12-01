@@ -1,0 +1,3563 @@
+﻿nivel,id_serie,departamento,fecha_mes,anio,mes,nacidos_vivos
+departamental,01,Amazonas,2015-01-01,2015,1,356
+departamental,01,Amazonas,2015-02-01,2015,2,381
+departamental,01,Amazonas,2015-03-01,2015,3,401
+departamental,01,Amazonas,2015-04-01,2015,4,432
+departamental,01,Amazonas,2015-05-01,2015,5,403
+departamental,01,Amazonas,2015-06-01,2015,6,389
+departamental,01,Amazonas,2015-07-01,2015,7,456
+departamental,01,Amazonas,2015-08-01,2015,8,409
+departamental,01,Amazonas,2015-09-01,2015,9,437
+departamental,01,Amazonas,2015-10-01,2015,10,418
+departamental,01,Amazonas,2015-11-01,2015,11,412
+departamental,01,Amazonas,2015-12-01,2015,12,448
+departamental,01,Amazonas,2016-01-01,2016,1,470
+departamental,01,Amazonas,2016-02-01,2016,2,406
+departamental,01,Amazonas,2016-03-01,2016,3,499
+departamental,01,Amazonas,2016-04-01,2016,4,436
+departamental,01,Amazonas,2016-05-01,2016,5,475
+departamental,01,Amazonas,2016-06-01,2016,6,425
+departamental,01,Amazonas,2016-07-01,2016,7,500
+departamental,01,Amazonas,2016-08-01,2016,8,501
+departamental,01,Amazonas,2016-09-01,2016,9,477
+departamental,01,Amazonas,2016-10-01,2016,10,496
+departamental,01,Amazonas,2016-11-01,2016,11,439
+departamental,01,Amazonas,2016-12-01,2016,12,460
+departamental,01,Amazonas,2017-01-01,2017,1,455
+departamental,01,Amazonas,2017-02-01,2017,2,505
+departamental,01,Amazonas,2017-03-01,2017,3,500
+departamental,01,Amazonas,2017-04-01,2017,4,517
+departamental,01,Amazonas,2017-05-01,2017,5,532
+departamental,01,Amazonas,2017-06-01,2017,6,492
+departamental,01,Amazonas,2017-07-01,2017,7,446
+departamental,01,Amazonas,2017-08-01,2017,8,468
+departamental,01,Amazonas,2017-09-01,2017,9,504
+departamental,01,Amazonas,2017-10-01,2017,10,513
+departamental,01,Amazonas,2017-11-01,2017,11,496
+departamental,01,Amazonas,2017-12-01,2017,12,479
+departamental,01,Amazonas,2018-01-01,2018,1,486
+departamental,01,Amazonas,2018-02-01,2018,2,435
+departamental,01,Amazonas,2018-03-01,2018,3,498
+departamental,01,Amazonas,2018-04-01,2018,4,522
+departamental,01,Amazonas,2018-05-01,2018,5,495
+departamental,01,Amazonas,2018-06-01,2018,6,426
+departamental,01,Amazonas,2018-07-01,2018,7,451
+departamental,01,Amazonas,2018-08-01,2018,8,464
+departamental,01,Amazonas,2018-09-01,2018,9,507
+departamental,01,Amazonas,2018-10-01,2018,10,513
+departamental,01,Amazonas,2018-11-01,2018,11,402
+departamental,01,Amazonas,2018-12-01,2018,12,475
+departamental,01,Amazonas,2019-01-01,2019,1,496
+departamental,01,Amazonas,2019-02-01,2019,2,454
+departamental,01,Amazonas,2019-03-01,2019,3,497
+departamental,01,Amazonas,2019-04-01,2019,4,462
+departamental,01,Amazonas,2019-05-01,2019,5,500
+departamental,01,Amazonas,2019-06-01,2019,6,469
+departamental,01,Amazonas,2019-07-01,2019,7,476
+departamental,01,Amazonas,2019-08-01,2019,8,460
+departamental,01,Amazonas,2019-09-01,2019,9,483
+departamental,01,Amazonas,2019-10-01,2019,10,489
+departamental,01,Amazonas,2019-11-01,2019,11,461
+departamental,01,Amazonas,2019-12-01,2019,12,456
+departamental,01,Amazonas,2020-01-01,2020,1,543
+departamental,01,Amazonas,2020-02-01,2020,2,475
+departamental,01,Amazonas,2020-03-01,2020,3,431
+departamental,01,Amazonas,2020-04-01,2020,4,400
+departamental,01,Amazonas,2020-05-01,2020,5,390
+departamental,01,Amazonas,2020-06-01,2020,6,382
+departamental,01,Amazonas,2020-07-01,2020,7,370
+departamental,01,Amazonas,2020-08-01,2020,8,371
+departamental,01,Amazonas,2020-09-01,2020,9,345
+departamental,01,Amazonas,2020-10-01,2020,10,491
+departamental,01,Amazonas,2020-11-01,2020,11,494
+departamental,01,Amazonas,2020-12-01,2020,12,421
+departamental,01,Amazonas,2021-01-01,2021,1,429
+departamental,01,Amazonas,2021-02-01,2021,2,386
+departamental,01,Amazonas,2021-03-01,2021,3,415
+departamental,01,Amazonas,2021-04-01,2021,4,483
+departamental,01,Amazonas,2021-05-01,2021,5,496
+departamental,01,Amazonas,2021-06-01,2021,6,473
+departamental,01,Amazonas,2021-07-01,2021,7,479
+departamental,01,Amazonas,2021-08-01,2021,8,489
+departamental,01,Amazonas,2021-09-01,2021,9,508
+departamental,01,Amazonas,2021-10-01,2021,10,464
+departamental,01,Amazonas,2021-11-01,2021,11,492
+departamental,01,Amazonas,2021-12-01,2021,12,508
+departamental,01,Amazonas,2022-01-01,2022,1,524
+departamental,01,Amazonas,2022-02-01,2022,2,486
+departamental,01,Amazonas,2022-03-01,2022,3,512
+departamental,01,Amazonas,2022-04-01,2022,4,523
+departamental,01,Amazonas,2022-05-01,2022,5,529
+departamental,01,Amazonas,2022-06-01,2022,6,428
+departamental,01,Amazonas,2022-07-01,2022,7,481
+departamental,01,Amazonas,2022-08-01,2022,8,463
+departamental,01,Amazonas,2022-09-01,2022,9,499
+departamental,01,Amazonas,2022-10-01,2022,10,434
+departamental,01,Amazonas,2022-11-01,2022,11,396
+departamental,01,Amazonas,2022-12-01,2022,12,398
+departamental,01,Amazonas,2023-01-01,2023,1,418
+departamental,01,Amazonas,2023-02-01,2023,2,399
+departamental,01,Amazonas,2023-03-01,2023,3,468
+departamental,01,Amazonas,2023-04-01,2023,4,383
+departamental,01,Amazonas,2023-05-01,2023,5,439
+departamental,01,Amazonas,2023-06-01,2023,6,414
+departamental,01,Amazonas,2023-07-01,2023,7,452
+departamental,01,Amazonas,2023-08-01,2023,8,445
+departamental,01,Amazonas,2023-09-01,2023,9,445
+departamental,01,Amazonas,2023-10-01,2023,10,404
+departamental,01,Amazonas,2023-11-01,2023,11,454
+departamental,01,Amazonas,2023-12-01,2023,12,459
+departamental,01,Amazonas,2024-01-01,2024,1,426
+departamental,01,Amazonas,2024-02-01,2024,2,410
+departamental,01,Amazonas,2024-03-01,2024,3,483
+departamental,01,Amazonas,2024-04-01,2024,4,452
+departamental,01,Amazonas,2024-05-01,2024,5,419
+departamental,01,Amazonas,2024-06-01,2024,6,434
+departamental,01,Amazonas,2024-07-01,2024,7,387
+departamental,01,Amazonas,2024-08-01,2024,8,421
+departamental,01,Amazonas,2024-09-01,2024,9,461
+departamental,01,Amazonas,2024-10-01,2024,10,431
+departamental,01,Amazonas,2024-11-01,2024,11,392
+departamental,01,Amazonas,2024-12-01,2024,12,438
+departamental,01,Amazonas,2025-01-01,2025,1,454
+departamental,01,Amazonas,2025-02-01,2025,2,369
+departamental,01,Amazonas,2025-03-01,2025,3,435
+departamental,01,Amazonas,2025-04-01,2025,4,463
+departamental,01,Amazonas,2025-05-01,2025,5,445
+departamental,01,Amazonas,2025-06-01,2025,6,412
+departamental,01,Amazonas,2025-07-01,2025,7,437
+departamental,01,Amazonas,2025-08-01,2025,8,416
+departamental,01,Amazonas,2025-09-01,2025,9,440
+departamental,01,Amazonas,2025-10-01,2025,10,438
+departamental,01,Amazonas,2025-11-01,2025,11,425
+departamental,01,Amazonas,2025-12-01,2025,12,413
+departamental,01,Amazonas,2026-01-01,2026,1,443
+departamental,01,Amazonas,2026-02-01,2026,2,407
+departamental,01,Amazonas,2026-03-01,2026,3,468
+departamental,01,Amazonas,2026-04-01,2026,4,448
+departamental,01,Amazonas,2026-05-01,2026,5,508
+departamental,02,Áncash,2015-01-01,2015,1,789
+departamental,02,Áncash,2015-02-01,2015,2,884
+departamental,02,Áncash,2015-03-01,2015,3,1175
+departamental,02,Áncash,2015-04-01,2015,4,1188
+departamental,02,Áncash,2015-05-01,2015,5,1150
+departamental,02,Áncash,2015-06-01,2015,6,1146
+departamental,02,Áncash,2015-07-01,2015,7,1281
+departamental,02,Áncash,2015-08-01,2015,8,1266
+departamental,02,Áncash,2015-09-01,2015,9,1301
+departamental,02,Áncash,2015-10-01,2015,10,1234
+departamental,02,Áncash,2015-11-01,2015,11,1186
+departamental,02,Áncash,2015-12-01,2015,12,1236
+departamental,02,Áncash,2016-01-01,2016,1,1187
+departamental,02,Áncash,2016-02-01,2016,2,1257
+departamental,02,Áncash,2016-03-01,2016,3,1271
+departamental,02,Áncash,2016-04-01,2016,4,1322
+departamental,02,Áncash,2016-05-01,2016,5,1320
+departamental,02,Áncash,2016-06-01,2016,6,1249
+departamental,02,Áncash,2016-07-01,2016,7,1410
+departamental,02,Áncash,2016-08-01,2016,8,1344
+departamental,02,Áncash,2016-09-01,2016,9,1266
+departamental,02,Áncash,2016-10-01,2016,10,1243
+departamental,02,Áncash,2016-11-01,2016,11,1236
+departamental,02,Áncash,2016-12-01,2016,12,1411
+departamental,02,Áncash,2017-01-01,2017,1,1491
+departamental,02,Áncash,2017-02-01,2017,2,1348
+departamental,02,Áncash,2017-03-01,2017,3,1554
+departamental,02,Áncash,2017-04-01,2017,4,1427
+departamental,02,Áncash,2017-05-01,2017,5,1435
+departamental,02,Áncash,2017-06-01,2017,6,1449
+departamental,02,Áncash,2017-07-01,2017,7,1486
+departamental,02,Áncash,2017-08-01,2017,8,1473
+departamental,02,Áncash,2017-09-01,2017,9,1459
+departamental,02,Áncash,2017-10-01,2017,10,1398
+departamental,02,Áncash,2017-11-01,2017,11,1329
+departamental,02,Áncash,2017-12-01,2017,12,1420
+departamental,02,Áncash,2018-01-01,2018,1,1457
+departamental,02,Áncash,2018-02-01,2018,2,1416
+departamental,02,Áncash,2018-03-01,2018,3,1555
+departamental,02,Áncash,2018-04-01,2018,4,1516
+departamental,02,Áncash,2018-05-01,2018,5,1599
+departamental,02,Áncash,2018-06-01,2018,6,1561
+departamental,02,Áncash,2018-07-01,2018,7,1591
+departamental,02,Áncash,2018-08-01,2018,8,1509
+departamental,02,Áncash,2018-09-01,2018,9,1524
+departamental,02,Áncash,2018-10-01,2018,10,1550
+departamental,02,Áncash,2018-11-01,2018,11,1403
+departamental,02,Áncash,2018-12-01,2018,12,1529
+departamental,02,Áncash,2019-01-01,2019,1,1505
+departamental,02,Áncash,2019-02-01,2019,2,1437
+departamental,02,Áncash,2019-03-01,2019,3,1624
+departamental,02,Áncash,2019-04-01,2019,4,1513
+departamental,02,Áncash,2019-05-01,2019,5,1570
+departamental,02,Áncash,2019-06-01,2019,6,1482
+departamental,02,Áncash,2019-07-01,2019,7,1537
+departamental,02,Áncash,2019-08-01,2019,8,1446
+departamental,02,Áncash,2019-09-01,2019,9,1465
+departamental,02,Áncash,2019-10-01,2019,10,1437
+departamental,02,Áncash,2019-11-01,2019,11,1328
+departamental,02,Áncash,2019-12-01,2019,12,1437
+departamental,02,Áncash,2020-01-01,2020,1,1561
+departamental,02,Áncash,2020-02-01,2020,2,1558
+departamental,02,Áncash,2020-03-01,2020,3,1541
+departamental,02,Áncash,2020-04-01,2020,4,1329
+departamental,02,Áncash,2020-05-01,2020,5,1366
+departamental,02,Áncash,2020-06-01,2020,6,1356
+departamental,02,Áncash,2020-07-01,2020,7,1458
+departamental,02,Áncash,2020-08-01,2020,8,1430
+departamental,02,Áncash,2020-09-01,2020,9,1434
+departamental,02,Áncash,2020-10-01,2020,10,1485
+departamental,02,Áncash,2020-11-01,2020,11,1496
+departamental,02,Áncash,2020-12-01,2020,12,1247
+departamental,02,Áncash,2021-01-01,2021,1,1252
+departamental,02,Áncash,2021-02-01,2021,2,1248
+departamental,02,Áncash,2021-03-01,2021,3,1371
+departamental,02,Áncash,2021-04-01,2021,4,1402
+departamental,02,Áncash,2021-05-01,2021,5,1437
+departamental,02,Áncash,2021-06-01,2021,6,1439
+departamental,02,Áncash,2021-07-01,2021,7,1571
+departamental,02,Áncash,2021-08-01,2021,8,1462
+departamental,02,Áncash,2021-09-01,2021,9,1557
+departamental,02,Áncash,2021-10-01,2021,10,1454
+departamental,02,Áncash,2021-11-01,2021,11,1446
+departamental,02,Áncash,2021-12-01,2021,12,1407
+departamental,02,Áncash,2022-01-01,2022,1,1511
+departamental,02,Áncash,2022-02-01,2022,2,1492
+departamental,02,Áncash,2022-03-01,2022,3,1565
+departamental,02,Áncash,2022-04-01,2022,4,1498
+departamental,02,Áncash,2022-05-01,2022,5,1539
+departamental,02,Áncash,2022-06-01,2022,6,1454
+departamental,02,Áncash,2022-07-01,2022,7,1432
+departamental,02,Áncash,2022-08-01,2022,8,1420
+departamental,02,Áncash,2022-09-01,2022,9,1480
+departamental,02,Áncash,2022-10-01,2022,10,1361
+departamental,02,Áncash,2022-11-01,2022,11,1291
+departamental,02,Áncash,2022-12-01,2022,12,1322
+departamental,02,Áncash,2023-01-01,2023,1,1491
+departamental,02,Áncash,2023-02-01,2023,2,1311
+departamental,02,Áncash,2023-03-01,2023,3,1490
+departamental,02,Áncash,2023-04-01,2023,4,1346
+departamental,02,Áncash,2023-05-01,2023,5,1390
+departamental,02,Áncash,2023-06-01,2023,6,1349
+departamental,02,Áncash,2023-07-01,2023,7,1376
+departamental,02,Áncash,2023-08-01,2023,8,1330
+departamental,02,Áncash,2023-09-01,2023,9,1317
+departamental,02,Áncash,2023-10-01,2023,10,1334
+departamental,02,Áncash,2023-11-01,2023,11,1232
+departamental,02,Áncash,2023-12-01,2023,12,1219
+departamental,02,Áncash,2024-01-01,2024,1,1228
+departamental,02,Áncash,2024-02-01,2024,2,1284
+departamental,02,Áncash,2024-03-01,2024,3,1389
+departamental,02,Áncash,2024-04-01,2024,4,1235
+departamental,02,Áncash,2024-05-01,2024,5,1305
+departamental,02,Áncash,2024-06-01,2024,6,1237
+departamental,02,Áncash,2024-07-01,2024,7,1252
+departamental,02,Áncash,2024-08-01,2024,8,1271
+departamental,02,Áncash,2024-09-01,2024,9,1196
+departamental,02,Áncash,2024-10-01,2024,10,1109
+departamental,02,Áncash,2024-11-01,2024,11,1154
+departamental,02,Áncash,2024-12-01,2024,12,1093
+departamental,02,Áncash,2025-01-01,2025,1,1254
+departamental,02,Áncash,2025-02-01,2025,2,1131
+departamental,02,Áncash,2025-03-01,2025,3,1290
+departamental,02,Áncash,2025-04-01,2025,4,1165
+departamental,02,Áncash,2025-05-01,2025,5,1223
+departamental,02,Áncash,2025-06-01,2025,6,1171
+departamental,02,Áncash,2025-07-01,2025,7,1147
+departamental,02,Áncash,2025-08-01,2025,8,1178
+departamental,02,Áncash,2025-09-01,2025,9,1162
+departamental,02,Áncash,2025-10-01,2025,10,1104
+departamental,02,Áncash,2025-11-01,2025,11,1051
+departamental,02,Áncash,2025-12-01,2025,12,1065
+departamental,02,Áncash,2026-01-01,2026,1,1235
+departamental,02,Áncash,2026-02-01,2026,2,1111
+departamental,02,Áncash,2026-03-01,2026,3,1260
+departamental,02,Áncash,2026-04-01,2026,4,1150
+departamental,02,Áncash,2026-05-01,2026,5,1171
+departamental,03,Apurímac,2015-01-01,2015,1,547
+departamental,03,Apurímac,2015-02-01,2015,2,480
+departamental,03,Apurímac,2015-03-01,2015,3,537
+departamental,03,Apurímac,2015-04-01,2015,4,459
+departamental,03,Apurímac,2015-05-01,2015,5,528
+departamental,03,Apurímac,2015-06-01,2015,6,511
+departamental,03,Apurímac,2015-07-01,2015,7,535
+departamental,03,Apurímac,2015-08-01,2015,8,531
+departamental,03,Apurímac,2015-09-01,2015,9,668
+departamental,03,Apurímac,2015-10-01,2015,10,646
+departamental,03,Apurímac,2015-11-01,2015,11,619
+departamental,03,Apurímac,2015-12-01,2015,12,633
+departamental,03,Apurímac,2016-01-01,2016,1,672
+departamental,03,Apurímac,2016-02-01,2016,2,680
+departamental,03,Apurímac,2016-03-01,2016,3,688
+departamental,03,Apurímac,2016-04-01,2016,4,651
+departamental,03,Apurímac,2016-05-01,2016,5,650
+departamental,03,Apurímac,2016-06-01,2016,6,659
+departamental,03,Apurímac,2016-07-01,2016,7,629
+departamental,03,Apurímac,2016-08-01,2016,8,671
+departamental,03,Apurímac,2016-09-01,2016,9,698
+departamental,03,Apurímac,2016-10-01,2016,10,619
+departamental,03,Apurímac,2016-11-01,2016,11,655
+departamental,03,Apurímac,2016-12-01,2016,12,653
+departamental,03,Apurímac,2017-01-01,2017,1,719
+departamental,03,Apurímac,2017-02-01,2017,2,663
+departamental,03,Apurímac,2017-03-01,2017,3,719
+departamental,03,Apurímac,2017-04-01,2017,4,673
+departamental,03,Apurímac,2017-05-01,2017,5,681
+departamental,03,Apurímac,2017-06-01,2017,6,664
+departamental,03,Apurímac,2017-07-01,2017,7,658
+departamental,03,Apurímac,2017-08-01,2017,8,614
+departamental,03,Apurímac,2017-09-01,2017,9,675
+departamental,03,Apurímac,2017-10-01,2017,10,616
+departamental,03,Apurímac,2017-11-01,2017,11,643
+departamental,03,Apurímac,2017-12-01,2017,12,617
+departamental,03,Apurímac,2018-01-01,2018,1,727
+departamental,03,Apurímac,2018-02-01,2018,2,657
+departamental,03,Apurímac,2018-03-01,2018,3,686
+departamental,03,Apurímac,2018-04-01,2018,4,655
+departamental,03,Apurímac,2018-05-01,2018,5,638
+departamental,03,Apurímac,2018-06-01,2018,6,624
+departamental,03,Apurímac,2018-07-01,2018,7,649
+departamental,03,Apurímac,2018-08-01,2018,8,641
+departamental,03,Apurímac,2018-09-01,2018,9,632
+departamental,03,Apurímac,2018-10-01,2018,10,644
+departamental,03,Apurímac,2018-11-01,2018,11,555
+departamental,03,Apurímac,2018-12-01,2018,12,619
+departamental,03,Apurímac,2019-01-01,2019,1,611
+departamental,03,Apurímac,2019-02-01,2019,2,567
+departamental,03,Apurímac,2019-03-01,2019,3,616
+departamental,03,Apurímac,2019-04-01,2019,4,630
+departamental,03,Apurímac,2019-05-01,2019,5,611
+departamental,03,Apurímac,2019-06-01,2019,6,573
+departamental,03,Apurímac,2019-07-01,2019,7,637
+departamental,03,Apurímac,2019-08-01,2019,8,617
+departamental,03,Apurímac,2019-09-01,2019,9,613
+departamental,03,Apurímac,2019-10-01,2019,10,598
+departamental,03,Apurímac,2019-11-01,2019,11,605
+departamental,03,Apurímac,2019-12-01,2019,12,614
+departamental,03,Apurímac,2020-01-01,2020,1,681
+departamental,03,Apurímac,2020-02-01,2020,2,592
+departamental,03,Apurímac,2020-03-01,2020,3,624
+departamental,03,Apurímac,2020-04-01,2020,4,605
+departamental,03,Apurímac,2020-05-01,2020,5,596
+departamental,03,Apurímac,2020-06-01,2020,6,552
+departamental,03,Apurímac,2020-07-01,2020,7,588
+departamental,03,Apurímac,2020-08-01,2020,8,556
+departamental,03,Apurímac,2020-09-01,2020,9,642
+departamental,03,Apurímac,2020-10-01,2020,10,610
+departamental,03,Apurímac,2020-11-01,2020,11,625
+departamental,03,Apurímac,2020-12-01,2020,12,565
+departamental,03,Apurímac,2021-01-01,2021,1,521
+departamental,03,Apurímac,2021-02-01,2021,2,528
+departamental,03,Apurímac,2021-03-01,2021,3,611
+departamental,03,Apurímac,2021-04-01,2021,4,613
+departamental,03,Apurímac,2021-05-01,2021,5,591
+departamental,03,Apurímac,2021-06-01,2021,6,596
+departamental,03,Apurímac,2021-07-01,2021,7,638
+departamental,03,Apurímac,2021-08-01,2021,8,653
+departamental,03,Apurímac,2021-09-01,2021,9,648
+departamental,03,Apurímac,2021-10-01,2021,10,634
+departamental,03,Apurímac,2021-11-01,2021,11,629
+departamental,03,Apurímac,2021-12-01,2021,12,689
+departamental,03,Apurímac,2022-01-01,2022,1,639
+departamental,03,Apurímac,2022-02-01,2022,2,614
+departamental,03,Apurímac,2022-03-01,2022,3,724
+departamental,03,Apurímac,2022-04-01,2022,4,689
+departamental,03,Apurímac,2022-05-01,2022,5,701
+departamental,03,Apurímac,2022-06-01,2022,6,626
+departamental,03,Apurímac,2022-07-01,2022,7,622
+departamental,03,Apurímac,2022-08-01,2022,8,608
+departamental,03,Apurímac,2022-09-01,2022,9,614
+departamental,03,Apurímac,2022-10-01,2022,10,624
+departamental,03,Apurímac,2022-11-01,2022,11,601
+departamental,03,Apurímac,2022-12-01,2022,12,594
+departamental,03,Apurímac,2023-01-01,2023,1,628
+departamental,03,Apurímac,2023-02-01,2023,2,574
+departamental,03,Apurímac,2023-03-01,2023,3,634
+departamental,03,Apurímac,2023-04-01,2023,4,580
+departamental,03,Apurímac,2023-05-01,2023,5,611
+departamental,03,Apurímac,2023-06-01,2023,6,563
+departamental,03,Apurímac,2023-07-01,2023,7,583
+departamental,03,Apurímac,2023-08-01,2023,8,551
+departamental,03,Apurímac,2023-09-01,2023,9,563
+departamental,03,Apurímac,2023-10-01,2023,10,529
+departamental,03,Apurímac,2023-11-01,2023,11,493
+departamental,03,Apurímac,2023-12-01,2023,12,505
+departamental,03,Apurímac,2024-01-01,2024,1,565
+departamental,03,Apurímac,2024-02-01,2024,2,541
+departamental,03,Apurímac,2024-03-01,2024,3,577
+departamental,03,Apurímac,2024-04-01,2024,4,526
+departamental,03,Apurímac,2024-05-01,2024,5,527
+departamental,03,Apurímac,2024-06-01,2024,6,482
+departamental,03,Apurímac,2024-07-01,2024,7,494
+departamental,03,Apurímac,2024-08-01,2024,8,485
+departamental,03,Apurímac,2024-09-01,2024,9,547
+departamental,03,Apurímac,2024-10-01,2024,10,527
+departamental,03,Apurímac,2024-11-01,2024,11,500
+departamental,03,Apurímac,2024-12-01,2024,12,454
+departamental,03,Apurímac,2025-01-01,2025,1,516
+departamental,03,Apurímac,2025-02-01,2025,2,479
+departamental,03,Apurímac,2025-03-01,2025,3,541
+departamental,03,Apurímac,2025-04-01,2025,4,486
+departamental,03,Apurímac,2025-05-01,2025,5,523
+departamental,03,Apurímac,2025-06-01,2025,6,429
+departamental,03,Apurímac,2025-07-01,2025,7,476
+departamental,03,Apurímac,2025-08-01,2025,8,493
+departamental,03,Apurímac,2025-09-01,2025,9,472
+departamental,03,Apurímac,2025-10-01,2025,10,491
+departamental,03,Apurímac,2025-11-01,2025,11,489
+departamental,03,Apurímac,2025-12-01,2025,12,466
+departamental,03,Apurímac,2026-01-01,2026,1,511
+departamental,03,Apurímac,2026-02-01,2026,2,452
+departamental,03,Apurímac,2026-03-01,2026,3,558
+departamental,03,Apurímac,2026-04-01,2026,4,502
+departamental,03,Apurímac,2026-05-01,2026,5,478
+departamental,04,Arequipa,2015-01-01,2015,1,1863
+departamental,04,Arequipa,2015-02-01,2015,2,1736
+departamental,04,Arequipa,2015-03-01,2015,3,1929
+departamental,04,Arequipa,2015-04-01,2015,4,1812
+departamental,04,Arequipa,2015-05-01,2015,5,1740
+departamental,04,Arequipa,2015-06-01,2015,6,1748
+departamental,04,Arequipa,2015-07-01,2015,7,1789
+departamental,04,Arequipa,2015-08-01,2015,8,1830
+departamental,04,Arequipa,2015-09-01,2015,9,1860
+departamental,04,Arequipa,2015-10-01,2015,10,1818
+departamental,04,Arequipa,2015-11-01,2015,11,1852
+departamental,04,Arequipa,2015-12-01,2015,12,1885
+departamental,04,Arequipa,2016-01-01,2016,1,1966
+departamental,04,Arequipa,2016-02-01,2016,2,1936
+departamental,04,Arequipa,2016-03-01,2016,3,1835
+departamental,04,Arequipa,2016-04-01,2016,4,1830
+departamental,04,Arequipa,2016-05-01,2016,5,1709
+departamental,04,Arequipa,2016-06-01,2016,6,1706
+departamental,04,Arequipa,2016-07-01,2016,7,1779
+departamental,04,Arequipa,2016-08-01,2016,8,1771
+departamental,04,Arequipa,2016-09-01,2016,9,1822
+departamental,04,Arequipa,2016-10-01,2016,10,1656
+departamental,04,Arequipa,2016-11-01,2016,11,1660
+departamental,04,Arequipa,2016-12-01,2016,12,1807
+departamental,04,Arequipa,2017-01-01,2017,1,1875
+departamental,04,Arequipa,2017-02-01,2017,2,1738
+departamental,04,Arequipa,2017-03-01,2017,3,1862
+departamental,04,Arequipa,2017-04-01,2017,4,1772
+departamental,04,Arequipa,2017-05-01,2017,5,1782
+departamental,04,Arequipa,2017-06-01,2017,6,1736
+departamental,04,Arequipa,2017-07-01,2017,7,1717
+departamental,04,Arequipa,2017-08-01,2017,8,1721
+departamental,04,Arequipa,2017-09-01,2017,9,1736
+departamental,04,Arequipa,2017-10-01,2017,10,1852
+departamental,04,Arequipa,2017-11-01,2017,11,1723
+departamental,04,Arequipa,2017-12-01,2017,12,1891
+departamental,04,Arequipa,2018-01-01,2018,1,1950
+departamental,04,Arequipa,2018-02-01,2018,2,1746
+departamental,04,Arequipa,2018-03-01,2018,3,1921
+departamental,04,Arequipa,2018-04-01,2018,4,1743
+departamental,04,Arequipa,2018-05-01,2018,5,1778
+departamental,04,Arequipa,2018-06-01,2018,6,1676
+departamental,04,Arequipa,2018-07-01,2018,7,1755
+departamental,04,Arequipa,2018-08-01,2018,8,1770
+departamental,04,Arequipa,2018-09-01,2018,9,1787
+departamental,04,Arequipa,2018-10-01,2018,10,1779
+departamental,04,Arequipa,2018-11-01,2018,11,1619
+departamental,04,Arequipa,2018-12-01,2018,12,1700
+departamental,04,Arequipa,2019-01-01,2019,1,1787
+departamental,04,Arequipa,2019-02-01,2019,2,1700
+departamental,04,Arequipa,2019-03-01,2019,3,1793
+departamental,04,Arequipa,2019-04-01,2019,4,1685
+departamental,04,Arequipa,2019-05-01,2019,5,1736
+departamental,04,Arequipa,2019-06-01,2019,6,1637
+departamental,04,Arequipa,2019-07-01,2019,7,1729
+departamental,04,Arequipa,2019-08-01,2019,8,1641
+departamental,04,Arequipa,2019-09-01,2019,9,1767
+departamental,04,Arequipa,2019-10-01,2019,10,1706
+departamental,04,Arequipa,2019-11-01,2019,11,1595
+departamental,04,Arequipa,2019-12-01,2019,12,1716
+departamental,04,Arequipa,2020-01-01,2020,1,1841
+departamental,04,Arequipa,2020-02-01,2020,2,1754
+departamental,04,Arequipa,2020-03-01,2020,3,1838
+departamental,04,Arequipa,2020-04-01,2020,4,1619
+departamental,04,Arequipa,2020-05-01,2020,5,1712
+departamental,04,Arequipa,2020-06-01,2020,6,1477
+departamental,04,Arequipa,2020-07-01,2020,7,1713
+departamental,04,Arequipa,2020-08-01,2020,8,1621
+departamental,04,Arequipa,2020-09-01,2020,9,1678
+departamental,04,Arequipa,2020-10-01,2020,10,1834
+departamental,04,Arequipa,2020-11-01,2020,11,1815
+departamental,04,Arequipa,2020-12-01,2020,12,1499
+departamental,04,Arequipa,2021-01-01,2021,1,1452
+departamental,04,Arequipa,2021-02-01,2021,2,1221
+departamental,04,Arequipa,2021-03-01,2021,3,1367
+departamental,04,Arequipa,2021-04-01,2021,4,1304
+departamental,04,Arequipa,2021-05-01,2021,5,1387
+departamental,04,Arequipa,2021-06-01,2021,6,1445
+departamental,04,Arequipa,2021-07-01,2021,7,1555
+departamental,04,Arequipa,2021-08-01,2021,8,1472
+departamental,04,Arequipa,2021-09-01,2021,9,1665
+departamental,04,Arequipa,2021-10-01,2021,10,1457
+departamental,04,Arequipa,2021-11-01,2021,11,1533
+departamental,04,Arequipa,2021-12-01,2021,12,1561
+departamental,04,Arequipa,2022-01-01,2022,1,1621
+departamental,04,Arequipa,2022-02-01,2022,2,1483
+departamental,04,Arequipa,2022-03-01,2022,3,1681
+departamental,04,Arequipa,2022-04-01,2022,4,1590
+departamental,04,Arequipa,2022-05-01,2022,5,1603
+departamental,04,Arequipa,2022-06-01,2022,6,1542
+departamental,04,Arequipa,2022-07-01,2022,7,1598
+departamental,04,Arequipa,2022-08-01,2022,8,1605
+departamental,04,Arequipa,2022-09-01,2022,9,1523
+departamental,04,Arequipa,2022-10-01,2022,10,1492
+departamental,04,Arequipa,2022-11-01,2022,11,1279
+departamental,04,Arequipa,2022-12-01,2022,12,1419
+departamental,04,Arequipa,2023-01-01,2023,1,1533
+departamental,04,Arequipa,2023-02-01,2023,2,1322
+departamental,04,Arequipa,2023-03-01,2023,3,1595
+departamental,04,Arequipa,2023-04-01,2023,4,1379
+departamental,04,Arequipa,2023-05-01,2023,5,1455
+departamental,04,Arequipa,2023-06-01,2023,6,1364
+departamental,04,Arequipa,2023-07-01,2023,7,1463
+departamental,04,Arequipa,2023-08-01,2023,8,1418
+departamental,04,Arequipa,2023-09-01,2023,9,1440
+departamental,04,Arequipa,2023-10-01,2023,10,1378
+departamental,04,Arequipa,2023-11-01,2023,11,1306
+departamental,04,Arequipa,2023-12-01,2023,12,1314
+departamental,04,Arequipa,2024-01-01,2024,1,1413
+departamental,04,Arequipa,2024-02-01,2024,2,1307
+departamental,04,Arequipa,2024-03-01,2024,3,1403
+departamental,04,Arequipa,2024-04-01,2024,4,1316
+departamental,04,Arequipa,2024-05-01,2024,5,1311
+departamental,04,Arequipa,2024-06-01,2024,6,1137
+departamental,04,Arequipa,2024-07-01,2024,7,1347
+departamental,04,Arequipa,2024-08-01,2024,8,1330
+departamental,04,Arequipa,2024-09-01,2024,9,1385
+departamental,04,Arequipa,2024-10-01,2024,10,1355
+departamental,04,Arequipa,2024-11-01,2024,11,1300
+departamental,04,Arequipa,2024-12-01,2024,12,1362
+departamental,04,Arequipa,2025-01-01,2025,1,1349
+departamental,04,Arequipa,2025-02-01,2025,2,1230
+departamental,04,Arequipa,2025-03-01,2025,3,1377
+departamental,04,Arequipa,2025-04-01,2025,4,1266
+departamental,04,Arequipa,2025-05-01,2025,5,1305
+departamental,04,Arequipa,2025-06-01,2025,6,1125
+departamental,04,Arequipa,2025-07-01,2025,7,1298
+departamental,04,Arequipa,2025-08-01,2025,8,1315
+departamental,04,Arequipa,2025-09-01,2025,9,1346
+departamental,04,Arequipa,2025-10-01,2025,10,1275
+departamental,04,Arequipa,2025-11-01,2025,11,1250
+departamental,04,Arequipa,2025-12-01,2025,12,1252
+departamental,04,Arequipa,2026-01-01,2026,1,1323
+departamental,04,Arequipa,2026-02-01,2026,2,1191
+departamental,04,Arequipa,2026-03-01,2026,3,1306
+departamental,04,Arequipa,2026-04-01,2026,4,1206
+departamental,04,Arequipa,2026-05-01,2026,5,1284
+departamental,05,Ayacucho,2015-01-01,2015,1,982
+departamental,05,Ayacucho,2015-02-01,2015,2,902
+departamental,05,Ayacucho,2015-03-01,2015,3,969
+departamental,05,Ayacucho,2015-04-01,2015,4,920
+departamental,05,Ayacucho,2015-05-01,2015,5,911
+departamental,05,Ayacucho,2015-06-01,2015,6,990
+departamental,05,Ayacucho,2015-07-01,2015,7,934
+departamental,05,Ayacucho,2015-08-01,2015,8,968
+departamental,05,Ayacucho,2015-09-01,2015,9,1033
+departamental,05,Ayacucho,2015-10-01,2015,10,987
+departamental,05,Ayacucho,2015-11-01,2015,11,944
+departamental,05,Ayacucho,2015-12-01,2015,12,1014
+departamental,05,Ayacucho,2016-01-01,2016,1,1010
+departamental,05,Ayacucho,2016-02-01,2016,2,986
+departamental,05,Ayacucho,2016-03-01,2016,3,1042
+departamental,05,Ayacucho,2016-04-01,2016,4,1013
+departamental,05,Ayacucho,2016-05-01,2016,5,965
+departamental,05,Ayacucho,2016-06-01,2016,6,1019
+departamental,05,Ayacucho,2016-07-01,2016,7,977
+departamental,05,Ayacucho,2016-08-01,2016,8,1010
+departamental,05,Ayacucho,2016-09-01,2016,9,1052
+departamental,05,Ayacucho,2016-10-01,2016,10,1008
+departamental,05,Ayacucho,2016-11-01,2016,11,890
+departamental,05,Ayacucho,2016-12-01,2016,12,1038
+departamental,05,Ayacucho,2017-01-01,2017,1,1041
+departamental,05,Ayacucho,2017-02-01,2017,2,1004
+departamental,05,Ayacucho,2017-03-01,2017,3,1108
+departamental,05,Ayacucho,2017-04-01,2017,4,1058
+departamental,05,Ayacucho,2017-05-01,2017,5,1019
+departamental,05,Ayacucho,2017-06-01,2017,6,1005
+departamental,05,Ayacucho,2017-07-01,2017,7,1037
+departamental,05,Ayacucho,2017-08-01,2017,8,1001
+departamental,05,Ayacucho,2017-09-01,2017,9,1028
+departamental,05,Ayacucho,2017-10-01,2017,10,1015
+departamental,05,Ayacucho,2017-11-01,2017,11,1010
+departamental,05,Ayacucho,2017-12-01,2017,12,976
+departamental,05,Ayacucho,2018-01-01,2018,1,1028
+departamental,05,Ayacucho,2018-02-01,2018,2,1021
+departamental,05,Ayacucho,2018-03-01,2018,3,1070
+departamental,05,Ayacucho,2018-04-01,2018,4,1030
+departamental,05,Ayacucho,2018-05-01,2018,5,1012
+departamental,05,Ayacucho,2018-06-01,2018,6,905
+departamental,05,Ayacucho,2018-07-01,2018,7,986
+departamental,05,Ayacucho,2018-08-01,2018,8,955
+departamental,05,Ayacucho,2018-09-01,2018,9,965
+departamental,05,Ayacucho,2018-10-01,2018,10,947
+departamental,05,Ayacucho,2018-11-01,2018,11,944
+departamental,05,Ayacucho,2018-12-01,2018,12,985
+departamental,05,Ayacucho,2019-01-01,2019,1,1024
+departamental,05,Ayacucho,2019-02-01,2019,2,862
+departamental,05,Ayacucho,2019-03-01,2019,3,994
+departamental,05,Ayacucho,2019-04-01,2019,4,1000
+departamental,05,Ayacucho,2019-05-01,2019,5,1015
+departamental,05,Ayacucho,2019-06-01,2019,6,975
+departamental,05,Ayacucho,2019-07-01,2019,7,962
+departamental,05,Ayacucho,2019-08-01,2019,8,927
+departamental,05,Ayacucho,2019-09-01,2019,9,1032
+departamental,05,Ayacucho,2019-10-01,2019,10,936
+departamental,05,Ayacucho,2019-11-01,2019,11,997
+departamental,05,Ayacucho,2019-12-01,2019,12,980
+departamental,05,Ayacucho,2020-01-01,2020,1,1018
+departamental,05,Ayacucho,2020-02-01,2020,2,1009
+departamental,05,Ayacucho,2020-03-01,2020,3,1002
+departamental,05,Ayacucho,2020-04-01,2020,4,898
+departamental,05,Ayacucho,2020-05-01,2020,5,907
+departamental,05,Ayacucho,2020-06-01,2020,6,898
+departamental,05,Ayacucho,2020-07-01,2020,7,964
+departamental,05,Ayacucho,2020-08-01,2020,8,898
+departamental,05,Ayacucho,2020-09-01,2020,9,930
+departamental,05,Ayacucho,2020-10-01,2020,10,966
+departamental,05,Ayacucho,2020-11-01,2020,11,1097
+departamental,05,Ayacucho,2020-12-01,2020,12,916
+departamental,05,Ayacucho,2021-01-01,2021,1,921
+departamental,05,Ayacucho,2021-02-01,2021,2,896
+departamental,05,Ayacucho,2021-03-01,2021,3,986
+departamental,05,Ayacucho,2021-04-01,2021,4,949
+departamental,05,Ayacucho,2021-05-01,2021,5,971
+departamental,05,Ayacucho,2021-06-01,2021,6,957
+departamental,05,Ayacucho,2021-07-01,2021,7,1003
+departamental,05,Ayacucho,2021-08-01,2021,8,1014
+departamental,05,Ayacucho,2021-09-01,2021,9,1041
+departamental,05,Ayacucho,2021-10-01,2021,10,923
+departamental,05,Ayacucho,2021-11-01,2021,11,962
+departamental,05,Ayacucho,2021-12-01,2021,12,1034
+departamental,05,Ayacucho,2022-01-01,2022,1,1036
+departamental,05,Ayacucho,2022-02-01,2022,2,932
+departamental,05,Ayacucho,2022-03-01,2022,3,1052
+departamental,05,Ayacucho,2022-04-01,2022,4,943
+departamental,05,Ayacucho,2022-05-01,2022,5,978
+departamental,05,Ayacucho,2022-06-01,2022,6,905
+departamental,05,Ayacucho,2022-07-01,2022,7,914
+departamental,05,Ayacucho,2022-08-01,2022,8,903
+departamental,05,Ayacucho,2022-09-01,2022,9,921
+departamental,05,Ayacucho,2022-10-01,2022,10,850
+departamental,05,Ayacucho,2022-11-01,2022,11,856
+departamental,05,Ayacucho,2022-12-01,2022,12,829
+departamental,05,Ayacucho,2023-01-01,2023,1,858
+departamental,05,Ayacucho,2023-02-01,2023,2,830
+departamental,05,Ayacucho,2023-03-01,2023,3,799
+departamental,05,Ayacucho,2023-04-01,2023,4,804
+departamental,05,Ayacucho,2023-05-01,2023,5,802
+departamental,05,Ayacucho,2023-06-01,2023,6,759
+departamental,05,Ayacucho,2023-07-01,2023,7,804
+departamental,05,Ayacucho,2023-08-01,2023,8,808
+departamental,05,Ayacucho,2023-09-01,2023,9,792
+departamental,05,Ayacucho,2023-10-01,2023,10,772
+departamental,05,Ayacucho,2023-11-01,2023,11,738
+departamental,05,Ayacucho,2023-12-01,2023,12,720
+departamental,05,Ayacucho,2024-01-01,2024,1,726
+departamental,05,Ayacucho,2024-02-01,2024,2,670
+departamental,05,Ayacucho,2024-03-01,2024,3,798
+departamental,05,Ayacucho,2024-04-01,2024,4,745
+departamental,05,Ayacucho,2024-05-01,2024,5,734
+departamental,05,Ayacucho,2024-06-01,2024,6,729
+departamental,05,Ayacucho,2024-07-01,2024,7,716
+departamental,05,Ayacucho,2024-08-01,2024,8,665
+departamental,05,Ayacucho,2024-09-01,2024,9,697
+departamental,05,Ayacucho,2024-10-01,2024,10,751
+departamental,05,Ayacucho,2024-11-01,2024,11,654
+departamental,05,Ayacucho,2024-12-01,2024,12,696
+departamental,05,Ayacucho,2025-01-01,2025,1,713
+departamental,05,Ayacucho,2025-02-01,2025,2,606
+departamental,05,Ayacucho,2025-03-01,2025,3,712
+departamental,05,Ayacucho,2025-04-01,2025,4,677
+departamental,05,Ayacucho,2025-05-01,2025,5,692
+departamental,05,Ayacucho,2025-06-01,2025,6,646
+departamental,05,Ayacucho,2025-07-01,2025,7,668
+departamental,05,Ayacucho,2025-08-01,2025,8,639
+departamental,05,Ayacucho,2025-09-01,2025,9,683
+departamental,05,Ayacucho,2025-10-01,2025,10,670
+departamental,05,Ayacucho,2025-11-01,2025,11,625
+departamental,05,Ayacucho,2025-12-01,2025,12,636
+departamental,05,Ayacucho,2026-01-01,2026,1,656
+departamental,05,Ayacucho,2026-02-01,2026,2,645
+departamental,05,Ayacucho,2026-03-01,2026,3,753
+departamental,05,Ayacucho,2026-04-01,2026,4,717
+departamental,05,Ayacucho,2026-05-01,2026,5,684
+departamental,06,Cajamarca,2015-01-01,2015,1,1277
+departamental,06,Cajamarca,2015-02-01,2015,2,1201
+departamental,06,Cajamarca,2015-03-01,2015,3,1356
+departamental,06,Cajamarca,2015-04-01,2015,4,1237
+departamental,06,Cajamarca,2015-05-01,2015,5,1324
+departamental,06,Cajamarca,2015-06-01,2015,6,1327
+departamental,06,Cajamarca,2015-07-01,2015,7,1305
+departamental,06,Cajamarca,2015-08-01,2015,8,1472
+departamental,06,Cajamarca,2015-09-01,2015,9,1642
+departamental,06,Cajamarca,2015-10-01,2015,10,1568
+departamental,06,Cajamarca,2015-11-01,2015,11,1458
+departamental,06,Cajamarca,2015-12-01,2015,12,1546
+departamental,06,Cajamarca,2016-01-01,2016,1,1686
+departamental,06,Cajamarca,2016-02-01,2016,2,1566
+departamental,06,Cajamarca,2016-03-01,2016,3,1652
+departamental,06,Cajamarca,2016-04-01,2016,4,1583
+departamental,06,Cajamarca,2016-05-01,2016,5,1654
+departamental,06,Cajamarca,2016-06-01,2016,6,1622
+departamental,06,Cajamarca,2016-07-01,2016,7,1591
+departamental,06,Cajamarca,2016-08-01,2016,8,1649
+departamental,06,Cajamarca,2016-09-01,2016,9,1720
+departamental,06,Cajamarca,2016-10-01,2016,10,1650
+departamental,06,Cajamarca,2016-11-01,2016,11,1554
+departamental,06,Cajamarca,2016-12-01,2016,12,1612
+departamental,06,Cajamarca,2017-01-01,2017,1,1653
+departamental,06,Cajamarca,2017-02-01,2017,2,1618
+departamental,06,Cajamarca,2017-03-01,2017,3,1736
+departamental,06,Cajamarca,2017-04-01,2017,4,1694
+departamental,06,Cajamarca,2017-05-01,2017,5,1726
+departamental,06,Cajamarca,2017-06-01,2017,6,1792
+departamental,06,Cajamarca,2017-07-01,2017,7,1744
+departamental,06,Cajamarca,2017-08-01,2017,8,1734
+departamental,06,Cajamarca,2017-09-01,2017,9,1761
+departamental,06,Cajamarca,2017-10-01,2017,10,1781
+departamental,06,Cajamarca,2017-11-01,2017,11,1665
+departamental,06,Cajamarca,2017-12-01,2017,12,1791
+departamental,06,Cajamarca,2018-01-01,2018,1,1722
+departamental,06,Cajamarca,2018-02-01,2018,2,1614
+departamental,06,Cajamarca,2018-03-01,2018,3,1900
+departamental,06,Cajamarca,2018-04-01,2018,4,1728
+departamental,06,Cajamarca,2018-05-01,2018,5,1742
+departamental,06,Cajamarca,2018-06-01,2018,6,1649
+departamental,06,Cajamarca,2018-07-01,2018,7,1726
+departamental,06,Cajamarca,2018-08-01,2018,8,1688
+departamental,06,Cajamarca,2018-09-01,2018,9,1769
+departamental,06,Cajamarca,2018-10-01,2018,10,1709
+departamental,06,Cajamarca,2018-11-01,2018,11,1599
+departamental,06,Cajamarca,2018-12-01,2018,12,1710
+departamental,06,Cajamarca,2019-01-01,2019,1,1725
+departamental,06,Cajamarca,2019-02-01,2019,2,1569
+departamental,06,Cajamarca,2019-03-01,2019,3,1778
+departamental,06,Cajamarca,2019-04-01,2019,4,1642
+departamental,06,Cajamarca,2019-05-01,2019,5,1817
+departamental,06,Cajamarca,2019-06-01,2019,6,1637
+departamental,06,Cajamarca,2019-07-01,2019,7,1668
+departamental,06,Cajamarca,2019-08-01,2019,8,1702
+departamental,06,Cajamarca,2019-09-01,2019,9,1777
+departamental,06,Cajamarca,2019-10-01,2019,10,1646
+departamental,06,Cajamarca,2019-11-01,2019,11,1656
+departamental,06,Cajamarca,2019-12-01,2019,12,1730
+departamental,06,Cajamarca,2020-01-01,2020,1,1734
+departamental,06,Cajamarca,2020-02-01,2020,2,1705
+departamental,06,Cajamarca,2020-03-01,2020,3,1685
+departamental,06,Cajamarca,2020-04-01,2020,4,1492
+departamental,06,Cajamarca,2020-05-01,2020,5,1517
+departamental,06,Cajamarca,2020-06-01,2020,6,1430
+departamental,06,Cajamarca,2020-07-01,2020,7,1422
+departamental,06,Cajamarca,2020-08-01,2020,8,1449
+departamental,06,Cajamarca,2020-09-01,2020,9,1478
+departamental,06,Cajamarca,2020-10-01,2020,10,1619
+departamental,06,Cajamarca,2020-11-01,2020,11,1764
+departamental,06,Cajamarca,2020-12-01,2020,12,1632
+departamental,06,Cajamarca,2021-01-01,2021,1,1668
+departamental,06,Cajamarca,2021-02-01,2021,2,1556
+departamental,06,Cajamarca,2021-03-01,2021,3,1802
+departamental,06,Cajamarca,2021-04-01,2021,4,1763
+departamental,06,Cajamarca,2021-05-01,2021,5,1846
+departamental,06,Cajamarca,2021-06-01,2021,6,1929
+departamental,06,Cajamarca,2021-07-01,2021,7,1931
+departamental,06,Cajamarca,2021-08-01,2021,8,1984
+departamental,06,Cajamarca,2021-09-01,2021,9,2001
+departamental,06,Cajamarca,2021-10-01,2021,10,1894
+departamental,06,Cajamarca,2021-11-01,2021,11,2013
+departamental,06,Cajamarca,2021-12-01,2021,12,2004
+departamental,06,Cajamarca,2022-01-01,2022,1,2031
+departamental,06,Cajamarca,2022-02-01,2022,2,1841
+departamental,06,Cajamarca,2022-03-01,2022,3,2097
+departamental,06,Cajamarca,2022-04-01,2022,4,1948
+departamental,06,Cajamarca,2022-05-01,2022,5,1999
+departamental,06,Cajamarca,2022-06-01,2022,6,1912
+departamental,06,Cajamarca,2022-07-01,2022,7,1919
+departamental,06,Cajamarca,2022-08-01,2022,8,1990
+departamental,06,Cajamarca,2022-09-01,2022,9,1947
+departamental,06,Cajamarca,2022-10-01,2022,10,1870
+departamental,06,Cajamarca,2022-11-01,2022,11,1826
+departamental,06,Cajamarca,2022-12-01,2022,12,1794
+departamental,06,Cajamarca,2023-01-01,2023,1,1824
+departamental,06,Cajamarca,2023-02-01,2023,2,1636
+departamental,06,Cajamarca,2023-03-01,2023,3,1799
+departamental,06,Cajamarca,2023-04-01,2023,4,1683
+departamental,06,Cajamarca,2023-05-01,2023,5,1643
+departamental,06,Cajamarca,2023-06-01,2023,6,1653
+departamental,06,Cajamarca,2023-07-01,2023,7,1640
+departamental,06,Cajamarca,2023-08-01,2023,8,1638
+departamental,06,Cajamarca,2023-09-01,2023,9,1564
+departamental,06,Cajamarca,2023-10-01,2023,10,1654
+departamental,06,Cajamarca,2023-11-01,2023,11,1676
+departamental,06,Cajamarca,2023-12-01,2023,12,1673
+departamental,06,Cajamarca,2024-01-01,2024,1,1776
+departamental,06,Cajamarca,2024-02-01,2024,2,1602
+departamental,06,Cajamarca,2024-03-01,2024,3,1781
+departamental,06,Cajamarca,2024-04-01,2024,4,1726
+departamental,06,Cajamarca,2024-05-01,2024,5,1679
+departamental,06,Cajamarca,2024-06-01,2024,6,1554
+departamental,06,Cajamarca,2024-07-01,2024,7,1671
+departamental,06,Cajamarca,2024-08-01,2024,8,1677
+departamental,06,Cajamarca,2024-09-01,2024,9,1587
+departamental,06,Cajamarca,2024-10-01,2024,10,1690
+departamental,06,Cajamarca,2024-11-01,2024,11,1623
+departamental,06,Cajamarca,2024-12-01,2024,12,1602
+departamental,06,Cajamarca,2025-01-01,2025,1,1567
+departamental,06,Cajamarca,2025-02-01,2025,2,1454
+departamental,06,Cajamarca,2025-03-01,2025,3,1711
+departamental,06,Cajamarca,2025-04-01,2025,4,1568
+departamental,06,Cajamarca,2025-05-01,2025,5,1580
+departamental,06,Cajamarca,2025-06-01,2025,6,1618
+departamental,06,Cajamarca,2025-07-01,2025,7,1571
+departamental,06,Cajamarca,2025-08-01,2025,8,1544
+departamental,06,Cajamarca,2025-09-01,2025,9,1587
+departamental,06,Cajamarca,2025-10-01,2025,10,1495
+departamental,06,Cajamarca,2025-11-01,2025,11,1514
+departamental,06,Cajamarca,2025-12-01,2025,12,1544
+departamental,06,Cajamarca,2026-01-01,2026,1,1680
+departamental,06,Cajamarca,2026-02-01,2026,2,1445
+departamental,06,Cajamarca,2026-03-01,2026,3,1679
+departamental,06,Cajamarca,2026-04-01,2026,4,1597
+departamental,06,Cajamarca,2026-05-01,2026,5,1639
+departamental,07,Callao,2015-01-01,2015,1,1271
+departamental,07,Callao,2015-02-01,2015,2,1151
+departamental,07,Callao,2015-03-01,2015,3,1277
+departamental,07,Callao,2015-04-01,2015,4,1119
+departamental,07,Callao,2015-05-01,2015,5,1294
+departamental,07,Callao,2015-06-01,2015,6,1220
+departamental,07,Callao,2015-07-01,2015,7,1313
+departamental,07,Callao,2015-08-01,2015,8,1224
+departamental,07,Callao,2015-09-01,2015,9,1181
+departamental,07,Callao,2015-10-01,2015,10,1199
+departamental,07,Callao,2015-11-01,2015,11,1142
+departamental,07,Callao,2015-12-01,2015,12,1207
+departamental,07,Callao,2016-01-01,2016,1,1228
+departamental,07,Callao,2016-02-01,2016,2,1253
+departamental,07,Callao,2016-03-01,2016,3,1227
+departamental,07,Callao,2016-04-01,2016,4,1289
+departamental,07,Callao,2016-05-01,2016,5,1243
+departamental,07,Callao,2016-06-01,2016,6,1244
+departamental,07,Callao,2016-07-01,2016,7,1195
+departamental,07,Callao,2016-08-01,2016,8,1138
+departamental,07,Callao,2016-09-01,2016,9,1259
+departamental,07,Callao,2016-10-01,2016,10,1141
+departamental,07,Callao,2016-11-01,2016,11,1161
+departamental,07,Callao,2016-12-01,2016,12,1172
+departamental,07,Callao,2017-01-01,2017,1,1257
+departamental,07,Callao,2017-02-01,2017,2,1225
+departamental,07,Callao,2017-03-01,2017,3,1419
+departamental,07,Callao,2017-04-01,2017,4,1256
+departamental,07,Callao,2017-05-01,2017,5,1451
+departamental,07,Callao,2017-06-01,2017,6,1350
+departamental,07,Callao,2017-07-01,2017,7,1291
+departamental,07,Callao,2017-08-01,2017,8,1360
+departamental,07,Callao,2017-09-01,2017,9,1349
+departamental,07,Callao,2017-10-01,2017,10,1226
+departamental,07,Callao,2017-11-01,2017,11,1226
+departamental,07,Callao,2017-12-01,2017,12,1285
+departamental,07,Callao,2018-01-01,2018,1,1372
+departamental,07,Callao,2018-02-01,2018,2,1325
+departamental,07,Callao,2018-03-01,2018,3,1525
+departamental,07,Callao,2018-04-01,2018,4,1478
+departamental,07,Callao,2018-05-01,2018,5,1552
+departamental,07,Callao,2018-06-01,2018,6,1493
+departamental,07,Callao,2018-07-01,2018,7,1528
+departamental,07,Callao,2018-08-01,2018,8,1512
+departamental,07,Callao,2018-09-01,2018,9,1538
+departamental,07,Callao,2018-10-01,2018,10,1453
+departamental,07,Callao,2018-11-01,2018,11,1335
+departamental,07,Callao,2018-12-01,2018,12,1471
+departamental,07,Callao,2019-01-01,2019,1,1514
+departamental,07,Callao,2019-02-01,2019,2,1340
+departamental,07,Callao,2019-03-01,2019,3,1619
+departamental,07,Callao,2019-04-01,2019,4,1455
+departamental,07,Callao,2019-05-01,2019,5,1534
+departamental,07,Callao,2019-06-01,2019,6,1357
+departamental,07,Callao,2019-07-01,2019,7,1365
+departamental,07,Callao,2019-08-01,2019,8,1424
+departamental,07,Callao,2019-09-01,2019,9,1413
+departamental,07,Callao,2019-10-01,2019,10,1305
+departamental,07,Callao,2019-11-01,2019,11,1237
+departamental,07,Callao,2019-12-01,2019,12,1367
+departamental,07,Callao,2020-01-01,2020,1,1423
+departamental,07,Callao,2020-02-01,2020,2,1401
+departamental,07,Callao,2020-03-01,2020,3,1364
+departamental,07,Callao,2020-04-01,2020,4,1399
+departamental,07,Callao,2020-05-01,2020,5,1431
+departamental,07,Callao,2020-06-01,2020,6,1237
+departamental,07,Callao,2020-07-01,2020,7,1367
+departamental,07,Callao,2020-08-01,2020,8,1299
+departamental,07,Callao,2020-09-01,2020,9,1426
+departamental,07,Callao,2020-10-01,2020,10,1322
+departamental,07,Callao,2020-11-01,2020,11,1196
+departamental,07,Callao,2020-12-01,2020,12,1109
+departamental,07,Callao,2021-01-01,2021,1,994
+departamental,07,Callao,2021-02-01,2021,2,1034
+departamental,07,Callao,2021-03-01,2021,3,1231
+departamental,07,Callao,2021-04-01,2021,4,1229
+departamental,07,Callao,2021-05-01,2021,5,1244
+departamental,07,Callao,2021-06-01,2021,6,1220
+departamental,07,Callao,2021-07-01,2021,7,1175
+departamental,07,Callao,2021-08-01,2021,8,1252
+departamental,07,Callao,2021-09-01,2021,9,1238
+departamental,07,Callao,2021-10-01,2021,10,1182
+departamental,07,Callao,2021-11-01,2021,11,1025
+departamental,07,Callao,2021-12-01,2021,12,1191
+departamental,07,Callao,2022-01-01,2022,1,1200
+departamental,07,Callao,2022-02-01,2022,2,1139
+departamental,07,Callao,2022-03-01,2022,3,1226
+departamental,07,Callao,2022-04-01,2022,4,1107
+departamental,07,Callao,2022-05-01,2022,5,1204
+departamental,07,Callao,2022-06-01,2022,6,1153
+departamental,07,Callao,2022-07-01,2022,7,1122
+departamental,07,Callao,2022-08-01,2022,8,1121
+departamental,07,Callao,2022-09-01,2022,9,1102
+departamental,07,Callao,2022-10-01,2022,10,1034
+departamental,07,Callao,2022-11-01,2022,11,1052
+departamental,07,Callao,2022-12-01,2022,12,1120
+departamental,07,Callao,2023-01-01,2023,1,1159
+departamental,07,Callao,2023-02-01,2023,2,1005
+departamental,07,Callao,2023-03-01,2023,3,1062
+departamental,07,Callao,2023-04-01,2023,4,1044
+departamental,07,Callao,2023-05-01,2023,5,1098
+departamental,07,Callao,2023-06-01,2023,6,1073
+departamental,07,Callao,2023-07-01,2023,7,1070
+departamental,07,Callao,2023-08-01,2023,8,1021
+departamental,07,Callao,2023-09-01,2023,9,1056
+departamental,07,Callao,2023-10-01,2023,10,1038
+departamental,07,Callao,2023-11-01,2023,11,967
+departamental,07,Callao,2023-12-01,2023,12,887
+departamental,07,Callao,2024-01-01,2024,1,990
+departamental,07,Callao,2024-02-01,2024,2,942
+departamental,07,Callao,2024-03-01,2024,3,1062
+departamental,07,Callao,2024-04-01,2024,4,1032
+departamental,07,Callao,2024-05-01,2024,5,1023
+departamental,07,Callao,2024-06-01,2024,6,979
+departamental,07,Callao,2024-07-01,2024,7,1015
+departamental,07,Callao,2024-08-01,2024,8,969
+departamental,07,Callao,2024-09-01,2024,9,972
+departamental,07,Callao,2024-10-01,2024,10,879
+departamental,07,Callao,2024-11-01,2024,11,826
+departamental,07,Callao,2024-12-01,2024,12,875
+departamental,07,Callao,2025-01-01,2025,1,944
+departamental,07,Callao,2025-02-01,2025,2,880
+departamental,07,Callao,2025-03-01,2025,3,1035
+departamental,07,Callao,2025-04-01,2025,4,1002
+departamental,07,Callao,2025-05-01,2025,5,923
+departamental,07,Callao,2025-06-01,2025,6,900
+departamental,07,Callao,2025-07-01,2025,7,930
+departamental,07,Callao,2025-08-01,2025,8,924
+departamental,07,Callao,2025-09-01,2025,9,919
+departamental,07,Callao,2025-10-01,2025,10,913
+departamental,07,Callao,2025-11-01,2025,11,802
+departamental,07,Callao,2025-12-01,2025,12,862
+departamental,07,Callao,2026-01-01,2026,1,955
+departamental,07,Callao,2026-02-01,2026,2,882
+departamental,07,Callao,2026-03-01,2026,3,927
+departamental,07,Callao,2026-04-01,2026,4,866
+departamental,07,Callao,2026-05-01,2026,5,932
+departamental,08,Cusco,2015-01-01,2015,1,1772
+departamental,08,Cusco,2015-02-01,2015,2,1556
+departamental,08,Cusco,2015-03-01,2015,3,1782
+departamental,08,Cusco,2015-04-01,2015,4,1669
+departamental,08,Cusco,2015-05-01,2015,5,1730
+departamental,08,Cusco,2015-06-01,2015,6,1692
+departamental,08,Cusco,2015-07-01,2015,7,1798
+departamental,08,Cusco,2015-08-01,2015,8,1671
+departamental,08,Cusco,2015-09-01,2015,9,1736
+departamental,08,Cusco,2015-10-01,2015,10,1754
+departamental,08,Cusco,2015-11-01,2015,11,1723
+departamental,08,Cusco,2015-12-01,2015,12,1814
+departamental,08,Cusco,2016-01-01,2016,1,1991
+departamental,08,Cusco,2016-02-01,2016,2,1823
+departamental,08,Cusco,2016-03-01,2016,3,1918
+departamental,08,Cusco,2016-04-01,2016,4,1833
+departamental,08,Cusco,2016-05-01,2016,5,1679
+departamental,08,Cusco,2016-06-01,2016,6,1712
+departamental,08,Cusco,2016-07-01,2016,7,1785
+departamental,08,Cusco,2016-08-01,2016,8,1763
+departamental,08,Cusco,2016-09-01,2016,9,1731
+departamental,08,Cusco,2016-10-01,2016,10,1782
+departamental,08,Cusco,2016-11-01,2016,11,1741
+departamental,08,Cusco,2016-12-01,2016,12,1824
+departamental,08,Cusco,2017-01-01,2017,1,1990
+departamental,08,Cusco,2017-02-01,2017,2,1807
+departamental,08,Cusco,2017-03-01,2017,3,2007
+departamental,08,Cusco,2017-04-01,2017,4,1904
+departamental,08,Cusco,2017-05-01,2017,5,1920
+departamental,08,Cusco,2017-06-01,2017,6,1831
+departamental,08,Cusco,2017-07-01,2017,7,1887
+departamental,08,Cusco,2017-08-01,2017,8,1739
+departamental,08,Cusco,2017-09-01,2017,9,1936
+departamental,08,Cusco,2017-10-01,2017,10,1907
+departamental,08,Cusco,2017-11-01,2017,11,1833
+departamental,08,Cusco,2017-12-01,2017,12,1903
+departamental,08,Cusco,2018-01-01,2018,1,2040
+departamental,08,Cusco,2018-02-01,2018,2,1808
+departamental,08,Cusco,2018-03-01,2018,3,2143
+departamental,08,Cusco,2018-04-01,2018,4,1950
+departamental,08,Cusco,2018-05-01,2018,5,1952
+departamental,08,Cusco,2018-06-01,2018,6,1751
+departamental,08,Cusco,2018-07-01,2018,7,1829
+departamental,08,Cusco,2018-08-01,2018,8,1823
+departamental,08,Cusco,2018-09-01,2018,9,1869
+departamental,08,Cusco,2018-10-01,2018,10,1915
+departamental,08,Cusco,2018-11-01,2018,11,1734
+departamental,08,Cusco,2018-12-01,2018,12,1800
+departamental,08,Cusco,2019-01-01,2019,1,1942
+departamental,08,Cusco,2019-02-01,2019,2,1747
+departamental,08,Cusco,2019-03-01,2019,3,2049
+departamental,08,Cusco,2019-04-01,2019,4,1811
+departamental,08,Cusco,2019-05-01,2019,5,1889
+departamental,08,Cusco,2019-06-01,2019,6,1891
+departamental,08,Cusco,2019-07-01,2019,7,1715
+departamental,08,Cusco,2019-08-01,2019,8,1780
+departamental,08,Cusco,2019-09-01,2019,9,1829
+departamental,08,Cusco,2019-10-01,2019,10,1819
+departamental,08,Cusco,2019-11-01,2019,11,1784
+departamental,08,Cusco,2019-12-01,2019,12,1828
+departamental,08,Cusco,2020-01-01,2020,1,1895
+departamental,08,Cusco,2020-02-01,2020,2,1829
+departamental,08,Cusco,2020-03-01,2020,3,1906
+departamental,08,Cusco,2020-04-01,2020,4,1671
+departamental,08,Cusco,2020-05-01,2020,5,1753
+departamental,08,Cusco,2020-06-01,2020,6,1715
+departamental,08,Cusco,2020-07-01,2020,7,1765
+departamental,08,Cusco,2020-08-01,2020,8,1618
+departamental,08,Cusco,2020-09-01,2020,9,1799
+departamental,08,Cusco,2020-10-01,2020,10,1882
+departamental,08,Cusco,2020-11-01,2020,11,1968
+departamental,08,Cusco,2020-12-01,2020,12,1702
+departamental,08,Cusco,2021-01-01,2021,1,1696
+departamental,08,Cusco,2021-02-01,2021,2,1581
+departamental,08,Cusco,2021-03-01,2021,3,1726
+departamental,08,Cusco,2021-04-01,2021,4,1518
+departamental,08,Cusco,2021-05-01,2021,5,1630
+departamental,08,Cusco,2021-06-01,2021,6,1636
+departamental,08,Cusco,2021-07-01,2021,7,1775
+departamental,08,Cusco,2021-08-01,2021,8,1647
+departamental,08,Cusco,2021-09-01,2021,9,1815
+departamental,08,Cusco,2021-10-01,2021,10,1641
+departamental,08,Cusco,2021-11-01,2021,11,1693
+departamental,08,Cusco,2021-12-01,2021,12,1747
+departamental,08,Cusco,2022-01-01,2022,1,1846
+departamental,08,Cusco,2022-02-01,2022,2,1732
+departamental,08,Cusco,2022-03-01,2022,3,1932
+departamental,08,Cusco,2022-04-01,2022,4,1747
+departamental,08,Cusco,2022-05-01,2022,5,1719
+departamental,08,Cusco,2022-06-01,2022,6,1654
+departamental,08,Cusco,2022-07-01,2022,7,1654
+departamental,08,Cusco,2022-08-01,2022,8,1706
+departamental,08,Cusco,2022-09-01,2022,9,1707
+departamental,08,Cusco,2022-10-01,2022,10,1690
+departamental,08,Cusco,2022-11-01,2022,11,1438
+departamental,08,Cusco,2022-12-01,2022,12,1497
+departamental,08,Cusco,2023-01-01,2023,1,1627
+departamental,08,Cusco,2023-02-01,2023,2,1414
+departamental,08,Cusco,2023-03-01,2023,3,1571
+departamental,08,Cusco,2023-04-01,2023,4,1429
+departamental,08,Cusco,2023-05-01,2023,5,1470
+departamental,08,Cusco,2023-06-01,2023,6,1403
+departamental,08,Cusco,2023-07-01,2023,7,1411
+departamental,08,Cusco,2023-08-01,2023,8,1441
+departamental,08,Cusco,2023-09-01,2023,9,1461
+departamental,08,Cusco,2023-10-01,2023,10,1433
+departamental,08,Cusco,2023-11-01,2023,11,1437
+departamental,08,Cusco,2023-12-01,2023,12,1359
+departamental,08,Cusco,2024-01-01,2024,1,1493
+departamental,08,Cusco,2024-02-01,2024,2,1524
+departamental,08,Cusco,2024-03-01,2024,3,1598
+departamental,08,Cusco,2024-04-01,2024,4,1514
+departamental,08,Cusco,2024-05-01,2024,5,1445
+departamental,08,Cusco,2024-06-01,2024,6,1369
+departamental,08,Cusco,2024-07-01,2024,7,1405
+departamental,08,Cusco,2024-08-01,2024,8,1344
+departamental,08,Cusco,2024-09-01,2024,9,1423
+departamental,08,Cusco,2024-10-01,2024,10,1376
+departamental,08,Cusco,2024-11-01,2024,11,1289
+departamental,08,Cusco,2024-12-01,2024,12,1403
+departamental,08,Cusco,2025-01-01,2025,1,1455
+departamental,08,Cusco,2025-02-01,2025,2,1314
+departamental,08,Cusco,2025-03-01,2025,3,1500
+departamental,08,Cusco,2025-04-01,2025,4,1404
+departamental,08,Cusco,2025-05-01,2025,5,1337
+departamental,08,Cusco,2025-06-01,2025,6,1349
+departamental,08,Cusco,2025-07-01,2025,7,1266
+departamental,08,Cusco,2025-08-01,2025,8,1314
+departamental,08,Cusco,2025-09-01,2025,9,1363
+departamental,08,Cusco,2025-10-01,2025,10,1345
+departamental,08,Cusco,2025-11-01,2025,11,1255
+departamental,08,Cusco,2025-12-01,2025,12,1262
+departamental,08,Cusco,2026-01-01,2026,1,1451
+departamental,08,Cusco,2026-02-01,2026,2,1282
+departamental,08,Cusco,2026-03-01,2026,3,1527
+departamental,08,Cusco,2026-04-01,2026,4,1382
+departamental,08,Cusco,2026-05-01,2026,5,1367
+departamental,09,Huancavelica,2015-01-01,2015,1,617
+departamental,09,Huancavelica,2015-02-01,2015,2,532
+departamental,09,Huancavelica,2015-03-01,2015,3,568
+departamental,09,Huancavelica,2015-04-01,2015,4,642
+departamental,09,Huancavelica,2015-05-01,2015,5,578
+departamental,09,Huancavelica,2015-06-01,2015,6,560
+departamental,09,Huancavelica,2015-07-01,2015,7,608
+departamental,09,Huancavelica,2015-08-01,2015,8,584
+departamental,09,Huancavelica,2015-09-01,2015,9,701
+departamental,09,Huancavelica,2015-10-01,2015,10,590
+departamental,09,Huancavelica,2015-11-01,2015,11,582
+departamental,09,Huancavelica,2015-12-01,2015,12,597
+departamental,09,Huancavelica,2016-01-01,2016,1,600
+departamental,09,Huancavelica,2016-02-01,2016,2,631
+departamental,09,Huancavelica,2016-03-01,2016,3,660
+departamental,09,Huancavelica,2016-04-01,2016,4,665
+departamental,09,Huancavelica,2016-05-01,2016,5,678
+departamental,09,Huancavelica,2016-06-01,2016,6,631
+departamental,09,Huancavelica,2016-07-01,2016,7,690
+departamental,09,Huancavelica,2016-08-01,2016,8,628
+departamental,09,Huancavelica,2016-09-01,2016,9,655
+departamental,09,Huancavelica,2016-10-01,2016,10,606
+departamental,09,Huancavelica,2016-11-01,2016,11,605
+departamental,09,Huancavelica,2016-12-01,2016,12,642
+departamental,09,Huancavelica,2017-01-01,2017,1,649
+departamental,09,Huancavelica,2017-02-01,2017,2,594
+departamental,09,Huancavelica,2017-03-01,2017,3,711
+departamental,09,Huancavelica,2017-04-01,2017,4,675
+departamental,09,Huancavelica,2017-05-01,2017,5,692
+departamental,09,Huancavelica,2017-06-01,2017,6,623
+departamental,09,Huancavelica,2017-07-01,2017,7,681
+departamental,09,Huancavelica,2017-08-01,2017,8,643
+departamental,09,Huancavelica,2017-09-01,2017,9,693
+departamental,09,Huancavelica,2017-10-01,2017,10,648
+departamental,09,Huancavelica,2017-11-01,2017,11,567
+departamental,09,Huancavelica,2017-12-01,2017,12,621
+departamental,09,Huancavelica,2018-01-01,2018,1,664
+departamental,09,Huancavelica,2018-02-01,2018,2,673
+departamental,09,Huancavelica,2018-03-01,2018,3,660
+departamental,09,Huancavelica,2018-04-01,2018,4,667
+departamental,09,Huancavelica,2018-05-01,2018,5,669
+departamental,09,Huancavelica,2018-06-01,2018,6,627
+departamental,09,Huancavelica,2018-07-01,2018,7,624
+departamental,09,Huancavelica,2018-08-01,2018,8,590
+departamental,09,Huancavelica,2018-09-01,2018,9,669
+departamental,09,Huancavelica,2018-10-01,2018,10,656
+departamental,09,Huancavelica,2018-11-01,2018,11,558
+departamental,09,Huancavelica,2018-12-01,2018,12,591
+departamental,09,Huancavelica,2019-01-01,2019,1,640
+departamental,09,Huancavelica,2019-02-01,2019,2,619
+departamental,09,Huancavelica,2019-03-01,2019,3,660
+departamental,09,Huancavelica,2019-04-01,2019,4,689
+departamental,09,Huancavelica,2019-05-01,2019,5,623
+departamental,09,Huancavelica,2019-06-01,2019,6,591
+departamental,09,Huancavelica,2019-07-01,2019,7,620
+departamental,09,Huancavelica,2019-08-01,2019,8,609
+departamental,09,Huancavelica,2019-09-01,2019,9,630
+departamental,09,Huancavelica,2019-10-01,2019,10,581
+departamental,09,Huancavelica,2019-11-01,2019,11,536
+departamental,09,Huancavelica,2019-12-01,2019,12,550
+departamental,09,Huancavelica,2020-01-01,2020,1,619
+departamental,09,Huancavelica,2020-02-01,2020,2,622
+departamental,09,Huancavelica,2020-03-01,2020,3,618
+departamental,09,Huancavelica,2020-04-01,2020,4,581
+departamental,09,Huancavelica,2020-05-01,2020,5,597
+departamental,09,Huancavelica,2020-06-01,2020,6,572
+departamental,09,Huancavelica,2020-07-01,2020,7,502
+departamental,09,Huancavelica,2020-08-01,2020,8,566
+departamental,09,Huancavelica,2020-09-01,2020,9,595
+departamental,09,Huancavelica,2020-10-01,2020,10,648
+departamental,09,Huancavelica,2020-11-01,2020,11,635
+departamental,09,Huancavelica,2020-12-01,2020,12,610
+departamental,09,Huancavelica,2021-01-01,2021,1,634
+departamental,09,Huancavelica,2021-02-01,2021,2,646
+departamental,09,Huancavelica,2021-03-01,2021,3,674
+departamental,09,Huancavelica,2021-04-01,2021,4,598
+departamental,09,Huancavelica,2021-05-01,2021,5,637
+departamental,09,Huancavelica,2021-06-01,2021,6,590
+departamental,09,Huancavelica,2021-07-01,2021,7,641
+departamental,09,Huancavelica,2021-08-01,2021,8,622
+departamental,09,Huancavelica,2021-09-01,2021,9,669
+departamental,09,Huancavelica,2021-10-01,2021,10,660
+departamental,09,Huancavelica,2021-11-01,2021,11,577
+departamental,09,Huancavelica,2021-12-01,2021,12,666
+departamental,09,Huancavelica,2022-01-01,2022,1,663
+departamental,09,Huancavelica,2022-02-01,2022,2,551
+departamental,09,Huancavelica,2022-03-01,2022,3,661
+departamental,09,Huancavelica,2022-04-01,2022,4,596
+departamental,09,Huancavelica,2022-05-01,2022,5,641
+departamental,09,Huancavelica,2022-06-01,2022,6,562
+departamental,09,Huancavelica,2022-07-01,2022,7,663
+departamental,09,Huancavelica,2022-08-01,2022,8,551
+departamental,09,Huancavelica,2022-09-01,2022,9,549
+departamental,09,Huancavelica,2022-10-01,2022,10,535
+departamental,09,Huancavelica,2022-11-01,2022,11,531
+departamental,09,Huancavelica,2022-12-01,2022,12,518
+departamental,09,Huancavelica,2023-01-01,2023,1,577
+departamental,09,Huancavelica,2023-02-01,2023,2,495
+departamental,09,Huancavelica,2023-03-01,2023,3,567
+departamental,09,Huancavelica,2023-04-01,2023,4,516
+departamental,09,Huancavelica,2023-05-01,2023,5,585
+departamental,09,Huancavelica,2023-06-01,2023,6,534
+departamental,09,Huancavelica,2023-07-01,2023,7,531
+departamental,09,Huancavelica,2023-08-01,2023,8,526
+departamental,09,Huancavelica,2023-09-01,2023,9,512
+departamental,09,Huancavelica,2023-10-01,2023,10,485
+departamental,09,Huancavelica,2023-11-01,2023,11,421
+departamental,09,Huancavelica,2023-12-01,2023,12,449
+departamental,09,Huancavelica,2024-01-01,2024,1,461
+departamental,09,Huancavelica,2024-02-01,2024,2,422
+departamental,09,Huancavelica,2024-03-01,2024,3,471
+departamental,09,Huancavelica,2024-04-01,2024,4,475
+departamental,09,Huancavelica,2024-05-01,2024,5,439
+departamental,09,Huancavelica,2024-06-01,2024,6,480
+departamental,09,Huancavelica,2024-07-01,2024,7,428
+departamental,09,Huancavelica,2024-08-01,2024,8,386
+departamental,09,Huancavelica,2024-09-01,2024,9,413
+departamental,09,Huancavelica,2024-10-01,2024,10,402
+departamental,09,Huancavelica,2024-11-01,2024,11,424
+departamental,09,Huancavelica,2024-12-01,2024,12,383
+departamental,09,Huancavelica,2025-01-01,2025,1,412
+departamental,09,Huancavelica,2025-02-01,2025,2,394
+departamental,09,Huancavelica,2025-03-01,2025,3,445
+departamental,09,Huancavelica,2025-04-01,2025,4,436
+departamental,09,Huancavelica,2025-05-01,2025,5,398
+departamental,09,Huancavelica,2025-06-01,2025,6,398
+departamental,09,Huancavelica,2025-07-01,2025,7,396
+departamental,09,Huancavelica,2025-08-01,2025,8,408
+departamental,09,Huancavelica,2025-09-01,2025,9,415
+departamental,09,Huancavelica,2025-10-01,2025,10,376
+departamental,09,Huancavelica,2025-11-01,2025,11,384
+departamental,09,Huancavelica,2025-12-01,2025,12,357
+departamental,09,Huancavelica,2026-01-01,2026,1,426
+departamental,09,Huancavelica,2026-02-01,2026,2,382
+departamental,09,Huancavelica,2026-03-01,2026,3,426
+departamental,09,Huancavelica,2026-04-01,2026,4,422
+departamental,09,Huancavelica,2026-05-01,2026,5,408
+departamental,10,Huánuco,2015-01-01,2015,1,1117
+departamental,10,Huánuco,2015-02-01,2015,2,992
+departamental,10,Huánuco,2015-03-01,2015,3,1163
+departamental,10,Huánuco,2015-04-01,2015,4,1075
+departamental,10,Huánuco,2015-05-01,2015,5,1180
+departamental,10,Huánuco,2015-06-01,2015,6,1131
+departamental,10,Huánuco,2015-07-01,2015,7,1124
+departamental,10,Huánuco,2015-08-01,2015,8,1175
+departamental,10,Huánuco,2015-09-01,2015,9,1307
+departamental,10,Huánuco,2015-10-01,2015,10,1206
+departamental,10,Huánuco,2015-11-01,2015,11,1153
+departamental,10,Huánuco,2015-12-01,2015,12,1191
+departamental,10,Huánuco,2016-01-01,2016,1,1183
+departamental,10,Huánuco,2016-02-01,2016,2,1186
+departamental,10,Huánuco,2016-03-01,2016,3,1190
+departamental,10,Huánuco,2016-04-01,2016,4,1218
+departamental,10,Huánuco,2016-05-01,2016,5,1151
+departamental,10,Huánuco,2016-06-01,2016,6,1233
+departamental,10,Huánuco,2016-07-01,2016,7,1293
+departamental,10,Huánuco,2016-08-01,2016,8,1253
+departamental,10,Huánuco,2016-09-01,2016,9,1310
+departamental,10,Huánuco,2016-10-01,2016,10,1156
+departamental,10,Huánuco,2016-11-01,2016,11,1192
+departamental,10,Huánuco,2016-12-01,2016,12,1255
+departamental,10,Huánuco,2017-01-01,2017,1,1291
+departamental,10,Huánuco,2017-02-01,2017,2,1226
+departamental,10,Huánuco,2017-03-01,2017,3,1388
+departamental,10,Huánuco,2017-04-01,2017,4,1348
+departamental,10,Huánuco,2017-05-01,2017,5,1312
+departamental,10,Huánuco,2017-06-01,2017,6,1213
+departamental,10,Huánuco,2017-07-01,2017,7,1331
+departamental,10,Huánuco,2017-08-01,2017,8,1365
+departamental,10,Huánuco,2017-09-01,2017,9,1391
+departamental,10,Huánuco,2017-10-01,2017,10,1378
+departamental,10,Huánuco,2017-11-01,2017,11,1264
+departamental,10,Huánuco,2017-12-01,2017,12,1237
+departamental,10,Huánuco,2018-01-01,2018,1,1347
+departamental,10,Huánuco,2018-02-01,2018,2,1275
+departamental,10,Huánuco,2018-03-01,2018,3,1382
+departamental,10,Huánuco,2018-04-01,2018,4,1312
+departamental,10,Huánuco,2018-05-01,2018,5,1390
+departamental,10,Huánuco,2018-06-01,2018,6,1285
+departamental,10,Huánuco,2018-07-01,2018,7,1354
+departamental,10,Huánuco,2018-08-01,2018,8,1253
+departamental,10,Huánuco,2018-09-01,2018,9,1301
+departamental,10,Huánuco,2018-10-01,2018,10,1241
+departamental,10,Huánuco,2018-11-01,2018,11,1176
+departamental,10,Huánuco,2018-12-01,2018,12,1288
+departamental,10,Huánuco,2019-01-01,2019,1,1333
+departamental,10,Huánuco,2019-02-01,2019,2,1202
+departamental,10,Huánuco,2019-03-01,2019,3,1377
+departamental,10,Huánuco,2019-04-01,2019,4,1234
+departamental,10,Huánuco,2019-05-01,2019,5,1327
+departamental,10,Huánuco,2019-06-01,2019,6,1310
+departamental,10,Huánuco,2019-07-01,2019,7,1231
+departamental,10,Huánuco,2019-08-01,2019,8,1250
+departamental,10,Huánuco,2019-09-01,2019,9,1342
+departamental,10,Huánuco,2019-10-01,2019,10,1270
+departamental,10,Huánuco,2019-11-01,2019,11,1213
+departamental,10,Huánuco,2019-12-01,2019,12,1235
+departamental,10,Huánuco,2020-01-01,2020,1,1335
+departamental,10,Huánuco,2020-02-01,2020,2,1161
+departamental,10,Huánuco,2020-03-01,2020,3,1251
+departamental,10,Huánuco,2020-04-01,2020,4,1218
+departamental,10,Huánuco,2020-05-01,2020,5,1243
+departamental,10,Huánuco,2020-06-01,2020,6,1123
+departamental,10,Huánuco,2020-07-01,2020,7,1156
+departamental,10,Huánuco,2020-08-01,2020,8,1230
+departamental,10,Huánuco,2020-09-01,2020,9,1329
+departamental,10,Huánuco,2020-10-01,2020,10,1273
+departamental,10,Huánuco,2020-11-01,2020,11,1300
+departamental,10,Huánuco,2020-12-01,2020,12,1144
+departamental,10,Huánuco,2021-01-01,2021,1,1232
+departamental,10,Huánuco,2021-02-01,2021,2,1204
+departamental,10,Huánuco,2021-03-01,2021,3,1287
+departamental,10,Huánuco,2021-04-01,2021,4,1353
+departamental,10,Huánuco,2021-05-01,2021,5,1357
+departamental,10,Huánuco,2021-06-01,2021,6,1246
+departamental,10,Huánuco,2021-07-01,2021,7,1304
+departamental,10,Huánuco,2021-08-01,2021,8,1410
+departamental,10,Huánuco,2021-09-01,2021,9,1416
+departamental,10,Huánuco,2021-10-01,2021,10,1301
+departamental,10,Huánuco,2021-11-01,2021,11,1317
+departamental,10,Huánuco,2021-12-01,2021,12,1392
+departamental,10,Huánuco,2022-01-01,2022,1,1425
+departamental,10,Huánuco,2022-02-01,2022,2,1310
+departamental,10,Huánuco,2022-03-01,2022,3,1507
+departamental,10,Huánuco,2022-04-01,2022,4,1422
+departamental,10,Huánuco,2022-05-01,2022,5,1382
+departamental,10,Huánuco,2022-06-01,2022,6,1313
+departamental,10,Huánuco,2022-07-01,2022,7,1343
+departamental,10,Huánuco,2022-08-01,2022,8,1266
+departamental,10,Huánuco,2022-09-01,2022,9,1188
+departamental,10,Huánuco,2022-10-01,2022,10,1177
+departamental,10,Huánuco,2022-11-01,2022,11,1111
+departamental,10,Huánuco,2022-12-01,2022,12,1021
+departamental,10,Huánuco,2023-01-01,2023,1,981
+departamental,10,Huánuco,2023-02-01,2023,2,859
+departamental,10,Huánuco,2023-03-01,2023,3,1040
+departamental,10,Huánuco,2023-04-01,2023,4,993
+departamental,10,Huánuco,2023-05-01,2023,5,988
+departamental,10,Huánuco,2023-06-01,2023,6,1058
+departamental,10,Huánuco,2023-07-01,2023,7,1153
+departamental,10,Huánuco,2023-08-01,2023,8,1021
+departamental,10,Huánuco,2023-09-01,2023,9,1133
+departamental,10,Huánuco,2023-10-01,2023,10,1110
+departamental,10,Huánuco,2023-11-01,2023,11,1145
+departamental,10,Huánuco,2023-12-01,2023,12,1109
+departamental,10,Huánuco,2024-01-01,2024,1,1112
+departamental,10,Huánuco,2024-02-01,2024,2,1125
+departamental,10,Huánuco,2024-03-01,2024,3,1109
+departamental,10,Huánuco,2024-04-01,2024,4,1142
+departamental,10,Huánuco,2024-05-01,2024,5,1138
+departamental,10,Huánuco,2024-06-01,2024,6,1044
+departamental,10,Huánuco,2024-07-01,2024,7,1084
+departamental,10,Huánuco,2024-08-01,2024,8,1064
+departamental,10,Huánuco,2024-09-01,2024,9,1077
+departamental,10,Huánuco,2024-10-01,2024,10,998
+departamental,10,Huánuco,2024-11-01,2024,11,951
+departamental,10,Huánuco,2024-12-01,2024,12,1014
+departamental,10,Huánuco,2025-01-01,2025,1,1048
+departamental,10,Huánuco,2025-02-01,2025,2,918
+departamental,10,Huánuco,2025-03-01,2025,3,1029
+departamental,10,Huánuco,2025-04-01,2025,4,1018
+departamental,10,Huánuco,2025-05-01,2025,5,1067
+departamental,10,Huánuco,2025-06-01,2025,6,925
+departamental,10,Huánuco,2025-07-01,2025,7,1004
+departamental,10,Huánuco,2025-08-01,2025,8,972
+departamental,10,Huánuco,2025-09-01,2025,9,1054
+departamental,10,Huánuco,2025-10-01,2025,10,1013
+departamental,10,Huánuco,2025-11-01,2025,11,942
+departamental,10,Huánuco,2025-12-01,2025,12,974
+departamental,10,Huánuco,2026-01-01,2026,1,1077
+departamental,10,Huánuco,2026-02-01,2026,2,916
+departamental,10,Huánuco,2026-03-01,2026,3,1019
+departamental,10,Huánuco,2026-04-01,2026,4,1077
+departamental,10,Huánuco,2026-05-01,2026,5,995
+departamental,11,Ica,2015-01-01,2015,1,1086
+departamental,11,Ica,2015-02-01,2015,2,1128
+departamental,11,Ica,2015-03-01,2015,3,1204
+departamental,11,Ica,2015-04-01,2015,4,1134
+departamental,11,Ica,2015-05-01,2015,5,1190
+departamental,11,Ica,2015-06-01,2015,6,1134
+departamental,11,Ica,2015-07-01,2015,7,1248
+departamental,11,Ica,2015-08-01,2015,8,1211
+departamental,11,Ica,2015-09-01,2015,9,1246
+departamental,11,Ica,2015-10-01,2015,10,1215
+departamental,11,Ica,2015-11-01,2015,11,1177
+departamental,11,Ica,2015-12-01,2015,12,1200
+departamental,11,Ica,2016-01-01,2016,1,1277
+departamental,11,Ica,2016-02-01,2016,2,1286
+departamental,11,Ica,2016-03-01,2016,3,1346
+departamental,11,Ica,2016-04-01,2016,4,1281
+departamental,11,Ica,2016-05-01,2016,5,1235
+departamental,11,Ica,2016-06-01,2016,6,1242
+departamental,11,Ica,2016-07-01,2016,7,1270
+departamental,11,Ica,2016-08-01,2016,8,1221
+departamental,11,Ica,2016-09-01,2016,9,1293
+departamental,11,Ica,2016-10-01,2016,10,1088
+departamental,11,Ica,2016-11-01,2016,11,1042
+departamental,11,Ica,2016-12-01,2016,12,1143
+departamental,11,Ica,2017-01-01,2017,1,1294
+departamental,11,Ica,2017-02-01,2017,2,1221
+departamental,11,Ica,2017-03-01,2017,3,1381
+departamental,11,Ica,2017-04-01,2017,4,1336
+departamental,11,Ica,2017-05-01,2017,5,1309
+departamental,11,Ica,2017-06-01,2017,6,1211
+departamental,11,Ica,2017-07-01,2017,7,1216
+departamental,11,Ica,2017-08-01,2017,8,1213
+departamental,11,Ica,2017-09-01,2017,9,1187
+departamental,11,Ica,2017-10-01,2017,10,1110
+departamental,11,Ica,2017-11-01,2017,11,1116
+departamental,11,Ica,2017-12-01,2017,12,1176
+departamental,11,Ica,2018-01-01,2018,1,1255
+departamental,11,Ica,2018-02-01,2018,2,1278
+departamental,11,Ica,2018-03-01,2018,3,1377
+departamental,11,Ica,2018-04-01,2018,4,1377
+departamental,11,Ica,2018-05-01,2018,5,1309
+departamental,11,Ica,2018-06-01,2018,6,1217
+departamental,11,Ica,2018-07-01,2018,7,1261
+departamental,11,Ica,2018-08-01,2018,8,1204
+departamental,11,Ica,2018-09-01,2018,9,1221
+departamental,11,Ica,2018-10-01,2018,10,1231
+departamental,11,Ica,2018-11-01,2018,11,1083
+departamental,11,Ica,2018-12-01,2018,12,1219
+departamental,11,Ica,2019-01-01,2019,1,1190
+departamental,11,Ica,2019-02-01,2019,2,1148
+departamental,11,Ica,2019-03-01,2019,3,1336
+departamental,11,Ica,2019-04-01,2019,4,1337
+departamental,11,Ica,2019-05-01,2019,5,1273
+departamental,11,Ica,2019-06-01,2019,6,1177
+departamental,11,Ica,2019-07-01,2019,7,1217
+departamental,11,Ica,2019-08-01,2019,8,1210
+departamental,11,Ica,2019-09-01,2019,9,1204
+departamental,11,Ica,2019-10-01,2019,10,1178
+departamental,11,Ica,2019-11-01,2019,11,1129
+departamental,11,Ica,2019-12-01,2019,12,1206
+departamental,11,Ica,2020-01-01,2020,1,1324
+departamental,11,Ica,2020-02-01,2020,2,1269
+departamental,11,Ica,2020-03-01,2020,3,1301
+departamental,11,Ica,2020-04-01,2020,4,1274
+departamental,11,Ica,2020-05-01,2020,5,1241
+departamental,11,Ica,2020-06-01,2020,6,1172
+departamental,11,Ica,2020-07-01,2020,7,1235
+departamental,11,Ica,2020-08-01,2020,8,1227
+departamental,11,Ica,2020-09-01,2020,9,1267
+departamental,11,Ica,2020-10-01,2020,10,1226
+departamental,11,Ica,2020-11-01,2020,11,1173
+departamental,11,Ica,2020-12-01,2020,12,1070
+departamental,11,Ica,2021-01-01,2021,1,1065
+departamental,11,Ica,2021-02-01,2021,2,940
+departamental,11,Ica,2021-03-01,2021,3,1133
+departamental,11,Ica,2021-04-01,2021,4,1214
+departamental,11,Ica,2021-05-01,2021,5,1243
+departamental,11,Ica,2021-06-01,2021,6,1128
+departamental,11,Ica,2021-07-01,2021,7,1231
+departamental,11,Ica,2021-08-01,2021,8,1188
+departamental,11,Ica,2021-09-01,2021,9,1195
+departamental,11,Ica,2021-10-01,2021,10,1114
+departamental,11,Ica,2021-11-01,2021,11,1082
+departamental,11,Ica,2021-12-01,2021,12,1211
+departamental,11,Ica,2022-01-01,2022,1,1290
+departamental,11,Ica,2022-02-01,2022,2,1221
+departamental,11,Ica,2022-03-01,2022,3,1385
+departamental,11,Ica,2022-04-01,2022,4,1256
+departamental,11,Ica,2022-05-01,2022,5,1208
+departamental,11,Ica,2022-06-01,2022,6,1220
+departamental,11,Ica,2022-07-01,2022,7,1257
+departamental,11,Ica,2022-08-01,2022,8,1258
+departamental,11,Ica,2022-09-01,2022,9,1190
+departamental,11,Ica,2022-10-01,2022,10,1186
+departamental,11,Ica,2022-11-01,2022,11,1138
+departamental,11,Ica,2022-12-01,2022,12,1173
+departamental,11,Ica,2023-01-01,2023,1,1263
+departamental,11,Ica,2023-02-01,2023,2,1164
+departamental,11,Ica,2023-03-01,2023,3,1353
+departamental,11,Ica,2023-04-01,2023,4,1187
+departamental,11,Ica,2023-05-01,2023,5,1205
+departamental,11,Ica,2023-06-01,2023,6,1052
+departamental,11,Ica,2023-07-01,2023,7,1152
+departamental,11,Ica,2023-08-01,2023,8,1111
+departamental,11,Ica,2023-09-01,2023,9,1062
+departamental,11,Ica,2023-10-01,2023,10,1064
+departamental,11,Ica,2023-11-01,2023,11,1069
+departamental,11,Ica,2023-12-01,2023,12,1073
+departamental,11,Ica,2024-01-01,2024,1,1099
+departamental,11,Ica,2024-02-01,2024,2,1123
+departamental,11,Ica,2024-03-01,2024,3,1200
+departamental,11,Ica,2024-04-01,2024,4,1136
+departamental,11,Ica,2024-05-01,2024,5,1114
+departamental,11,Ica,2024-06-01,2024,6,1033
+departamental,11,Ica,2024-07-01,2024,7,1061
+departamental,11,Ica,2024-08-01,2024,8,1028
+departamental,11,Ica,2024-09-01,2024,9,1071
+departamental,11,Ica,2024-10-01,2024,10,920
+departamental,11,Ica,2024-11-01,2024,11,917
+departamental,11,Ica,2024-12-01,2024,12,913
+departamental,11,Ica,2025-01-01,2025,1,1059
+departamental,11,Ica,2025-02-01,2025,2,1012
+departamental,11,Ica,2025-03-01,2025,3,1251
+departamental,11,Ica,2025-04-01,2025,4,1092
+departamental,11,Ica,2025-05-01,2025,5,1082
+departamental,11,Ica,2025-06-01,2025,6,978
+departamental,11,Ica,2025-07-01,2025,7,1067
+departamental,11,Ica,2025-08-01,2025,8,1037
+departamental,11,Ica,2025-09-01,2025,9,960
+departamental,11,Ica,2025-10-01,2025,10,966
+departamental,11,Ica,2025-11-01,2025,11,927
+departamental,11,Ica,2025-12-01,2025,12,999
+departamental,11,Ica,2026-01-01,2026,1,980
+departamental,11,Ica,2026-02-01,2026,2,1031
+departamental,11,Ica,2026-03-01,2026,3,1159
+departamental,11,Ica,2026-04-01,2026,4,1131
+departamental,11,Ica,2026-05-01,2026,5,1046
+departamental,12,Junín,2015-01-01,2015,1,928
+departamental,12,Junín,2015-02-01,2015,2,777
+departamental,12,Junín,2015-03-01,2015,3,876
+departamental,12,Junín,2015-04-01,2015,4,820
+departamental,12,Junín,2015-05-01,2015,5,779
+departamental,12,Junín,2015-06-01,2015,6,820
+departamental,12,Junín,2015-07-01,2015,7,1090
+departamental,12,Junín,2015-08-01,2015,8,1344
+departamental,12,Junín,2015-09-01,2015,9,1673
+departamental,12,Junín,2015-10-01,2015,10,1531
+departamental,12,Junín,2015-11-01,2015,11,1514
+departamental,12,Junín,2015-12-01,2015,12,1553
+departamental,12,Junín,2016-01-01,2016,1,1603
+departamental,12,Junín,2016-02-01,2016,2,1525
+departamental,12,Junín,2016-03-01,2016,3,1605
+departamental,12,Junín,2016-04-01,2016,4,1627
+departamental,12,Junín,2016-05-01,2016,5,1629
+departamental,12,Junín,2016-06-01,2016,6,1545
+departamental,12,Junín,2016-07-01,2016,7,1651
+departamental,12,Junín,2016-08-01,2016,8,1596
+departamental,12,Junín,2016-09-01,2016,9,1626
+departamental,12,Junín,2016-10-01,2016,10,1620
+departamental,12,Junín,2016-11-01,2016,11,1514
+departamental,12,Junín,2016-12-01,2016,12,1651
+departamental,12,Junín,2017-01-01,2017,1,1692
+departamental,12,Junín,2017-02-01,2017,2,1607
+departamental,12,Junín,2017-03-01,2017,3,1822
+departamental,12,Junín,2017-04-01,2017,4,1710
+departamental,12,Junín,2017-05-01,2017,5,1703
+departamental,12,Junín,2017-06-01,2017,6,1658
+departamental,12,Junín,2017-07-01,2017,7,1751
+departamental,12,Junín,2017-08-01,2017,8,1608
+departamental,12,Junín,2017-09-01,2017,9,1652
+departamental,12,Junín,2017-10-01,2017,10,1560
+departamental,12,Junín,2017-11-01,2017,11,1637
+departamental,12,Junín,2017-12-01,2017,12,1489
+departamental,12,Junín,2018-01-01,2018,1,1619
+departamental,12,Junín,2018-02-01,2018,2,1578
+departamental,12,Junín,2018-03-01,2018,3,1781
+departamental,12,Junín,2018-04-01,2018,4,1677
+departamental,12,Junín,2018-05-01,2018,5,1737
+departamental,12,Junín,2018-06-01,2018,6,1620
+departamental,12,Junín,2018-07-01,2018,7,1671
+departamental,12,Junín,2018-08-01,2018,8,1724
+departamental,12,Junín,2018-09-01,2018,9,1673
+departamental,12,Junín,2018-10-01,2018,10,1674
+departamental,12,Junín,2018-11-01,2018,11,1549
+departamental,12,Junín,2018-12-01,2018,12,1683
+departamental,12,Junín,2019-01-01,2019,1,1718
+departamental,12,Junín,2019-02-01,2019,2,1598
+departamental,12,Junín,2019-03-01,2019,3,1843
+departamental,12,Junín,2019-04-01,2019,4,1770
+departamental,12,Junín,2019-05-01,2019,5,1731
+departamental,12,Junín,2019-06-01,2019,6,1730
+departamental,12,Junín,2019-07-01,2019,7,1632
+departamental,12,Junín,2019-08-01,2019,8,1624
+departamental,12,Junín,2019-09-01,2019,9,1715
+departamental,12,Junín,2019-10-01,2019,10,1675
+departamental,12,Junín,2019-11-01,2019,11,1663
+departamental,12,Junín,2019-12-01,2019,12,1779
+departamental,12,Junín,2020-01-01,2020,1,1861
+departamental,12,Junín,2020-02-01,2020,2,1826
+departamental,12,Junín,2020-03-01,2020,3,1791
+departamental,12,Junín,2020-04-01,2020,4,1656
+departamental,12,Junín,2020-05-01,2020,5,1697
+departamental,12,Junín,2020-06-01,2020,6,1614
+departamental,12,Junín,2020-07-01,2020,7,1676
+departamental,12,Junín,2020-08-01,2020,8,1656
+departamental,12,Junín,2020-09-01,2020,9,1659
+departamental,12,Junín,2020-10-01,2020,10,1777
+departamental,12,Junín,2020-11-01,2020,11,1704
+departamental,12,Junín,2020-12-01,2020,12,1596
+departamental,12,Junín,2021-01-01,2021,1,1598
+departamental,12,Junín,2021-02-01,2021,2,1399
+departamental,12,Junín,2021-03-01,2021,3,1564
+departamental,12,Junín,2021-04-01,2021,4,1643
+departamental,12,Junín,2021-05-01,2021,5,1704
+departamental,12,Junín,2021-06-01,2021,6,1827
+departamental,12,Junín,2021-07-01,2021,7,1706
+departamental,12,Junín,2021-08-01,2021,8,1846
+departamental,12,Junín,2021-09-01,2021,9,1942
+departamental,12,Junín,2021-10-01,2021,10,1795
+departamental,12,Junín,2021-11-01,2021,11,1762
+departamental,12,Junín,2021-12-01,2021,12,1876
+departamental,12,Junín,2022-01-01,2022,1,1935
+departamental,12,Junín,2022-02-01,2022,2,1805
+departamental,12,Junín,2022-03-01,2022,3,2093
+departamental,12,Junín,2022-04-01,2022,4,2027
+departamental,12,Junín,2022-05-01,2022,5,1951
+departamental,12,Junín,2022-06-01,2022,6,1899
+departamental,12,Junín,2022-07-01,2022,7,1804
+departamental,12,Junín,2022-08-01,2022,8,1823
+departamental,12,Junín,2022-09-01,2022,9,1770
+departamental,12,Junín,2022-10-01,2022,10,1615
+departamental,12,Junín,2022-11-01,2022,11,1586
+departamental,12,Junín,2022-12-01,2022,12,1677
+departamental,12,Junín,2023-01-01,2023,1,1740
+departamental,12,Junín,2023-02-01,2023,2,1554
+departamental,12,Junín,2023-03-01,2023,3,1764
+departamental,12,Junín,2023-04-01,2023,4,1617
+departamental,12,Junín,2023-05-01,2023,5,1643
+departamental,12,Junín,2023-06-01,2023,6,1612
+departamental,12,Junín,2023-07-01,2023,7,1566
+departamental,12,Junín,2023-08-01,2023,8,1521
+departamental,12,Junín,2023-09-01,2023,9,1614
+departamental,12,Junín,2023-10-01,2023,10,1537
+departamental,12,Junín,2023-11-01,2023,11,1511
+departamental,12,Junín,2023-12-01,2023,12,1546
+departamental,12,Junín,2024-01-01,2024,1,1652
+departamental,12,Junín,2024-02-01,2024,2,1536
+departamental,12,Junín,2024-03-01,2024,3,1689
+departamental,12,Junín,2024-04-01,2024,4,1641
+departamental,12,Junín,2024-05-01,2024,5,1594
+departamental,12,Junín,2024-06-01,2024,6,1498
+departamental,12,Junín,2024-07-01,2024,7,1557
+departamental,12,Junín,2024-08-01,2024,8,1555
+departamental,12,Junín,2024-09-01,2024,9,1462
+departamental,12,Junín,2024-10-01,2024,10,1587
+departamental,12,Junín,2024-11-01,2024,11,1425
+departamental,12,Junín,2024-12-01,2024,12,1512
+departamental,12,Junín,2025-01-01,2025,1,1558
+departamental,12,Junín,2025-02-01,2025,2,1397
+departamental,12,Junín,2025-03-01,2025,3,1579
+departamental,12,Junín,2025-04-01,2025,4,1543
+departamental,12,Junín,2025-05-01,2025,5,1581
+departamental,12,Junín,2025-06-01,2025,6,1405
+departamental,12,Junín,2025-07-01,2025,7,1565
+departamental,12,Junín,2025-08-01,2025,8,1492
+departamental,12,Junín,2025-09-01,2025,9,1443
+departamental,12,Junín,2025-10-01,2025,10,1508
+departamental,12,Junín,2025-11-01,2025,11,1446
+departamental,12,Junín,2025-12-01,2025,12,1443
+departamental,12,Junín,2026-01-01,2026,1,1460
+departamental,12,Junín,2026-02-01,2026,2,1382
+departamental,12,Junín,2026-03-01,2026,3,1615
+departamental,12,Junín,2026-04-01,2026,4,1601
+departamental,12,Junín,2026-05-01,2026,5,1580
+departamental,13,La Libertad,2015-01-01,2015,1,1809
+departamental,13,La Libertad,2015-02-01,2015,2,1617
+departamental,13,La Libertad,2015-03-01,2015,3,1731
+departamental,13,La Libertad,2015-04-01,2015,4,1687
+departamental,13,La Libertad,2015-05-01,2015,5,1859
+departamental,13,La Libertad,2015-06-01,2015,6,1880
+departamental,13,La Libertad,2015-07-01,2015,7,1988
+departamental,13,La Libertad,2015-08-01,2015,8,1958
+departamental,13,La Libertad,2015-09-01,2015,9,2049
+departamental,13,La Libertad,2015-10-01,2015,10,1900
+departamental,13,La Libertad,2015-11-01,2015,11,1872
+departamental,13,La Libertad,2015-12-01,2015,12,1815
+departamental,13,La Libertad,2016-01-01,2016,1,1885
+departamental,13,La Libertad,2016-02-01,2016,2,1922
+departamental,13,La Libertad,2016-03-01,2016,3,1997
+departamental,13,La Libertad,2016-04-01,2016,4,2039
+departamental,13,La Libertad,2016-05-01,2016,5,2075
+departamental,13,La Libertad,2016-06-01,2016,6,2038
+departamental,13,La Libertad,2016-07-01,2016,7,2048
+departamental,13,La Libertad,2016-08-01,2016,8,2066
+departamental,13,La Libertad,2016-09-01,2016,9,2022
+departamental,13,La Libertad,2016-10-01,2016,10,1931
+departamental,13,La Libertad,2016-11-01,2016,11,1884
+departamental,13,La Libertad,2016-12-01,2016,12,1938
+departamental,13,La Libertad,2017-01-01,2017,1,2102
+departamental,13,La Libertad,2017-02-01,2017,2,2069
+departamental,13,La Libertad,2017-03-01,2017,3,2243
+departamental,13,La Libertad,2017-04-01,2017,4,2194
+departamental,13,La Libertad,2017-05-01,2017,5,2194
+departamental,13,La Libertad,2017-06-01,2017,6,2163
+departamental,13,La Libertad,2017-07-01,2017,7,2168
+departamental,13,La Libertad,2017-08-01,2017,8,2135
+departamental,13,La Libertad,2017-09-01,2017,9,2002
+departamental,13,La Libertad,2017-10-01,2017,10,2016
+departamental,13,La Libertad,2017-11-01,2017,11,1851
+departamental,13,La Libertad,2017-12-01,2017,12,1911
+departamental,13,La Libertad,2018-01-01,2018,1,2229
+departamental,13,La Libertad,2018-02-01,2018,2,2148
+departamental,13,La Libertad,2018-03-01,2018,3,2393
+departamental,13,La Libertad,2018-04-01,2018,4,2259
+departamental,13,La Libertad,2018-05-01,2018,5,2200
+departamental,13,La Libertad,2018-06-01,2018,6,2126
+departamental,13,La Libertad,2018-07-01,2018,7,2206
+departamental,13,La Libertad,2018-08-01,2018,8,2122
+departamental,13,La Libertad,2018-09-01,2018,9,2092
+departamental,13,La Libertad,2018-10-01,2018,10,2063
+departamental,13,La Libertad,2018-11-01,2018,11,2046
+departamental,13,La Libertad,2018-12-01,2018,12,2159
+departamental,13,La Libertad,2019-01-01,2019,1,2198
+departamental,13,La Libertad,2019-02-01,2019,2,2103
+departamental,13,La Libertad,2019-03-01,2019,3,2278
+departamental,13,La Libertad,2019-04-01,2019,4,2273
+departamental,13,La Libertad,2019-05-01,2019,5,2325
+departamental,13,La Libertad,2019-06-01,2019,6,2186
+departamental,13,La Libertad,2019-07-01,2019,7,2139
+departamental,13,La Libertad,2019-08-01,2019,8,2060
+departamental,13,La Libertad,2019-09-01,2019,9,2275
+departamental,13,La Libertad,2019-10-01,2019,10,2118
+departamental,13,La Libertad,2019-11-01,2019,11,1991
+departamental,13,La Libertad,2019-12-01,2019,12,2129
+departamental,13,La Libertad,2020-01-01,2020,1,2252
+departamental,13,La Libertad,2020-02-01,2020,2,2230
+departamental,13,La Libertad,2020-03-01,2020,3,2139
+departamental,13,La Libertad,2020-04-01,2020,4,2008
+departamental,13,La Libertad,2020-05-01,2020,5,1987
+departamental,13,La Libertad,2020-06-01,2020,6,1927
+departamental,13,La Libertad,2020-07-01,2020,7,1918
+departamental,13,La Libertad,2020-08-01,2020,8,1870
+departamental,13,La Libertad,2020-09-01,2020,9,1954
+departamental,13,La Libertad,2020-10-01,2020,10,2009
+departamental,13,La Libertad,2020-11-01,2020,11,2027
+departamental,13,La Libertad,2020-12-01,2020,12,1817
+departamental,13,La Libertad,2021-01-01,2021,1,1865
+departamental,13,La Libertad,2021-02-01,2021,2,1802
+departamental,13,La Libertad,2021-03-01,2021,3,2092
+departamental,13,La Libertad,2021-04-01,2021,4,2077
+departamental,13,La Libertad,2021-05-01,2021,5,2257
+departamental,13,La Libertad,2021-06-01,2021,6,2309
+departamental,13,La Libertad,2021-07-01,2021,7,2381
+departamental,13,La Libertad,2021-08-01,2021,8,2324
+departamental,13,La Libertad,2021-09-01,2021,9,2492
+departamental,13,La Libertad,2021-10-01,2021,10,2406
+departamental,13,La Libertad,2021-11-01,2021,11,2339
+departamental,13,La Libertad,2021-12-01,2021,12,2376
+departamental,13,La Libertad,2022-01-01,2022,1,2438
+departamental,13,La Libertad,2022-02-01,2022,2,2291
+departamental,13,La Libertad,2022-03-01,2022,3,2657
+departamental,13,La Libertad,2022-04-01,2022,4,2458
+departamental,13,La Libertad,2022-05-01,2022,5,2477
+departamental,13,La Libertad,2022-06-01,2022,6,2438
+departamental,13,La Libertad,2022-07-01,2022,7,2489
+departamental,13,La Libertad,2022-08-01,2022,8,2558
+departamental,13,La Libertad,2022-09-01,2022,9,2432
+departamental,13,La Libertad,2022-10-01,2022,10,2079
+departamental,13,La Libertad,2022-11-01,2022,11,1877
+departamental,13,La Libertad,2022-12-01,2022,12,1894
+departamental,13,La Libertad,2023-01-01,2023,1,1997
+departamental,13,La Libertad,2023-02-01,2023,2,1887
+departamental,13,La Libertad,2023-03-01,2023,3,1974
+departamental,13,La Libertad,2023-04-01,2023,4,1891
+departamental,13,La Libertad,2023-05-01,2023,5,2066
+departamental,13,La Libertad,2023-06-01,2023,6,1921
+departamental,13,La Libertad,2023-07-01,2023,7,1942
+departamental,13,La Libertad,2023-08-01,2023,8,1782
+departamental,13,La Libertad,2023-09-01,2023,9,1961
+departamental,13,La Libertad,2023-10-01,2023,10,1956
+departamental,13,La Libertad,2023-11-01,2023,11,1749
+departamental,13,La Libertad,2023-12-01,2023,12,1836
+departamental,13,La Libertad,2024-01-01,2024,1,1812
+departamental,13,La Libertad,2024-02-01,2024,2,1753
+departamental,13,La Libertad,2024-03-01,2024,3,2027
+departamental,13,La Libertad,2024-04-01,2024,4,1964
+departamental,13,La Libertad,2024-05-01,2024,5,2069
+departamental,13,La Libertad,2024-06-01,2024,6,1968
+departamental,13,La Libertad,2024-07-01,2024,7,2050
+departamental,13,La Libertad,2024-08-01,2024,8,1868
+departamental,13,La Libertad,2024-09-01,2024,9,1948
+departamental,13,La Libertad,2024-10-01,2024,10,1805
+departamental,13,La Libertad,2024-11-01,2024,11,1749
+departamental,13,La Libertad,2024-12-01,2024,12,1757
+departamental,13,La Libertad,2025-01-01,2025,1,1870
+departamental,13,La Libertad,2025-02-01,2025,2,1902
+departamental,13,La Libertad,2025-03-01,2025,3,1967
+departamental,13,La Libertad,2025-04-01,2025,4,1911
+departamental,13,La Libertad,2025-05-01,2025,5,2023
+departamental,13,La Libertad,2025-06-01,2025,6,1969
+departamental,13,La Libertad,2025-07-01,2025,7,1914
+departamental,13,La Libertad,2025-08-01,2025,8,1912
+departamental,13,La Libertad,2025-09-01,2025,9,1941
+departamental,13,La Libertad,2025-10-01,2025,10,1913
+departamental,13,La Libertad,2025-11-01,2025,11,1796
+departamental,13,La Libertad,2025-12-01,2025,12,1872
+departamental,13,La Libertad,2026-01-01,2026,1,2042
+departamental,13,La Libertad,2026-02-01,2026,2,1841
+departamental,13,La Libertad,2026-03-01,2026,3,2004
+departamental,13,La Libertad,2026-04-01,2026,4,1870
+departamental,13,La Libertad,2026-05-01,2026,5,2000
+departamental,14,Lambayeque,2015-01-01,2015,1,813
+departamental,14,Lambayeque,2015-02-01,2015,2,1038
+departamental,14,Lambayeque,2015-03-01,2015,3,1118
+departamental,14,Lambayeque,2015-04-01,2015,4,1147
+departamental,14,Lambayeque,2015-05-01,2015,5,1096
+departamental,14,Lambayeque,2015-06-01,2015,6,1082
+departamental,14,Lambayeque,2015-07-01,2015,7,1090
+departamental,14,Lambayeque,2015-08-01,2015,8,1104
+departamental,14,Lambayeque,2015-09-01,2015,9,1222
+departamental,14,Lambayeque,2015-10-01,2015,10,1408
+departamental,14,Lambayeque,2015-11-01,2015,11,1403
+departamental,14,Lambayeque,2015-12-01,2015,12,1335
+departamental,14,Lambayeque,2016-01-01,2016,1,1430
+departamental,14,Lambayeque,2016-02-01,2016,2,1371
+departamental,14,Lambayeque,2016-03-01,2016,3,1439
+departamental,14,Lambayeque,2016-04-01,2016,4,1505
+departamental,14,Lambayeque,2016-05-01,2016,5,1441
+departamental,14,Lambayeque,2016-06-01,2016,6,1488
+departamental,14,Lambayeque,2016-07-01,2016,7,1538
+departamental,14,Lambayeque,2016-08-01,2016,8,1542
+departamental,14,Lambayeque,2016-09-01,2016,9,1489
+departamental,14,Lambayeque,2016-10-01,2016,10,1397
+departamental,14,Lambayeque,2016-11-01,2016,11,1340
+departamental,14,Lambayeque,2016-12-01,2016,12,1367
+departamental,14,Lambayeque,2017-01-01,2017,1,1525
+departamental,14,Lambayeque,2017-02-01,2017,2,1531
+departamental,14,Lambayeque,2017-03-01,2017,3,1677
+departamental,14,Lambayeque,2017-04-01,2017,4,1688
+departamental,14,Lambayeque,2017-05-01,2017,5,1608
+departamental,14,Lambayeque,2017-06-01,2017,6,1526
+departamental,14,Lambayeque,2017-07-01,2017,7,1556
+departamental,14,Lambayeque,2017-08-01,2017,8,1571
+departamental,14,Lambayeque,2017-09-01,2017,9,1574
+departamental,14,Lambayeque,2017-10-01,2017,10,1476
+departamental,14,Lambayeque,2017-11-01,2017,11,1373
+departamental,14,Lambayeque,2017-12-01,2017,12,1290
+departamental,14,Lambayeque,2018-01-01,2018,1,1610
+departamental,14,Lambayeque,2018-02-01,2018,2,1511
+departamental,14,Lambayeque,2018-03-01,2018,3,1707
+departamental,14,Lambayeque,2018-04-01,2018,4,1614
+departamental,14,Lambayeque,2018-05-01,2018,5,1705
+departamental,14,Lambayeque,2018-06-01,2018,6,1545
+departamental,14,Lambayeque,2018-07-01,2018,7,1589
+departamental,14,Lambayeque,2018-08-01,2018,8,1525
+departamental,14,Lambayeque,2018-09-01,2018,9,1608
+departamental,14,Lambayeque,2018-10-01,2018,10,1461
+departamental,14,Lambayeque,2018-11-01,2018,11,1329
+departamental,14,Lambayeque,2018-12-01,2018,12,1430
+departamental,14,Lambayeque,2019-01-01,2019,1,1551
+departamental,14,Lambayeque,2019-02-01,2019,2,1451
+departamental,14,Lambayeque,2019-03-01,2019,3,1632
+departamental,14,Lambayeque,2019-04-01,2019,4,1547
+departamental,14,Lambayeque,2019-05-01,2019,5,1632
+departamental,14,Lambayeque,2019-06-01,2019,6,1490
+departamental,14,Lambayeque,2019-07-01,2019,7,1518
+departamental,14,Lambayeque,2019-08-01,2019,8,1493
+departamental,14,Lambayeque,2019-09-01,2019,9,1497
+departamental,14,Lambayeque,2019-10-01,2019,10,1356
+departamental,14,Lambayeque,2019-11-01,2019,11,1297
+departamental,14,Lambayeque,2019-12-01,2019,12,1422
+departamental,14,Lambayeque,2020-01-01,2020,1,1483
+departamental,14,Lambayeque,2020-02-01,2020,2,1429
+departamental,14,Lambayeque,2020-03-01,2020,3,1462
+departamental,14,Lambayeque,2020-04-01,2020,4,1215
+departamental,14,Lambayeque,2020-05-01,2020,5,1103
+departamental,14,Lambayeque,2020-06-01,2020,6,1100
+departamental,14,Lambayeque,2020-07-01,2020,7,1152
+departamental,14,Lambayeque,2020-08-01,2020,8,1116
+departamental,14,Lambayeque,2020-09-01,2020,9,1209
+departamental,14,Lambayeque,2020-10-01,2020,10,1230
+departamental,14,Lambayeque,2020-11-01,2020,11,1193
+departamental,14,Lambayeque,2020-12-01,2020,12,1035
+departamental,14,Lambayeque,2021-01-01,2021,1,1036
+departamental,14,Lambayeque,2021-02-01,2021,2,1096
+departamental,14,Lambayeque,2021-03-01,2021,3,1332
+departamental,14,Lambayeque,2021-04-01,2021,4,1403
+departamental,14,Lambayeque,2021-05-01,2021,5,1442
+departamental,14,Lambayeque,2021-06-01,2021,6,1500
+departamental,14,Lambayeque,2021-07-01,2021,7,1597
+departamental,14,Lambayeque,2021-08-01,2021,8,1525
+departamental,14,Lambayeque,2021-09-01,2021,9,1513
+departamental,14,Lambayeque,2021-10-01,2021,10,1429
+departamental,14,Lambayeque,2021-11-01,2021,11,1374
+departamental,14,Lambayeque,2021-12-01,2021,12,1413
+departamental,14,Lambayeque,2022-01-01,2022,1,1422
+departamental,14,Lambayeque,2022-02-01,2022,2,1467
+departamental,14,Lambayeque,2022-03-01,2022,3,1572
+departamental,14,Lambayeque,2022-04-01,2022,4,1460
+departamental,14,Lambayeque,2022-05-01,2022,5,1499
+departamental,14,Lambayeque,2022-06-01,2022,6,1507
+departamental,14,Lambayeque,2022-07-01,2022,7,1506
+departamental,14,Lambayeque,2022-08-01,2022,8,1482
+departamental,14,Lambayeque,2022-09-01,2022,9,1442
+departamental,14,Lambayeque,2022-10-01,2022,10,1349
+departamental,14,Lambayeque,2022-11-01,2022,11,1245
+departamental,14,Lambayeque,2022-12-01,2022,12,1288
+departamental,14,Lambayeque,2023-01-01,2023,1,1339
+departamental,14,Lambayeque,2023-02-01,2023,2,1324
+departamental,14,Lambayeque,2023-03-01,2023,3,1440
+departamental,14,Lambayeque,2023-04-01,2023,4,1329
+departamental,14,Lambayeque,2023-05-01,2023,5,1290
+departamental,14,Lambayeque,2023-06-01,2023,6,1301
+departamental,14,Lambayeque,2023-07-01,2023,7,1299
+departamental,14,Lambayeque,2023-08-01,2023,8,1264
+departamental,14,Lambayeque,2023-09-01,2023,9,1331
+departamental,14,Lambayeque,2023-10-01,2023,10,1302
+departamental,14,Lambayeque,2023-11-01,2023,11,1173
+departamental,14,Lambayeque,2023-12-01,2023,12,1026
+departamental,14,Lambayeque,2024-01-01,2024,1,1108
+departamental,14,Lambayeque,2024-02-01,2024,2,1113
+departamental,14,Lambayeque,2024-03-01,2024,3,1361
+departamental,14,Lambayeque,2024-04-01,2024,4,1361
+departamental,14,Lambayeque,2024-05-01,2024,5,1394
+departamental,14,Lambayeque,2024-06-01,2024,6,1309
+departamental,14,Lambayeque,2024-07-01,2024,7,1342
+departamental,14,Lambayeque,2024-08-01,2024,8,1326
+departamental,14,Lambayeque,2024-09-01,2024,9,1297
+departamental,14,Lambayeque,2024-10-01,2024,10,1158
+departamental,14,Lambayeque,2024-11-01,2024,11,1071
+departamental,14,Lambayeque,2024-12-01,2024,12,1097
+departamental,14,Lambayeque,2025-01-01,2025,1,1216
+departamental,14,Lambayeque,2025-02-01,2025,2,1160
+departamental,14,Lambayeque,2025-03-01,2025,3,1225
+departamental,14,Lambayeque,2025-04-01,2025,4,1223
+departamental,14,Lambayeque,2025-05-01,2025,5,1268
+departamental,14,Lambayeque,2025-06-01,2025,6,1306
+departamental,14,Lambayeque,2025-07-01,2025,7,1277
+departamental,14,Lambayeque,2025-08-01,2025,8,1217
+departamental,14,Lambayeque,2025-09-01,2025,9,1238
+departamental,14,Lambayeque,2025-10-01,2025,10,1136
+departamental,14,Lambayeque,2025-11-01,2025,11,1073
+departamental,14,Lambayeque,2025-12-01,2025,12,1134
+departamental,14,Lambayeque,2026-01-01,2026,1,1196
+departamental,14,Lambayeque,2026-02-01,2026,2,1166
+departamental,14,Lambayeque,2026-03-01,2026,3,1358
+departamental,14,Lambayeque,2026-04-01,2026,4,1195
+departamental,14,Lambayeque,2026-05-01,2026,5,1252
+departamental,15,Lima,2015-01-01,2015,1,10594
+departamental,15,Lima,2015-02-01,2015,2,9997
+departamental,15,Lima,2015-03-01,2015,3,10895
+departamental,15,Lima,2015-04-01,2015,4,10713
+departamental,15,Lima,2015-05-01,2015,5,11189
+departamental,15,Lima,2015-06-01,2015,6,10992
+departamental,15,Lima,2015-07-01,2015,7,11363
+departamental,15,Lima,2015-08-01,2015,8,11173
+departamental,15,Lima,2015-09-01,2015,9,12019
+departamental,15,Lima,2015-10-01,2015,10,11695
+departamental,15,Lima,2015-11-01,2015,11,11187
+departamental,15,Lima,2015-12-01,2015,12,11611
+departamental,15,Lima,2016-01-01,2016,1,12223
+departamental,15,Lima,2016-02-01,2016,2,11941
+departamental,15,Lima,2016-03-01,2016,3,12700
+departamental,15,Lima,2016-04-01,2016,4,12437
+departamental,15,Lima,2016-05-01,2016,5,12126
+departamental,15,Lima,2016-06-01,2016,6,11714
+departamental,15,Lima,2016-07-01,2016,7,12014
+departamental,15,Lima,2016-08-01,2016,8,11799
+departamental,15,Lima,2016-09-01,2016,9,11906
+departamental,15,Lima,2016-10-01,2016,10,11557
+departamental,15,Lima,2016-11-01,2016,11,10676
+departamental,15,Lima,2016-12-01,2016,12,11280
+departamental,15,Lima,2017-01-01,2017,1,12255
+departamental,15,Lima,2017-02-01,2017,2,11853
+departamental,15,Lima,2017-03-01,2017,3,13489
+departamental,15,Lima,2017-04-01,2017,4,12600
+departamental,15,Lima,2017-05-01,2017,5,12933
+departamental,15,Lima,2017-06-01,2017,6,12064
+departamental,15,Lima,2017-07-01,2017,7,12128
+departamental,15,Lima,2017-08-01,2017,8,12260
+departamental,15,Lima,2017-09-01,2017,9,12189
+departamental,15,Lima,2017-10-01,2017,10,11611
+departamental,15,Lima,2017-11-01,2017,11,10921
+departamental,15,Lima,2017-12-01,2017,12,11514
+departamental,15,Lima,2018-01-01,2018,1,13051
+departamental,15,Lima,2018-02-01,2018,2,12507
+departamental,15,Lima,2018-03-01,2018,3,13919
+departamental,15,Lima,2018-04-01,2018,4,13318
+departamental,15,Lima,2018-05-01,2018,5,13651
+departamental,15,Lima,2018-06-01,2018,6,13061
+departamental,15,Lima,2018-07-01,2018,7,13058
+departamental,15,Lima,2018-08-01,2018,8,12944
+departamental,15,Lima,2018-09-01,2018,9,13105
+departamental,15,Lima,2018-10-01,2018,10,12614
+departamental,15,Lima,2018-11-01,2018,11,11447
+departamental,15,Lima,2018-12-01,2018,12,12461
+departamental,15,Lima,2019-01-01,2019,1,13191
+departamental,15,Lima,2019-02-01,2019,2,12354
+departamental,15,Lima,2019-03-01,2019,3,13810
+departamental,15,Lima,2019-04-01,2019,4,12943
+departamental,15,Lima,2019-05-01,2019,5,13250
+departamental,15,Lima,2019-06-01,2019,6,12591
+departamental,15,Lima,2019-07-01,2019,7,12915
+departamental,15,Lima,2019-08-01,2019,8,12588
+departamental,15,Lima,2019-09-01,2019,9,12850
+departamental,15,Lima,2019-10-01,2019,10,12162
+departamental,15,Lima,2019-11-01,2019,11,11219
+departamental,15,Lima,2019-12-01,2019,12,12298
+departamental,15,Lima,2020-01-01,2020,1,13191
+departamental,15,Lima,2020-02-01,2020,2,12781
+departamental,15,Lima,2020-03-01,2020,3,13094
+departamental,15,Lima,2020-04-01,2020,4,12571
+departamental,15,Lima,2020-05-01,2020,5,12730
+departamental,15,Lima,2020-06-01,2020,6,12058
+departamental,15,Lima,2020-07-01,2020,7,12069
+departamental,15,Lima,2020-08-01,2020,8,11855
+departamental,15,Lima,2020-09-01,2020,9,12113
+departamental,15,Lima,2020-10-01,2020,10,11757
+departamental,15,Lima,2020-11-01,2020,11,11119
+departamental,15,Lima,2020-12-01,2020,12,9499
+departamental,15,Lima,2021-01-01,2021,1,9266
+departamental,15,Lima,2021-02-01,2021,2,9399
+departamental,15,Lima,2021-03-01,2021,3,11025
+departamental,15,Lima,2021-04-01,2021,4,11243
+departamental,15,Lima,2021-05-01,2021,5,11584
+departamental,15,Lima,2021-06-01,2021,6,11157
+departamental,15,Lima,2021-07-01,2021,7,11491
+departamental,15,Lima,2021-08-01,2021,8,11192
+departamental,15,Lima,2021-09-01,2021,9,11525
+departamental,15,Lima,2021-10-01,2021,10,10474
+departamental,15,Lima,2021-11-01,2021,11,9980
+departamental,15,Lima,2021-12-01,2021,12,10418
+departamental,15,Lima,2022-01-01,2022,1,11234
+departamental,15,Lima,2022-02-01,2022,2,10825
+departamental,15,Lima,2022-03-01,2022,3,12128
+departamental,15,Lima,2022-04-01,2022,4,11214
+departamental,15,Lima,2022-05-01,2022,5,11199
+departamental,15,Lima,2022-06-01,2022,6,10516
+departamental,15,Lima,2022-07-01,2022,7,10816
+departamental,15,Lima,2022-08-01,2022,8,10728
+departamental,15,Lima,2022-09-01,2022,9,10241
+departamental,15,Lima,2022-10-01,2022,10,9846
+departamental,15,Lima,2022-11-01,2022,11,9227
+departamental,15,Lima,2022-12-01,2022,12,9637
+departamental,15,Lima,2023-01-01,2023,1,10216
+departamental,15,Lima,2023-02-01,2023,2,9392
+departamental,15,Lima,2023-03-01,2023,3,10491
+departamental,15,Lima,2023-04-01,2023,4,9614
+departamental,15,Lima,2023-05-01,2023,5,10318
+departamental,15,Lima,2023-06-01,2023,6,9700
+departamental,15,Lima,2023-07-01,2023,7,9713
+departamental,15,Lima,2023-08-01,2023,8,9326
+departamental,15,Lima,2023-09-01,2023,9,9680
+departamental,15,Lima,2023-10-01,2023,10,9283
+departamental,15,Lima,2023-11-01,2023,11,8597
+departamental,15,Lima,2023-12-01,2023,12,8548
+departamental,15,Lima,2024-01-01,2024,1,9126
+departamental,15,Lima,2024-02-01,2024,2,9110
+departamental,15,Lima,2024-03-01,2024,3,9713
+departamental,15,Lima,2024-04-01,2024,4,9318
+departamental,15,Lima,2024-05-01,2024,5,9292
+departamental,15,Lima,2024-06-01,2024,6,8895
+departamental,15,Lima,2024-07-01,2024,7,9096
+departamental,15,Lima,2024-08-01,2024,8,8879
+departamental,15,Lima,2024-09-01,2024,9,8609
+departamental,15,Lima,2024-10-01,2024,10,8258
+departamental,15,Lima,2024-11-01,2024,11,7507
+departamental,15,Lima,2024-12-01,2024,12,8262
+departamental,15,Lima,2025-01-01,2025,1,8622
+departamental,15,Lima,2025-02-01,2025,2,8391
+departamental,15,Lima,2025-03-01,2025,3,9218
+departamental,15,Lima,2025-04-01,2025,4,8500
+departamental,15,Lima,2025-05-01,2025,5,8866
+departamental,15,Lima,2025-06-01,2025,6,8382
+departamental,15,Lima,2025-07-01,2025,7,8235
+departamental,15,Lima,2025-08-01,2025,8,8185
+departamental,15,Lima,2025-09-01,2025,9,8435
+departamental,15,Lima,2025-10-01,2025,10,8036
+departamental,15,Lima,2025-11-01,2025,11,7555
+departamental,15,Lima,2025-12-01,2025,12,7746
+departamental,15,Lima,2026-01-01,2026,1,8345
+departamental,15,Lima,2026-02-01,2026,2,7841
+departamental,15,Lima,2026-03-01,2026,3,8760
+departamental,15,Lima,2026-04-01,2026,4,8154
+departamental,15,Lima,2026-05-01,2026,5,8434
+departamental,16,Loreto,2015-01-01,2015,1,1255
+departamental,16,Loreto,2015-02-01,2015,2,1011
+departamental,16,Loreto,2015-03-01,2015,3,1246
+departamental,16,Loreto,2015-04-01,2015,4,1128
+departamental,16,Loreto,2015-05-01,2015,5,1173
+departamental,16,Loreto,2015-06-01,2015,6,1076
+departamental,16,Loreto,2015-07-01,2015,7,1118
+departamental,16,Loreto,2015-08-01,2015,8,1134
+departamental,16,Loreto,2015-09-01,2015,9,1151
+departamental,16,Loreto,2015-10-01,2015,10,1205
+departamental,16,Loreto,2015-11-01,2015,11,1147
+departamental,16,Loreto,2015-12-01,2015,12,1157
+departamental,16,Loreto,2016-01-01,2016,1,1369
+departamental,16,Loreto,2016-02-01,2016,2,1287
+departamental,16,Loreto,2016-03-01,2016,3,1311
+departamental,16,Loreto,2016-04-01,2016,4,1472
+departamental,16,Loreto,2016-05-01,2016,5,1420
+departamental,16,Loreto,2016-06-01,2016,6,1450
+departamental,16,Loreto,2016-07-01,2016,7,1416
+departamental,16,Loreto,2016-08-01,2016,8,1524
+departamental,16,Loreto,2016-09-01,2016,9,1673
+departamental,16,Loreto,2016-10-01,2016,10,1474
+departamental,16,Loreto,2016-11-01,2016,11,1510
+departamental,16,Loreto,2016-12-01,2016,12,1592
+departamental,16,Loreto,2017-01-01,2017,1,1651
+departamental,16,Loreto,2017-02-01,2017,2,1573
+departamental,16,Loreto,2017-03-01,2017,3,1808
+departamental,16,Loreto,2017-04-01,2017,4,1716
+departamental,16,Loreto,2017-05-01,2017,5,1669
+departamental,16,Loreto,2017-06-01,2017,6,1672
+departamental,16,Loreto,2017-07-01,2017,7,1624
+departamental,16,Loreto,2017-08-01,2017,8,1638
+departamental,16,Loreto,2017-09-01,2017,9,1707
+departamental,16,Loreto,2017-10-01,2017,10,1810
+departamental,16,Loreto,2017-11-01,2017,11,1787
+departamental,16,Loreto,2017-12-01,2017,12,1721
+departamental,16,Loreto,2018-01-01,2018,1,1685
+departamental,16,Loreto,2018-02-01,2018,2,1563
+departamental,16,Loreto,2018-03-01,2018,3,1763
+departamental,16,Loreto,2018-04-01,2018,4,1707
+departamental,16,Loreto,2018-05-01,2018,5,1691
+departamental,16,Loreto,2018-06-01,2018,6,1662
+departamental,16,Loreto,2018-07-01,2018,7,1687
+departamental,16,Loreto,2018-08-01,2018,8,1682
+departamental,16,Loreto,2018-09-01,2018,9,1766
+departamental,16,Loreto,2018-10-01,2018,10,1802
+departamental,16,Loreto,2018-11-01,2018,11,1553
+departamental,16,Loreto,2018-12-01,2018,12,1627
+departamental,16,Loreto,2019-01-01,2019,1,1737
+departamental,16,Loreto,2019-02-01,2019,2,1677
+departamental,16,Loreto,2019-03-01,2019,3,1791
+departamental,16,Loreto,2019-04-01,2019,4,1659
+departamental,16,Loreto,2019-05-01,2019,5,1719
+departamental,16,Loreto,2019-06-01,2019,6,1516
+departamental,16,Loreto,2019-07-01,2019,7,1529
+departamental,16,Loreto,2019-08-01,2019,8,1547
+departamental,16,Loreto,2019-09-01,2019,9,1701
+departamental,16,Loreto,2019-10-01,2019,10,1690
+departamental,16,Loreto,2019-11-01,2019,11,1607
+departamental,16,Loreto,2019-12-01,2019,12,1655
+departamental,16,Loreto,2020-01-01,2020,1,1663
+departamental,16,Loreto,2020-02-01,2020,2,1637
+departamental,16,Loreto,2020-03-01,2020,3,1540
+departamental,16,Loreto,2020-04-01,2020,4,1416
+departamental,16,Loreto,2020-05-01,2020,5,1466
+departamental,16,Loreto,2020-06-01,2020,6,1389
+departamental,16,Loreto,2020-07-01,2020,7,1531
+departamental,16,Loreto,2020-08-01,2020,8,1586
+departamental,16,Loreto,2020-09-01,2020,9,1689
+departamental,16,Loreto,2020-10-01,2020,10,1682
+departamental,16,Loreto,2020-11-01,2020,11,1554
+departamental,16,Loreto,2020-12-01,2020,12,1493
+departamental,16,Loreto,2021-01-01,2021,1,1472
+departamental,16,Loreto,2021-02-01,2021,2,1578
+departamental,16,Loreto,2021-03-01,2021,3,1908
+departamental,16,Loreto,2021-04-01,2021,4,1987
+departamental,16,Loreto,2021-05-01,2021,5,2097
+departamental,16,Loreto,2021-06-01,2021,6,1870
+departamental,16,Loreto,2021-07-01,2021,7,1911
+departamental,16,Loreto,2021-08-01,2021,8,1902
+departamental,16,Loreto,2021-09-01,2021,9,1897
+departamental,16,Loreto,2021-10-01,2021,10,1894
+departamental,16,Loreto,2021-11-01,2021,11,1770
+departamental,16,Loreto,2021-12-01,2021,12,1979
+departamental,16,Loreto,2022-01-01,2022,1,1925
+departamental,16,Loreto,2022-02-01,2022,2,1750
+departamental,16,Loreto,2022-03-01,2022,3,1926
+departamental,16,Loreto,2022-04-01,2022,4,1885
+departamental,16,Loreto,2022-05-01,2022,5,1821
+departamental,16,Loreto,2022-06-01,2022,6,1634
+departamental,16,Loreto,2022-07-01,2022,7,1726
+departamental,16,Loreto,2022-08-01,2022,8,1729
+departamental,16,Loreto,2022-09-01,2022,9,1500
+departamental,16,Loreto,2022-10-01,2022,10,1559
+departamental,16,Loreto,2022-11-01,2022,11,1556
+departamental,16,Loreto,2022-12-01,2022,12,1671
+departamental,16,Loreto,2023-01-01,2023,1,1594
+departamental,16,Loreto,2023-02-01,2023,2,1397
+departamental,16,Loreto,2023-03-01,2023,3,1735
+departamental,16,Loreto,2023-04-01,2023,4,1509
+departamental,16,Loreto,2023-05-01,2023,5,1545
+departamental,16,Loreto,2023-06-01,2023,6,1511
+departamental,16,Loreto,2023-07-01,2023,7,1525
+departamental,16,Loreto,2023-08-01,2023,8,1590
+departamental,16,Loreto,2023-09-01,2023,9,1719
+departamental,16,Loreto,2023-10-01,2023,10,1736
+departamental,16,Loreto,2023-11-01,2023,11,1681
+departamental,16,Loreto,2023-12-01,2023,12,1695
+departamental,16,Loreto,2024-01-01,2024,1,1724
+departamental,16,Loreto,2024-02-01,2024,2,1481
+departamental,16,Loreto,2024-03-01,2024,3,1606
+departamental,16,Loreto,2024-04-01,2024,4,1603
+departamental,16,Loreto,2024-05-01,2024,5,1512
+departamental,16,Loreto,2024-06-01,2024,6,1463
+departamental,16,Loreto,2024-07-01,2024,7,1482
+departamental,16,Loreto,2024-08-01,2024,8,1529
+departamental,16,Loreto,2024-09-01,2024,9,1558
+departamental,16,Loreto,2024-10-01,2024,10,1560
+departamental,16,Loreto,2024-11-01,2024,11,1445
+departamental,16,Loreto,2024-12-01,2024,12,1472
+departamental,16,Loreto,2025-01-01,2025,1,1470
+departamental,16,Loreto,2025-02-01,2025,2,1407
+departamental,16,Loreto,2025-03-01,2025,3,1736
+departamental,16,Loreto,2025-04-01,2025,4,1579
+departamental,16,Loreto,2025-05-01,2025,5,1640
+departamental,16,Loreto,2025-06-01,2025,6,1434
+departamental,16,Loreto,2025-07-01,2025,7,1463
+departamental,16,Loreto,2025-08-01,2025,8,1599
+departamental,16,Loreto,2025-09-01,2025,9,1689
+departamental,16,Loreto,2025-10-01,2025,10,1609
+departamental,16,Loreto,2025-11-01,2025,11,1706
+departamental,16,Loreto,2025-12-01,2025,12,1690
+departamental,16,Loreto,2026-01-01,2026,1,1674
+departamental,16,Loreto,2026-02-01,2026,2,1575
+departamental,16,Loreto,2026-03-01,2026,3,1744
+departamental,16,Loreto,2026-04-01,2026,4,1624
+departamental,16,Loreto,2026-05-01,2026,5,1695
+departamental,17,Madre de Dios,2015-01-01,2015,1,165
+departamental,17,Madre de Dios,2015-02-01,2015,2,179
+departamental,17,Madre de Dios,2015-03-01,2015,3,196
+departamental,17,Madre de Dios,2015-04-01,2015,4,216
+departamental,17,Madre de Dios,2015-05-01,2015,5,242
+departamental,17,Madre de Dios,2015-06-01,2015,6,227
+departamental,17,Madre de Dios,2015-07-01,2015,7,193
+departamental,17,Madre de Dios,2015-08-01,2015,8,240
+departamental,17,Madre de Dios,2015-09-01,2015,9,222
+departamental,17,Madre de Dios,2015-10-01,2015,10,255
+departamental,17,Madre de Dios,2015-11-01,2015,11,235
+departamental,17,Madre de Dios,2015-12-01,2015,12,215
+departamental,17,Madre de Dios,2016-01-01,2016,1,213
+departamental,17,Madre de Dios,2016-02-01,2016,2,255
+departamental,17,Madre de Dios,2016-03-01,2016,3,256
+departamental,17,Madre de Dios,2016-04-01,2016,4,236
+departamental,17,Madre de Dios,2016-05-01,2016,5,226
+departamental,17,Madre de Dios,2016-06-01,2016,6,227
+departamental,17,Madre de Dios,2016-07-01,2016,7,194
+departamental,17,Madre de Dios,2016-08-01,2016,8,178
+departamental,17,Madre de Dios,2016-09-01,2016,9,182
+departamental,17,Madre de Dios,2016-10-01,2016,10,208
+departamental,17,Madre de Dios,2016-11-01,2016,11,227
+departamental,17,Madre de Dios,2016-12-01,2016,12,255
+departamental,17,Madre de Dios,2017-01-01,2017,1,257
+departamental,17,Madre de Dios,2017-02-01,2017,2,280
+departamental,17,Madre de Dios,2017-03-01,2017,3,303
+departamental,17,Madre de Dios,2017-04-01,2017,4,243
+departamental,17,Madre de Dios,2017-05-01,2017,5,226
+departamental,17,Madre de Dios,2017-06-01,2017,6,240
+departamental,17,Madre de Dios,2017-07-01,2017,7,260
+departamental,17,Madre de Dios,2017-08-01,2017,8,250
+departamental,17,Madre de Dios,2017-09-01,2017,9,246
+departamental,17,Madre de Dios,2017-10-01,2017,10,249
+departamental,17,Madre de Dios,2017-11-01,2017,11,262
+departamental,17,Madre de Dios,2017-12-01,2017,12,294
+departamental,17,Madre de Dios,2018-01-01,2018,1,263
+departamental,17,Madre de Dios,2018-02-01,2018,2,263
+departamental,17,Madre de Dios,2018-03-01,2018,3,292
+departamental,17,Madre de Dios,2018-04-01,2018,4,278
+departamental,17,Madre de Dios,2018-05-01,2018,5,282
+departamental,17,Madre de Dios,2018-06-01,2018,6,222
+departamental,17,Madre de Dios,2018-07-01,2018,7,250
+departamental,17,Madre de Dios,2018-08-01,2018,8,252
+departamental,17,Madre de Dios,2018-09-01,2018,9,271
+departamental,17,Madre de Dios,2018-10-01,2018,10,284
+departamental,17,Madre de Dios,2018-11-01,2018,11,255
+departamental,17,Madre de Dios,2018-12-01,2018,12,232
+departamental,17,Madre de Dios,2019-01-01,2019,1,288
+departamental,17,Madre de Dios,2019-02-01,2019,2,272
+departamental,17,Madre de Dios,2019-03-01,2019,3,279
+departamental,17,Madre de Dios,2019-04-01,2019,4,289
+departamental,17,Madre de Dios,2019-05-01,2019,5,270
+departamental,17,Madre de Dios,2019-06-01,2019,6,236
+departamental,17,Madre de Dios,2019-07-01,2019,7,273
+departamental,17,Madre de Dios,2019-08-01,2019,8,287
+departamental,17,Madre de Dios,2019-09-01,2019,9,300
+departamental,17,Madre de Dios,2019-10-01,2019,10,273
+departamental,17,Madre de Dios,2019-11-01,2019,11,253
+departamental,17,Madre de Dios,2019-12-01,2019,12,268
+departamental,17,Madre de Dios,2020-01-01,2020,1,330
+departamental,17,Madre de Dios,2020-02-01,2020,2,302
+departamental,17,Madre de Dios,2020-03-01,2020,3,297
+departamental,17,Madre de Dios,2020-04-01,2020,4,324
+departamental,17,Madre de Dios,2020-05-01,2020,5,293
+departamental,17,Madre de Dios,2020-06-01,2020,6,262
+departamental,17,Madre de Dios,2020-07-01,2020,7,222
+departamental,17,Madre de Dios,2020-08-01,2020,8,241
+departamental,17,Madre de Dios,2020-09-01,2020,9,261
+departamental,17,Madre de Dios,2020-10-01,2020,10,269
+departamental,17,Madre de Dios,2020-11-01,2020,11,280
+departamental,17,Madre de Dios,2020-12-01,2020,12,251
+departamental,17,Madre de Dios,2021-01-01,2021,1,277
+departamental,17,Madre de Dios,2021-02-01,2021,2,266
+departamental,17,Madre de Dios,2021-03-01,2021,3,320
+departamental,17,Madre de Dios,2021-04-01,2021,4,274
+departamental,17,Madre de Dios,2021-05-01,2021,5,266
+departamental,17,Madre de Dios,2021-06-01,2021,6,255
+departamental,17,Madre de Dios,2021-07-01,2021,7,285
+departamental,17,Madre de Dios,2021-08-01,2021,8,248
+departamental,17,Madre de Dios,2021-09-01,2021,9,307
+departamental,17,Madre de Dios,2021-10-01,2021,10,277
+departamental,17,Madre de Dios,2021-11-01,2021,11,313
+departamental,17,Madre de Dios,2021-12-01,2021,12,330
+departamental,17,Madre de Dios,2022-01-01,2022,1,331
+departamental,17,Madre de Dios,2022-02-01,2022,2,311
+departamental,17,Madre de Dios,2022-03-01,2022,3,385
+departamental,17,Madre de Dios,2022-04-01,2022,4,305
+departamental,17,Madre de Dios,2022-05-01,2022,5,316
+departamental,17,Madre de Dios,2022-06-01,2022,6,300
+departamental,17,Madre de Dios,2022-07-01,2022,7,300
+departamental,17,Madre de Dios,2022-08-01,2022,8,351
+departamental,17,Madre de Dios,2022-09-01,2022,9,340
+departamental,17,Madre de Dios,2022-10-01,2022,10,307
+departamental,17,Madre de Dios,2022-11-01,2022,11,337
+departamental,17,Madre de Dios,2022-12-01,2022,12,347
+departamental,17,Madre de Dios,2023-01-01,2023,1,330
+departamental,17,Madre de Dios,2023-02-01,2023,2,331
+departamental,17,Madre de Dios,2023-03-01,2023,3,378
+departamental,17,Madre de Dios,2023-04-01,2023,4,322
+departamental,17,Madre de Dios,2023-05-01,2023,5,294
+departamental,17,Madre de Dios,2023-06-01,2023,6,295
+departamental,17,Madre de Dios,2023-07-01,2023,7,313
+departamental,17,Madre de Dios,2023-08-01,2023,8,327
+departamental,17,Madre de Dios,2023-09-01,2023,9,315
+departamental,17,Madre de Dios,2023-10-01,2023,10,303
+departamental,17,Madre de Dios,2023-11-01,2023,11,324
+departamental,17,Madre de Dios,2023-12-01,2023,12,297
+departamental,17,Madre de Dios,2024-01-01,2024,1,330
+departamental,17,Madre de Dios,2024-02-01,2024,2,325
+departamental,17,Madre de Dios,2024-03-01,2024,3,331
+departamental,17,Madre de Dios,2024-04-01,2024,4,298
+departamental,17,Madre de Dios,2024-05-01,2024,5,294
+departamental,17,Madre de Dios,2024-06-01,2024,6,262
+departamental,17,Madre de Dios,2024-07-01,2024,7,277
+departamental,17,Madre de Dios,2024-08-01,2024,8,286
+departamental,17,Madre de Dios,2024-09-01,2024,9,339
+departamental,17,Madre de Dios,2024-10-01,2024,10,287
+departamental,17,Madre de Dios,2024-11-01,2024,11,288
+departamental,17,Madre de Dios,2024-12-01,2024,12,279
+departamental,17,Madre de Dios,2025-01-01,2025,1,283
+departamental,17,Madre de Dios,2025-02-01,2025,2,297
+departamental,17,Madre de Dios,2025-03-01,2025,3,353
+departamental,17,Madre de Dios,2025-04-01,2025,4,350
+departamental,17,Madre de Dios,2025-05-01,2025,5,319
+departamental,17,Madre de Dios,2025-06-01,2025,6,305
+departamental,17,Madre de Dios,2025-07-01,2025,7,288
+departamental,17,Madre de Dios,2025-08-01,2025,8,359
+departamental,17,Madre de Dios,2025-09-01,2025,9,356
+departamental,17,Madre de Dios,2025-10-01,2025,10,357
+departamental,17,Madre de Dios,2025-11-01,2025,11,305
+departamental,17,Madre de Dios,2025-12-01,2025,12,357
+departamental,17,Madre de Dios,2026-01-01,2026,1,362
+departamental,17,Madre de Dios,2026-02-01,2026,2,288
+departamental,17,Madre de Dios,2026-03-01,2026,3,394
+departamental,17,Madre de Dios,2026-04-01,2026,4,370
+departamental,17,Madre de Dios,2026-05-01,2026,5,361
+departamental,18,Moquegua,2015-01-01,2015,1,235
+departamental,18,Moquegua,2015-02-01,2015,2,260
+departamental,18,Moquegua,2015-03-01,2015,3,242
+departamental,18,Moquegua,2015-04-01,2015,4,237
+departamental,18,Moquegua,2015-05-01,2015,5,230
+departamental,18,Moquegua,2015-06-01,2015,6,233
+departamental,18,Moquegua,2015-07-01,2015,7,216
+departamental,18,Moquegua,2015-08-01,2015,8,226
+departamental,18,Moquegua,2015-09-01,2015,9,256
+departamental,18,Moquegua,2015-10-01,2015,10,256
+departamental,18,Moquegua,2015-11-01,2015,11,191
+departamental,18,Moquegua,2015-12-01,2015,12,241
+departamental,18,Moquegua,2016-01-01,2016,1,236
+departamental,18,Moquegua,2016-02-01,2016,2,210
+departamental,18,Moquegua,2016-03-01,2016,3,242
+departamental,18,Moquegua,2016-04-01,2016,4,241
+departamental,18,Moquegua,2016-05-01,2016,5,224
+departamental,18,Moquegua,2016-06-01,2016,6,208
+departamental,18,Moquegua,2016-07-01,2016,7,202
+departamental,18,Moquegua,2016-08-01,2016,8,239
+departamental,18,Moquegua,2016-09-01,2016,9,215
+departamental,18,Moquegua,2016-10-01,2016,10,203
+departamental,18,Moquegua,2016-11-01,2016,11,203
+departamental,18,Moquegua,2016-12-01,2016,12,219
+departamental,18,Moquegua,2017-01-01,2017,1,230
+departamental,18,Moquegua,2017-02-01,2017,2,207
+departamental,18,Moquegua,2017-03-01,2017,3,241
+departamental,18,Moquegua,2017-04-01,2017,4,234
+departamental,18,Moquegua,2017-05-01,2017,5,208
+departamental,18,Moquegua,2017-06-01,2017,6,207
+departamental,18,Moquegua,2017-07-01,2017,7,207
+departamental,18,Moquegua,2017-08-01,2017,8,197
+departamental,18,Moquegua,2017-09-01,2017,9,222
+departamental,18,Moquegua,2017-10-01,2017,10,225
+departamental,18,Moquegua,2017-11-01,2017,11,195
+departamental,18,Moquegua,2017-12-01,2017,12,228
+departamental,18,Moquegua,2018-01-01,2018,1,229
+departamental,18,Moquegua,2018-02-01,2018,2,199
+departamental,18,Moquegua,2018-03-01,2018,3,209
+departamental,18,Moquegua,2018-04-01,2018,4,224
+departamental,18,Moquegua,2018-05-01,2018,5,167
+departamental,18,Moquegua,2018-06-01,2018,6,187
+departamental,18,Moquegua,2018-07-01,2018,7,223
+departamental,18,Moquegua,2018-08-01,2018,8,188
+departamental,18,Moquegua,2018-09-01,2018,9,201
+departamental,18,Moquegua,2018-10-01,2018,10,192
+departamental,18,Moquegua,2018-11-01,2018,11,188
+departamental,18,Moquegua,2018-12-01,2018,12,189
+departamental,18,Moquegua,2019-01-01,2019,1,205
+departamental,18,Moquegua,2019-02-01,2019,2,191
+departamental,18,Moquegua,2019-03-01,2019,3,198
+departamental,18,Moquegua,2019-04-01,2019,4,200
+departamental,18,Moquegua,2019-05-01,2019,5,219
+departamental,18,Moquegua,2019-06-01,2019,6,221
+departamental,18,Moquegua,2019-07-01,2019,7,191
+departamental,18,Moquegua,2019-08-01,2019,8,177
+departamental,18,Moquegua,2019-09-01,2019,9,217
+departamental,18,Moquegua,2019-10-01,2019,10,226
+departamental,18,Moquegua,2019-11-01,2019,11,184
+departamental,18,Moquegua,2019-12-01,2019,12,203
+departamental,18,Moquegua,2020-01-01,2020,1,220
+departamental,18,Moquegua,2020-02-01,2020,2,188
+departamental,18,Moquegua,2020-03-01,2020,3,216
+departamental,18,Moquegua,2020-04-01,2020,4,220
+departamental,18,Moquegua,2020-05-01,2020,5,192
+departamental,18,Moquegua,2020-06-01,2020,6,175
+departamental,18,Moquegua,2020-07-01,2020,7,192
+departamental,18,Moquegua,2020-08-01,2020,8,194
+departamental,18,Moquegua,2020-09-01,2020,9,214
+departamental,18,Moquegua,2020-10-01,2020,10,202
+departamental,18,Moquegua,2020-11-01,2020,11,199
+departamental,18,Moquegua,2020-12-01,2020,12,179
+departamental,18,Moquegua,2021-01-01,2021,1,170
+departamental,18,Moquegua,2021-02-01,2021,2,151
+departamental,18,Moquegua,2021-03-01,2021,3,196
+departamental,18,Moquegua,2021-04-01,2021,4,143
+departamental,18,Moquegua,2021-05-01,2021,5,145
+departamental,18,Moquegua,2021-06-01,2021,6,184
+departamental,18,Moquegua,2021-07-01,2021,7,181
+departamental,18,Moquegua,2021-08-01,2021,8,161
+departamental,18,Moquegua,2021-09-01,2021,9,165
+departamental,18,Moquegua,2021-10-01,2021,10,170
+departamental,18,Moquegua,2021-11-01,2021,11,168
+departamental,18,Moquegua,2021-12-01,2021,12,166
+departamental,18,Moquegua,2022-01-01,2022,1,205
+departamental,18,Moquegua,2022-02-01,2022,2,187
+departamental,18,Moquegua,2022-03-01,2022,3,204
+departamental,18,Moquegua,2022-04-01,2022,4,208
+departamental,18,Moquegua,2022-05-01,2022,5,179
+departamental,18,Moquegua,2022-06-01,2022,6,189
+departamental,18,Moquegua,2022-07-01,2022,7,166
+departamental,18,Moquegua,2022-08-01,2022,8,197
+departamental,18,Moquegua,2022-09-01,2022,9,180
+departamental,18,Moquegua,2022-10-01,2022,10,180
+departamental,18,Moquegua,2022-11-01,2022,11,156
+departamental,18,Moquegua,2022-12-01,2022,12,129
+departamental,18,Moquegua,2023-01-01,2023,1,173
+departamental,18,Moquegua,2023-02-01,2023,2,159
+departamental,18,Moquegua,2023-03-01,2023,3,202
+departamental,18,Moquegua,2023-04-01,2023,4,184
+departamental,18,Moquegua,2023-05-01,2023,5,176
+departamental,18,Moquegua,2023-06-01,2023,6,154
+departamental,18,Moquegua,2023-07-01,2023,7,170
+departamental,18,Moquegua,2023-08-01,2023,8,167
+departamental,18,Moquegua,2023-09-01,2023,9,167
+departamental,18,Moquegua,2023-10-01,2023,10,175
+departamental,18,Moquegua,2023-11-01,2023,11,164
+departamental,18,Moquegua,2023-12-01,2023,12,182
+departamental,18,Moquegua,2024-01-01,2024,1,192
+departamental,18,Moquegua,2024-02-01,2024,2,177
+departamental,18,Moquegua,2024-03-01,2024,3,197
+departamental,18,Moquegua,2024-04-01,2024,4,152
+departamental,18,Moquegua,2024-05-01,2024,5,166
+departamental,18,Moquegua,2024-06-01,2024,6,144
+departamental,18,Moquegua,2024-07-01,2024,7,139
+departamental,18,Moquegua,2024-08-01,2024,8,187
+departamental,18,Moquegua,2024-09-01,2024,9,165
+departamental,18,Moquegua,2024-10-01,2024,10,156
+departamental,18,Moquegua,2024-11-01,2024,11,144
+departamental,18,Moquegua,2024-12-01,2024,12,162
+departamental,18,Moquegua,2025-01-01,2025,1,171
+departamental,18,Moquegua,2025-02-01,2025,2,159
+departamental,18,Moquegua,2025-03-01,2025,3,172
+departamental,18,Moquegua,2025-04-01,2025,4,172
+departamental,18,Moquegua,2025-05-01,2025,5,171
+departamental,18,Moquegua,2025-06-01,2025,6,141
+departamental,18,Moquegua,2025-07-01,2025,7,151
+departamental,18,Moquegua,2025-08-01,2025,8,152
+departamental,18,Moquegua,2025-09-01,2025,9,149
+departamental,18,Moquegua,2025-10-01,2025,10,135
+departamental,18,Moquegua,2025-11-01,2025,11,126
+departamental,18,Moquegua,2025-12-01,2025,12,143
+departamental,18,Moquegua,2026-01-01,2026,1,150
+departamental,18,Moquegua,2026-02-01,2026,2,142
+departamental,18,Moquegua,2026-03-01,2026,3,117
+departamental,18,Moquegua,2026-04-01,2026,4,142
+departamental,18,Moquegua,2026-05-01,2026,5,143
+departamental,19,Pasco,2015-01-01,2015,1,337
+departamental,19,Pasco,2015-02-01,2015,2,302
+departamental,19,Pasco,2015-03-01,2015,3,475
+departamental,19,Pasco,2015-04-01,2015,4,408
+departamental,19,Pasco,2015-05-01,2015,5,407
+departamental,19,Pasco,2015-06-01,2015,6,423
+departamental,19,Pasco,2015-07-01,2015,7,393
+departamental,19,Pasco,2015-08-01,2015,8,387
+departamental,19,Pasco,2015-09-01,2015,9,423
+departamental,19,Pasco,2015-10-01,2015,10,422
+departamental,19,Pasco,2015-11-01,2015,11,418
+departamental,19,Pasco,2015-12-01,2015,12,429
+departamental,19,Pasco,2016-01-01,2016,1,418
+departamental,19,Pasco,2016-02-01,2016,2,414
+departamental,19,Pasco,2016-03-01,2016,3,438
+departamental,19,Pasco,2016-04-01,2016,4,415
+departamental,19,Pasco,2016-05-01,2016,5,452
+departamental,19,Pasco,2016-06-01,2016,6,427
+departamental,19,Pasco,2016-07-01,2016,7,440
+departamental,19,Pasco,2016-08-01,2016,8,414
+departamental,19,Pasco,2016-09-01,2016,9,444
+departamental,19,Pasco,2016-10-01,2016,10,417
+departamental,19,Pasco,2016-11-01,2016,11,408
+departamental,19,Pasco,2016-12-01,2016,12,399
+departamental,19,Pasco,2017-01-01,2017,1,459
+departamental,19,Pasco,2017-02-01,2017,2,429
+departamental,19,Pasco,2017-03-01,2017,3,475
+departamental,19,Pasco,2017-04-01,2017,4,474
+departamental,19,Pasco,2017-05-01,2017,5,415
+departamental,19,Pasco,2017-06-01,2017,6,427
+departamental,19,Pasco,2017-07-01,2017,7,436
+departamental,19,Pasco,2017-08-01,2017,8,450
+departamental,19,Pasco,2017-09-01,2017,9,408
+departamental,19,Pasco,2017-10-01,2017,10,443
+departamental,19,Pasco,2017-11-01,2017,11,400
+departamental,19,Pasco,2017-12-01,2017,12,428
+departamental,19,Pasco,2018-01-01,2018,1,444
+departamental,19,Pasco,2018-02-01,2018,2,379
+departamental,19,Pasco,2018-03-01,2018,3,382
+departamental,19,Pasco,2018-04-01,2018,4,402
+departamental,19,Pasco,2018-05-01,2018,5,389
+departamental,19,Pasco,2018-06-01,2018,6,371
+departamental,19,Pasco,2018-07-01,2018,7,432
+departamental,19,Pasco,2018-08-01,2018,8,399
+departamental,19,Pasco,2018-09-01,2018,9,375
+departamental,19,Pasco,2018-10-01,2018,10,379
+departamental,19,Pasco,2018-11-01,2018,11,382
+departamental,19,Pasco,2018-12-01,2018,12,419
+departamental,19,Pasco,2019-01-01,2019,1,434
+departamental,19,Pasco,2019-02-01,2019,2,384
+departamental,19,Pasco,2019-03-01,2019,3,431
+departamental,19,Pasco,2019-04-01,2019,4,419
+departamental,19,Pasco,2019-05-01,2019,5,405
+departamental,19,Pasco,2019-06-01,2019,6,404
+departamental,19,Pasco,2019-07-01,2019,7,354
+departamental,19,Pasco,2019-08-01,2019,8,403
+departamental,19,Pasco,2019-09-01,2019,9,385
+departamental,19,Pasco,2019-10-01,2019,10,407
+departamental,19,Pasco,2019-11-01,2019,11,371
+departamental,19,Pasco,2019-12-01,2019,12,364
+departamental,19,Pasco,2020-01-01,2020,1,420
+departamental,19,Pasco,2020-02-01,2020,2,385
+departamental,19,Pasco,2020-03-01,2020,3,395
+departamental,19,Pasco,2020-04-01,2020,4,368
+departamental,19,Pasco,2020-05-01,2020,5,379
+departamental,19,Pasco,2020-06-01,2020,6,348
+departamental,19,Pasco,2020-07-01,2020,7,382
+departamental,19,Pasco,2020-08-01,2020,8,381
+departamental,19,Pasco,2020-09-01,2020,9,428
+departamental,19,Pasco,2020-10-01,2020,10,424
+departamental,19,Pasco,2020-11-01,2020,11,373
+departamental,19,Pasco,2020-12-01,2020,12,369
+departamental,19,Pasco,2021-01-01,2021,1,372
+departamental,19,Pasco,2021-02-01,2021,2,374
+departamental,19,Pasco,2021-03-01,2021,3,379
+departamental,19,Pasco,2021-04-01,2021,4,430
+departamental,19,Pasco,2021-05-01,2021,5,379
+departamental,19,Pasco,2021-06-01,2021,6,356
+departamental,19,Pasco,2021-07-01,2021,7,432
+departamental,19,Pasco,2021-08-01,2021,8,369
+departamental,19,Pasco,2021-09-01,2021,9,408
+departamental,19,Pasco,2021-10-01,2021,10,396
+departamental,19,Pasco,2021-11-01,2021,11,379
+departamental,19,Pasco,2021-12-01,2021,12,412
+departamental,19,Pasco,2022-01-01,2022,1,442
+departamental,19,Pasco,2022-02-01,2022,2,372
+departamental,19,Pasco,2022-03-01,2022,3,452
+departamental,19,Pasco,2022-04-01,2022,4,435
+departamental,19,Pasco,2022-05-01,2022,5,401
+departamental,19,Pasco,2022-06-01,2022,6,435
+departamental,19,Pasco,2022-07-01,2022,7,404
+departamental,19,Pasco,2022-08-01,2022,8,413
+departamental,19,Pasco,2022-09-01,2022,9,399
+departamental,19,Pasco,2022-10-01,2022,10,342
+departamental,19,Pasco,2022-11-01,2022,11,339
+departamental,19,Pasco,2022-12-01,2022,12,353
+departamental,19,Pasco,2023-01-01,2023,1,342
+departamental,19,Pasco,2023-02-01,2023,2,334
+departamental,19,Pasco,2023-03-01,2023,3,384
+departamental,19,Pasco,2023-04-01,2023,4,363
+departamental,19,Pasco,2023-05-01,2023,5,364
+departamental,19,Pasco,2023-06-01,2023,6,323
+departamental,19,Pasco,2023-07-01,2023,7,334
+departamental,19,Pasco,2023-08-01,2023,8,367
+departamental,19,Pasco,2023-09-01,2023,9,364
+departamental,19,Pasco,2023-10-01,2023,10,352
+departamental,19,Pasco,2023-11-01,2023,11,347
+departamental,19,Pasco,2023-12-01,2023,12,353
+departamental,19,Pasco,2024-01-01,2024,1,304
+departamental,19,Pasco,2024-02-01,2024,2,340
+departamental,19,Pasco,2024-03-01,2024,3,394
+departamental,19,Pasco,2024-04-01,2024,4,322
+departamental,19,Pasco,2024-05-01,2024,5,324
+departamental,19,Pasco,2024-06-01,2024,6,323
+departamental,19,Pasco,2024-07-01,2024,7,307
+departamental,19,Pasco,2024-08-01,2024,8,320
+departamental,19,Pasco,2024-09-01,2024,9,299
+departamental,19,Pasco,2024-10-01,2024,10,262
+departamental,19,Pasco,2024-11-01,2024,11,280
+departamental,19,Pasco,2024-12-01,2024,12,312
+departamental,19,Pasco,2025-01-01,2025,1,309
+departamental,19,Pasco,2025-02-01,2025,2,276
+departamental,19,Pasco,2025-03-01,2025,3,315
+departamental,19,Pasco,2025-04-01,2025,4,291
+departamental,19,Pasco,2025-05-01,2025,5,289
+departamental,19,Pasco,2025-06-01,2025,6,274
+departamental,19,Pasco,2025-07-01,2025,7,306
+departamental,19,Pasco,2025-08-01,2025,8,330
+departamental,19,Pasco,2025-09-01,2025,9,350
+departamental,19,Pasco,2025-10-01,2025,10,316
+departamental,19,Pasco,2025-11-01,2025,11,278
+departamental,19,Pasco,2025-12-01,2025,12,278
+departamental,19,Pasco,2026-01-01,2026,1,323
+departamental,19,Pasco,2026-02-01,2026,2,274
+departamental,19,Pasco,2026-03-01,2026,3,345
+departamental,19,Pasco,2026-04-01,2026,4,308
+departamental,19,Pasco,2026-05-01,2026,5,302
+departamental,20,Piura,2015-01-01,2015,1,1557
+departamental,20,Piura,2015-02-01,2015,2,1453
+departamental,20,Piura,2015-03-01,2015,3,1712
+departamental,20,Piura,2015-04-01,2015,4,1590
+departamental,20,Piura,2015-05-01,2015,5,1696
+departamental,20,Piura,2015-06-01,2015,6,1743
+departamental,20,Piura,2015-07-01,2015,7,1758
+departamental,20,Piura,2015-08-01,2015,8,1898
+departamental,20,Piura,2015-09-01,2015,9,1977
+departamental,20,Piura,2015-10-01,2015,10,1910
+departamental,20,Piura,2015-11-01,2015,11,1869
+departamental,20,Piura,2015-12-01,2015,12,1805
+departamental,20,Piura,2016-01-01,2016,1,1861
+departamental,20,Piura,2016-02-01,2016,2,1949
+departamental,20,Piura,2016-03-01,2016,3,2129
+departamental,20,Piura,2016-04-01,2016,4,2126
+departamental,20,Piura,2016-05-01,2016,5,2129
+departamental,20,Piura,2016-06-01,2016,6,1990
+departamental,20,Piura,2016-07-01,2016,7,2034
+departamental,20,Piura,2016-08-01,2016,8,2066
+departamental,20,Piura,2016-09-01,2016,9,1957
+departamental,20,Piura,2016-10-01,2016,10,1886
+departamental,20,Piura,2016-11-01,2016,11,1724
+departamental,20,Piura,2016-12-01,2016,12,1800
+departamental,20,Piura,2017-01-01,2017,1,1978
+departamental,20,Piura,2017-02-01,2017,2,2003
+departamental,20,Piura,2017-03-01,2017,3,2251
+departamental,20,Piura,2017-04-01,2017,4,2099
+departamental,20,Piura,2017-05-01,2017,5,2209
+departamental,20,Piura,2017-06-01,2017,6,2195
+departamental,20,Piura,2017-07-01,2017,7,2168
+departamental,20,Piura,2017-08-01,2017,8,2015
+departamental,20,Piura,2017-09-01,2017,9,2113
+departamental,20,Piura,2017-10-01,2017,10,2092
+departamental,20,Piura,2017-11-01,2017,11,1898
+departamental,20,Piura,2017-12-01,2017,12,1938
+departamental,20,Piura,2018-01-01,2018,1,2174
+departamental,20,Piura,2018-02-01,2018,2,2257
+departamental,20,Piura,2018-03-01,2018,3,2647
+departamental,20,Piura,2018-04-01,2018,4,2498
+departamental,20,Piura,2018-05-01,2018,5,2456
+departamental,20,Piura,2018-06-01,2018,6,2277
+departamental,20,Piura,2018-07-01,2018,7,2465
+departamental,20,Piura,2018-08-01,2018,8,2461
+departamental,20,Piura,2018-09-01,2018,9,2398
+departamental,20,Piura,2018-10-01,2018,10,2191
+departamental,20,Piura,2018-11-01,2018,11,1931
+departamental,20,Piura,2018-12-01,2018,12,2192
+departamental,20,Piura,2019-01-01,2019,1,2359
+departamental,20,Piura,2019-02-01,2019,2,2122
+departamental,20,Piura,2019-03-01,2019,3,2402
+departamental,20,Piura,2019-04-01,2019,4,2285
+departamental,20,Piura,2019-05-01,2019,5,2282
+departamental,20,Piura,2019-06-01,2019,6,2236
+departamental,20,Piura,2019-07-01,2019,7,2272
+departamental,20,Piura,2019-08-01,2019,8,2226
+departamental,20,Piura,2019-09-01,2019,9,2250
+departamental,20,Piura,2019-10-01,2019,10,2104
+departamental,20,Piura,2019-11-01,2019,11,1914
+departamental,20,Piura,2019-12-01,2019,12,2078
+departamental,20,Piura,2020-01-01,2020,1,2190
+departamental,20,Piura,2020-02-01,2020,2,2122
+departamental,20,Piura,2020-03-01,2020,3,2225
+departamental,20,Piura,2020-04-01,2020,4,2034
+departamental,20,Piura,2020-05-01,2020,5,1745
+departamental,20,Piura,2020-06-01,2020,6,1780
+departamental,20,Piura,2020-07-01,2020,7,2089
+departamental,20,Piura,2020-08-01,2020,8,2090
+departamental,20,Piura,2020-09-01,2020,9,1994
+departamental,20,Piura,2020-10-01,2020,10,2133
+departamental,20,Piura,2020-11-01,2020,11,1901
+departamental,20,Piura,2020-12-01,2020,12,1857
+departamental,20,Piura,2021-01-01,2021,1,1930
+departamental,20,Piura,2021-02-01,2021,2,2047
+departamental,20,Piura,2021-03-01,2021,3,2647
+departamental,20,Piura,2021-04-01,2021,4,2828
+departamental,20,Piura,2021-05-01,2021,5,2855
+departamental,20,Piura,2021-06-01,2021,6,2862
+departamental,20,Piura,2021-07-01,2021,7,2826
+departamental,20,Piura,2021-08-01,2021,8,2885
+departamental,20,Piura,2021-09-01,2021,9,2967
+departamental,20,Piura,2021-10-01,2021,10,2593
+departamental,20,Piura,2021-11-01,2021,11,2615
+departamental,20,Piura,2021-12-01,2021,12,2657
+departamental,20,Piura,2022-01-01,2022,1,2770
+departamental,20,Piura,2022-02-01,2022,2,2730
+departamental,20,Piura,2022-03-01,2022,3,3105
+departamental,20,Piura,2022-04-01,2022,4,2887
+departamental,20,Piura,2022-05-01,2022,5,2994
+departamental,20,Piura,2022-06-01,2022,6,2722
+departamental,20,Piura,2022-07-01,2022,7,2733
+departamental,20,Piura,2022-08-01,2022,8,2700
+departamental,20,Piura,2022-09-01,2022,9,2671
+departamental,20,Piura,2022-10-01,2022,10,2457
+departamental,20,Piura,2022-11-01,2022,11,2007
+departamental,20,Piura,2022-12-01,2022,12,2064
+departamental,20,Piura,2023-01-01,2023,1,2199
+departamental,20,Piura,2023-02-01,2023,2,2094
+departamental,20,Piura,2023-03-01,2023,3,2348
+departamental,20,Piura,2023-04-01,2023,4,2194
+departamental,20,Piura,2023-05-01,2023,5,2014
+departamental,20,Piura,2023-06-01,2023,6,1897
+departamental,20,Piura,2023-07-01,2023,7,1968
+departamental,20,Piura,2023-08-01,2023,8,1956
+departamental,20,Piura,2023-09-01,2023,9,1989
+departamental,20,Piura,2023-10-01,2023,10,1933
+departamental,20,Piura,2023-11-01,2023,11,1904
+departamental,20,Piura,2023-12-01,2023,12,1696
+departamental,20,Piura,2024-01-01,2024,1,1741
+departamental,20,Piura,2024-02-01,2024,2,1795
+departamental,20,Piura,2024-03-01,2024,3,2312
+departamental,20,Piura,2024-04-01,2024,4,2199
+departamental,20,Piura,2024-05-01,2024,5,2308
+departamental,20,Piura,2024-06-01,2024,6,2181
+departamental,20,Piura,2024-07-01,2024,7,2396
+departamental,20,Piura,2024-08-01,2024,8,2387
+departamental,20,Piura,2024-09-01,2024,9,2244
+departamental,20,Piura,2024-10-01,2024,10,2012
+departamental,20,Piura,2024-11-01,2024,11,1799
+departamental,20,Piura,2024-12-01,2024,12,1892
+departamental,20,Piura,2025-01-01,2025,1,1974
+departamental,20,Piura,2025-02-01,2025,2,1990
+departamental,20,Piura,2025-03-01,2025,3,2391
+departamental,20,Piura,2025-04-01,2025,4,2265
+departamental,20,Piura,2025-05-01,2025,5,2264
+departamental,20,Piura,2025-06-01,2025,6,2150
+departamental,20,Piura,2025-07-01,2025,7,2126
+departamental,20,Piura,2025-08-01,2025,8,2101
+departamental,20,Piura,2025-09-01,2025,9,2209
+departamental,20,Piura,2025-10-01,2025,10,1943
+departamental,20,Piura,2025-11-01,2025,11,1790
+departamental,20,Piura,2025-12-01,2025,12,1824
+departamental,20,Piura,2026-01-01,2026,1,1993
+departamental,20,Piura,2026-02-01,2026,2,1999
+departamental,20,Piura,2026-03-01,2026,3,2389
+departamental,20,Piura,2026-04-01,2026,4,2282
+departamental,20,Piura,2026-05-01,2026,5,2271
+departamental,21,Puno,2015-01-01,2015,1,1024
+departamental,21,Puno,2015-02-01,2015,2,889
+departamental,21,Puno,2015-03-01,2015,3,972
+departamental,21,Puno,2015-04-01,2015,4,948
+departamental,21,Puno,2015-05-01,2015,5,975
+departamental,21,Puno,2015-06-01,2015,6,1021
+departamental,21,Puno,2015-07-01,2015,7,1109
+departamental,21,Puno,2015-08-01,2015,8,1142
+departamental,21,Puno,2015-09-01,2015,9,1264
+departamental,21,Puno,2015-10-01,2015,10,1326
+departamental,21,Puno,2015-11-01,2015,11,1318
+departamental,21,Puno,2015-12-01,2015,12,1279
+departamental,21,Puno,2016-01-01,2016,1,1417
+departamental,21,Puno,2016-02-01,2016,2,1418
+departamental,21,Puno,2016-03-01,2016,3,1425
+departamental,21,Puno,2016-04-01,2016,4,1378
+departamental,21,Puno,2016-05-01,2016,5,1323
+departamental,21,Puno,2016-06-01,2016,6,1328
+departamental,21,Puno,2016-07-01,2016,7,1352
+departamental,21,Puno,2016-08-01,2016,8,1307
+departamental,21,Puno,2016-09-01,2016,9,1422
+departamental,21,Puno,2016-10-01,2016,10,1302
+departamental,21,Puno,2016-11-01,2016,11,1321
+departamental,21,Puno,2016-12-01,2016,12,1288
+departamental,21,Puno,2017-01-01,2017,1,1511
+departamental,21,Puno,2017-02-01,2017,2,1308
+departamental,21,Puno,2017-03-01,2017,3,1406
+departamental,21,Puno,2017-04-01,2017,4,1334
+departamental,21,Puno,2017-05-01,2017,5,1417
+departamental,21,Puno,2017-06-01,2017,6,1356
+departamental,21,Puno,2017-07-01,2017,7,1442
+departamental,21,Puno,2017-08-01,2017,8,1373
+departamental,21,Puno,2017-09-01,2017,9,1376
+departamental,21,Puno,2017-10-01,2017,10,1364
+departamental,21,Puno,2017-11-01,2017,11,1347
+departamental,21,Puno,2017-12-01,2017,12,1371
+departamental,21,Puno,2018-01-01,2018,1,1531
+departamental,21,Puno,2018-02-01,2018,2,1324
+departamental,21,Puno,2018-03-01,2018,3,1477
+departamental,21,Puno,2018-04-01,2018,4,1414
+departamental,21,Puno,2018-05-01,2018,5,1447
+departamental,21,Puno,2018-06-01,2018,6,1307
+departamental,21,Puno,2018-07-01,2018,7,1375
+departamental,21,Puno,2018-08-01,2018,8,1354
+departamental,21,Puno,2018-09-01,2018,9,1462
+departamental,21,Puno,2018-10-01,2018,10,1388
+departamental,21,Puno,2018-11-01,2018,11,1238
+departamental,21,Puno,2018-12-01,2018,12,1381
+departamental,21,Puno,2019-01-01,2019,1,1505
+departamental,21,Puno,2019-02-01,2019,2,1340
+departamental,21,Puno,2019-03-01,2019,3,1403
+departamental,21,Puno,2019-04-01,2019,4,1373
+departamental,21,Puno,2019-05-01,2019,5,1377
+departamental,21,Puno,2019-06-01,2019,6,1244
+departamental,21,Puno,2019-07-01,2019,7,1360
+departamental,21,Puno,2019-08-01,2019,8,1320
+departamental,21,Puno,2019-09-01,2019,9,1366
+departamental,21,Puno,2019-10-01,2019,10,1356
+departamental,21,Puno,2019-11-01,2019,11,1283
+departamental,21,Puno,2019-12-01,2019,12,1279
+departamental,21,Puno,2020-01-01,2020,1,1508
+departamental,21,Puno,2020-02-01,2020,2,1350
+departamental,21,Puno,2020-03-01,2020,3,1386
+departamental,21,Puno,2020-04-01,2020,4,1274
+departamental,21,Puno,2020-05-01,2020,5,1286
+departamental,21,Puno,2020-06-01,2020,6,1204
+departamental,21,Puno,2020-07-01,2020,7,1263
+departamental,21,Puno,2020-08-01,2020,8,1158
+departamental,21,Puno,2020-09-01,2020,9,1285
+departamental,21,Puno,2020-10-01,2020,10,1320
+departamental,21,Puno,2020-11-01,2020,11,1478
+departamental,21,Puno,2020-12-01,2020,12,1255
+departamental,21,Puno,2021-01-01,2021,1,1210
+departamental,21,Puno,2021-02-01,2021,2,1124
+departamental,21,Puno,2021-03-01,2021,3,1280
+departamental,21,Puno,2021-04-01,2021,4,1220
+departamental,21,Puno,2021-05-01,2021,5,1099
+departamental,21,Puno,2021-06-01,2021,6,1171
+departamental,21,Puno,2021-07-01,2021,7,1298
+departamental,21,Puno,2021-08-01,2021,8,1273
+departamental,21,Puno,2021-09-01,2021,9,1311
+departamental,21,Puno,2021-10-01,2021,10,1276
+departamental,21,Puno,2021-11-01,2021,11,1290
+departamental,21,Puno,2021-12-01,2021,12,1236
+departamental,21,Puno,2022-01-01,2022,1,1427
+departamental,21,Puno,2022-02-01,2022,2,1292
+departamental,21,Puno,2022-03-01,2022,3,1451
+departamental,21,Puno,2022-04-01,2022,4,1227
+departamental,21,Puno,2022-05-01,2022,5,1295
+departamental,21,Puno,2022-06-01,2022,6,1217
+departamental,21,Puno,2022-07-01,2022,7,1262
+departamental,21,Puno,2022-08-01,2022,8,1228
+departamental,21,Puno,2022-09-01,2022,9,1224
+departamental,21,Puno,2022-10-01,2022,10,1194
+departamental,21,Puno,2022-11-01,2022,11,1121
+departamental,21,Puno,2022-12-01,2022,12,1118
+departamental,21,Puno,2023-01-01,2023,1,1225
+departamental,21,Puno,2023-02-01,2023,2,1142
+departamental,21,Puno,2023-03-01,2023,3,1215
+departamental,21,Puno,2023-04-01,2023,4,1107
+departamental,21,Puno,2023-05-01,2023,5,1143
+departamental,21,Puno,2023-06-01,2023,6,1189
+departamental,21,Puno,2023-07-01,2023,7,1159
+departamental,21,Puno,2023-08-01,2023,8,1172
+departamental,21,Puno,2023-09-01,2023,9,1191
+departamental,21,Puno,2023-10-01,2023,10,1075
+departamental,21,Puno,2023-11-01,2023,11,1033
+departamental,21,Puno,2023-12-01,2023,12,988
+departamental,21,Puno,2024-01-01,2024,1,1142
+departamental,21,Puno,2024-02-01,2024,2,977
+departamental,21,Puno,2024-03-01,2024,3,1180
+departamental,21,Puno,2024-04-01,2024,4,1033
+departamental,21,Puno,2024-05-01,2024,5,1077
+departamental,21,Puno,2024-06-01,2024,6,961
+departamental,21,Puno,2024-07-01,2024,7,982
+departamental,21,Puno,2024-08-01,2024,8,896
+departamental,21,Puno,2024-09-01,2024,9,1004
+departamental,21,Puno,2024-10-01,2024,10,1015
+departamental,21,Puno,2024-11-01,2024,11,983
+departamental,21,Puno,2024-12-01,2024,12,922
+departamental,21,Puno,2025-01-01,2025,1,1101
+departamental,21,Puno,2025-02-01,2025,2,927
+departamental,21,Puno,2025-03-01,2025,3,999
+departamental,21,Puno,2025-04-01,2025,4,960
+departamental,21,Puno,2025-05-01,2025,5,987
+departamental,21,Puno,2025-06-01,2025,6,899
+departamental,21,Puno,2025-07-01,2025,7,978
+departamental,21,Puno,2025-08-01,2025,8,921
+departamental,21,Puno,2025-09-01,2025,9,1005
+departamental,21,Puno,2025-10-01,2025,10,923
+departamental,21,Puno,2025-11-01,2025,11,902
+departamental,21,Puno,2025-12-01,2025,12,931
+departamental,21,Puno,2026-01-01,2026,1,990
+departamental,21,Puno,2026-02-01,2026,2,961
+departamental,21,Puno,2026-03-01,2026,3,1007
+departamental,21,Puno,2026-04-01,2026,4,908
+departamental,21,Puno,2026-05-01,2026,5,960
+departamental,22,San Martín,2015-01-01,2015,1,543
+departamental,22,San Martín,2015-02-01,2015,2,514
+departamental,22,San Martín,2015-03-01,2015,3,1041
+departamental,22,San Martín,2015-04-01,2015,4,995
+departamental,22,San Martín,2015-05-01,2015,5,1060
+departamental,22,San Martín,2015-06-01,2015,6,1084
+departamental,22,San Martín,2015-07-01,2015,7,1007
+departamental,22,San Martín,2015-08-01,2015,8,967
+departamental,22,San Martín,2015-09-01,2015,9,1019
+departamental,22,San Martín,2015-10-01,2015,10,1043
+departamental,22,San Martín,2015-11-01,2015,11,993
+departamental,22,San Martín,2015-12-01,2015,12,987
+departamental,22,San Martín,2016-01-01,2016,1,1043
+departamental,22,San Martín,2016-02-01,2016,2,1089
+departamental,22,San Martín,2016-03-01,2016,3,1184
+departamental,22,San Martín,2016-04-01,2016,4,1189
+departamental,22,San Martín,2016-05-01,2016,5,1175
+departamental,22,San Martín,2016-06-01,2016,6,1185
+departamental,22,San Martín,2016-07-01,2016,7,1161
+departamental,22,San Martín,2016-08-01,2016,8,1235
+departamental,22,San Martín,2016-09-01,2016,9,1195
+departamental,22,San Martín,2016-10-01,2016,10,1161
+departamental,22,San Martín,2016-11-01,2016,11,1186
+departamental,22,San Martín,2016-12-01,2016,12,1297
+departamental,22,San Martín,2017-01-01,2017,1,1242
+departamental,22,San Martín,2017-02-01,2017,2,1125
+departamental,22,San Martín,2017-03-01,2017,3,1415
+departamental,22,San Martín,2017-04-01,2017,4,1299
+departamental,22,San Martín,2017-05-01,2017,5,1342
+departamental,22,San Martín,2017-06-01,2017,6,1221
+departamental,22,San Martín,2017-07-01,2017,7,1273
+departamental,22,San Martín,2017-08-01,2017,8,1286
+departamental,22,San Martín,2017-09-01,2017,9,1304
+departamental,22,San Martín,2017-10-01,2017,10,1328
+departamental,22,San Martín,2017-11-01,2017,11,1264
+departamental,22,San Martín,2017-12-01,2017,12,1302
+departamental,22,San Martín,2018-01-01,2018,1,1270
+departamental,22,San Martín,2018-02-01,2018,2,1141
+departamental,22,San Martín,2018-03-01,2018,3,1304
+departamental,22,San Martín,2018-04-01,2018,4,1213
+departamental,22,San Martín,2018-05-01,2018,5,1231
+departamental,22,San Martín,2018-06-01,2018,6,1250
+departamental,22,San Martín,2018-07-01,2018,7,1191
+departamental,22,San Martín,2018-08-01,2018,8,1231
+departamental,22,San Martín,2018-09-01,2018,9,1238
+departamental,22,San Martín,2018-10-01,2018,10,1225
+departamental,22,San Martín,2018-11-01,2018,11,1091
+departamental,22,San Martín,2018-12-01,2018,12,1230
+departamental,22,San Martín,2019-01-01,2019,1,1285
+departamental,22,San Martín,2019-02-01,2019,2,1210
+departamental,22,San Martín,2019-03-01,2019,3,1354
+departamental,22,San Martín,2019-04-01,2019,4,1302
+departamental,22,San Martín,2019-05-01,2019,5,1310
+departamental,22,San Martín,2019-06-01,2019,6,1202
+departamental,22,San Martín,2019-07-01,2019,7,1222
+departamental,22,San Martín,2019-08-01,2019,8,1201
+departamental,22,San Martín,2019-09-01,2019,9,1241
+departamental,22,San Martín,2019-10-01,2019,10,1248
+departamental,22,San Martín,2019-11-01,2019,11,1164
+departamental,22,San Martín,2019-12-01,2019,12,1211
+departamental,22,San Martín,2020-01-01,2020,1,1255
+departamental,22,San Martín,2020-02-01,2020,2,1217
+departamental,22,San Martín,2020-03-01,2020,3,1295
+departamental,22,San Martín,2020-04-01,2020,4,1139
+departamental,22,San Martín,2020-05-01,2020,5,1162
+departamental,22,San Martín,2020-06-01,2020,6,1017
+departamental,22,San Martín,2020-07-01,2020,7,1049
+departamental,22,San Martín,2020-08-01,2020,8,1031
+departamental,22,San Martín,2020-09-01,2020,9,1098
+departamental,22,San Martín,2020-10-01,2020,10,1095
+departamental,22,San Martín,2020-11-01,2020,11,1158
+departamental,22,San Martín,2020-12-01,2020,12,1186
+departamental,22,San Martín,2021-01-01,2021,1,1194
+departamental,22,San Martín,2021-02-01,2021,2,1111
+departamental,22,San Martín,2021-03-01,2021,3,1241
+departamental,22,San Martín,2021-04-01,2021,4,1324
+departamental,22,San Martín,2021-05-01,2021,5,1427
+departamental,22,San Martín,2021-06-01,2021,6,1435
+departamental,22,San Martín,2021-07-01,2021,7,1481
+departamental,22,San Martín,2021-08-01,2021,8,1397
+departamental,22,San Martín,2021-09-01,2021,9,1364
+departamental,22,San Martín,2021-10-01,2021,10,1347
+departamental,22,San Martín,2021-11-01,2021,11,1356
+departamental,22,San Martín,2021-12-01,2021,12,1434
+departamental,22,San Martín,2022-01-01,2022,1,1421
+departamental,22,San Martín,2022-02-01,2022,2,1266
+departamental,22,San Martín,2022-03-01,2022,3,1513
+departamental,22,San Martín,2022-04-01,2022,4,1500
+departamental,22,San Martín,2022-05-01,2022,5,1439
+departamental,22,San Martín,2022-06-01,2022,6,1360
+departamental,22,San Martín,2022-07-01,2022,7,1290
+departamental,22,San Martín,2022-08-01,2022,8,1268
+departamental,22,San Martín,2022-09-01,2022,9,1228
+departamental,22,San Martín,2022-10-01,2022,10,1328
+departamental,22,San Martín,2022-11-01,2022,11,1330
+departamental,22,San Martín,2022-12-01,2022,12,1352
+departamental,22,San Martín,2023-01-01,2023,1,1208
+departamental,22,San Martín,2023-02-01,2023,2,1106
+departamental,22,San Martín,2023-03-01,2023,3,1300
+departamental,22,San Martín,2023-04-01,2023,4,1215
+departamental,22,San Martín,2023-05-01,2023,5,1240
+departamental,22,San Martín,2023-06-01,2023,6,1246
+departamental,22,San Martín,2023-07-01,2023,7,1180
+departamental,22,San Martín,2023-08-01,2023,8,1088
+departamental,22,San Martín,2023-09-01,2023,9,1145
+departamental,22,San Martín,2023-10-01,2023,10,1221
+departamental,22,San Martín,2023-11-01,2023,11,1119
+departamental,22,San Martín,2023-12-01,2023,12,1250
+departamental,22,San Martín,2024-01-01,2024,1,1249
+departamental,22,San Martín,2024-02-01,2024,2,1120
+departamental,22,San Martín,2024-03-01,2024,3,1228
+departamental,22,San Martín,2024-04-01,2024,4,1183
+departamental,22,San Martín,2024-05-01,2024,5,1190
+departamental,22,San Martín,2024-06-01,2024,6,1044
+departamental,22,San Martín,2024-07-01,2024,7,1109
+departamental,22,San Martín,2024-08-01,2024,8,1088
+departamental,22,San Martín,2024-09-01,2024,9,1074
+departamental,22,San Martín,2024-10-01,2024,10,1097
+departamental,22,San Martín,2024-11-01,2024,11,1050
+departamental,22,San Martín,2024-12-01,2024,12,1011
+departamental,22,San Martín,2025-01-01,2025,1,1074
+departamental,22,San Martín,2025-02-01,2025,2,978
+departamental,22,San Martín,2025-03-01,2025,3,1198
+departamental,22,San Martín,2025-04-01,2025,4,1179
+departamental,22,San Martín,2025-05-01,2025,5,1155
+departamental,22,San Martín,2025-06-01,2025,6,1017
+departamental,22,San Martín,2025-07-01,2025,7,1067
+departamental,22,San Martín,2025-08-01,2025,8,1093
+departamental,22,San Martín,2025-09-01,2025,9,1066
+departamental,22,San Martín,2025-10-01,2025,10,1133
+departamental,22,San Martín,2025-11-01,2025,11,1121
+departamental,22,San Martín,2025-12-01,2025,12,1146
+departamental,22,San Martín,2026-01-01,2026,1,1242
+departamental,22,San Martín,2026-02-01,2026,2,1126
+departamental,22,San Martín,2026-03-01,2026,3,1296
+departamental,22,San Martín,2026-04-01,2026,4,1181
+departamental,22,San Martín,2026-05-01,2026,5,1228
+departamental,23,Tacna,2015-01-01,2015,1,393
+departamental,23,Tacna,2015-02-01,2015,2,351
+departamental,23,Tacna,2015-03-01,2015,3,399
+departamental,23,Tacna,2015-04-01,2015,4,354
+departamental,23,Tacna,2015-05-01,2015,5,365
+departamental,23,Tacna,2015-06-01,2015,6,358
+departamental,23,Tacna,2015-07-01,2015,7,438
+departamental,23,Tacna,2015-08-01,2015,8,394
+departamental,23,Tacna,2015-09-01,2015,9,422
+departamental,23,Tacna,2015-10-01,2015,10,399
+departamental,23,Tacna,2015-11-01,2015,11,358
+departamental,23,Tacna,2015-12-01,2015,12,423
+departamental,23,Tacna,2016-01-01,2016,1,417
+departamental,23,Tacna,2016-02-01,2016,2,420
+departamental,23,Tacna,2016-03-01,2016,3,399
+departamental,23,Tacna,2016-04-01,2016,4,376
+departamental,23,Tacna,2016-05-01,2016,5,383
+departamental,23,Tacna,2016-06-01,2016,6,395
+departamental,23,Tacna,2016-07-01,2016,7,381
+departamental,23,Tacna,2016-08-01,2016,8,374
+departamental,23,Tacna,2016-09-01,2016,9,371
+departamental,23,Tacna,2016-10-01,2016,10,392
+departamental,23,Tacna,2016-11-01,2016,11,370
+departamental,23,Tacna,2016-12-01,2016,12,388
+departamental,23,Tacna,2017-01-01,2017,1,417
+departamental,23,Tacna,2017-02-01,2017,2,398
+departamental,23,Tacna,2017-03-01,2017,3,423
+departamental,23,Tacna,2017-04-01,2017,4,395
+departamental,23,Tacna,2017-05-01,2017,5,448
+departamental,23,Tacna,2017-06-01,2017,6,408
+departamental,23,Tacna,2017-07-01,2017,7,411
+departamental,23,Tacna,2017-08-01,2017,8,352
+departamental,23,Tacna,2017-09-01,2017,9,360
+departamental,23,Tacna,2017-10-01,2017,10,370
+departamental,23,Tacna,2017-11-01,2017,11,343
+departamental,23,Tacna,2017-12-01,2017,12,394
+departamental,23,Tacna,2018-01-01,2018,1,415
+departamental,23,Tacna,2018-02-01,2018,2,386
+departamental,23,Tacna,2018-03-01,2018,3,453
+departamental,23,Tacna,2018-04-01,2018,4,412
+departamental,23,Tacna,2018-05-01,2018,5,395
+departamental,23,Tacna,2018-06-01,2018,6,407
+departamental,23,Tacna,2018-07-01,2018,7,379
+departamental,23,Tacna,2018-08-01,2018,8,350
+departamental,23,Tacna,2018-09-01,2018,9,360
+departamental,23,Tacna,2018-10-01,2018,10,351
+departamental,23,Tacna,2018-11-01,2018,11,357
+departamental,23,Tacna,2018-12-01,2018,12,401
+departamental,23,Tacna,2019-01-01,2019,1,413
+departamental,23,Tacna,2019-02-01,2019,2,371
+departamental,23,Tacna,2019-03-01,2019,3,440
+departamental,23,Tacna,2019-04-01,2019,4,361
+departamental,23,Tacna,2019-05-01,2019,5,398
+departamental,23,Tacna,2019-06-01,2019,6,367
+departamental,23,Tacna,2019-07-01,2019,7,356
+departamental,23,Tacna,2019-08-01,2019,8,334
+departamental,23,Tacna,2019-09-01,2019,9,351
+departamental,23,Tacna,2019-10-01,2019,10,368
+departamental,23,Tacna,2019-11-01,2019,11,339
+departamental,23,Tacna,2019-12-01,2019,12,410
+departamental,23,Tacna,2020-01-01,2020,1,373
+departamental,23,Tacna,2020-02-01,2020,2,351
+departamental,23,Tacna,2020-03-01,2020,3,385
+departamental,23,Tacna,2020-04-01,2020,4,340
+departamental,23,Tacna,2020-05-01,2020,5,366
+departamental,23,Tacna,2020-06-01,2020,6,349
+departamental,23,Tacna,2020-07-01,2020,7,352
+departamental,23,Tacna,2020-08-01,2020,8,302
+departamental,23,Tacna,2020-09-01,2020,9,365
+departamental,23,Tacna,2020-10-01,2020,10,373
+departamental,23,Tacna,2020-11-01,2020,11,330
+departamental,23,Tacna,2020-12-01,2020,12,302
+departamental,23,Tacna,2021-01-01,2021,1,287
+departamental,23,Tacna,2021-02-01,2021,2,287
+departamental,23,Tacna,2021-03-01,2021,3,286
+departamental,23,Tacna,2021-04-01,2021,4,300
+departamental,23,Tacna,2021-05-01,2021,5,299
+departamental,23,Tacna,2021-06-01,2021,6,295
+departamental,23,Tacna,2021-07-01,2021,7,289
+departamental,23,Tacna,2021-08-01,2021,8,297
+departamental,23,Tacna,2021-09-01,2021,9,317
+departamental,23,Tacna,2021-10-01,2021,10,263
+departamental,23,Tacna,2021-11-01,2021,11,311
+departamental,23,Tacna,2021-12-01,2021,12,305
+departamental,23,Tacna,2022-01-01,2022,1,386
+departamental,23,Tacna,2022-02-01,2022,2,320
+departamental,23,Tacna,2022-03-01,2022,3,374
+departamental,23,Tacna,2022-04-01,2022,4,344
+departamental,23,Tacna,2022-05-01,2022,5,353
+departamental,23,Tacna,2022-06-01,2022,6,330
+departamental,23,Tacna,2022-07-01,2022,7,288
+departamental,23,Tacna,2022-08-01,2022,8,304
+departamental,23,Tacna,2022-09-01,2022,9,332
+departamental,23,Tacna,2022-10-01,2022,10,272
+departamental,23,Tacna,2022-11-01,2022,11,258
+departamental,23,Tacna,2022-12-01,2022,12,305
+departamental,23,Tacna,2023-01-01,2023,1,328
+departamental,23,Tacna,2023-02-01,2023,2,295
+departamental,23,Tacna,2023-03-01,2023,3,333
+departamental,23,Tacna,2023-04-01,2023,4,278
+departamental,23,Tacna,2023-05-01,2023,5,275
+departamental,23,Tacna,2023-06-01,2023,6,286
+departamental,23,Tacna,2023-07-01,2023,7,279
+departamental,23,Tacna,2023-08-01,2023,8,283
+departamental,23,Tacna,2023-09-01,2023,9,255
+departamental,23,Tacna,2023-10-01,2023,10,269
+departamental,23,Tacna,2023-11-01,2023,11,274
+departamental,23,Tacna,2023-12-01,2023,12,305
+departamental,23,Tacna,2024-01-01,2024,1,264
+departamental,23,Tacna,2024-02-01,2024,2,283
+departamental,23,Tacna,2024-03-01,2024,3,301
+departamental,23,Tacna,2024-04-01,2024,4,277
+departamental,23,Tacna,2024-05-01,2024,5,267
+departamental,23,Tacna,2024-06-01,2024,6,274
+departamental,23,Tacna,2024-07-01,2024,7,254
+departamental,23,Tacna,2024-08-01,2024,8,283
+departamental,23,Tacna,2024-09-01,2024,9,251
+departamental,23,Tacna,2024-10-01,2024,10,272
+departamental,23,Tacna,2024-11-01,2024,11,248
+departamental,23,Tacna,2024-12-01,2024,12,246
+departamental,23,Tacna,2025-01-01,2025,1,301
+departamental,23,Tacna,2025-02-01,2025,2,251
+departamental,23,Tacna,2025-03-01,2025,3,283
+departamental,23,Tacna,2025-04-01,2025,4,298
+departamental,23,Tacna,2025-05-01,2025,5,266
+departamental,23,Tacna,2025-06-01,2025,6,263
+departamental,23,Tacna,2025-07-01,2025,7,267
+departamental,23,Tacna,2025-08-01,2025,8,260
+departamental,23,Tacna,2025-09-01,2025,9,270
+departamental,23,Tacna,2025-10-01,2025,10,248
+departamental,23,Tacna,2025-11-01,2025,11,245
+departamental,23,Tacna,2025-12-01,2025,12,264
+departamental,23,Tacna,2026-01-01,2026,1,283
+departamental,23,Tacna,2026-02-01,2026,2,263
+departamental,23,Tacna,2026-03-01,2026,3,276
+departamental,23,Tacna,2026-04-01,2026,4,265
+departamental,23,Tacna,2026-05-01,2026,5,257
+departamental,24,Tumbes,2015-01-01,2015,1,285
+departamental,24,Tumbes,2015-02-01,2015,2,285
+departamental,24,Tumbes,2015-03-01,2015,3,362
+departamental,24,Tumbes,2015-04-01,2015,4,372
+departamental,24,Tumbes,2015-05-01,2015,5,370
+departamental,24,Tumbes,2015-06-01,2015,6,375
+departamental,24,Tumbes,2015-07-01,2015,7,336
+departamental,24,Tumbes,2015-08-01,2015,8,339
+departamental,24,Tumbes,2015-09-01,2015,9,336
+departamental,24,Tumbes,2015-10-01,2015,10,349
+departamental,24,Tumbes,2015-11-01,2015,11,302
+departamental,24,Tumbes,2015-12-01,2015,12,287
+departamental,24,Tumbes,2016-01-01,2016,1,290
+departamental,24,Tumbes,2016-02-01,2016,2,328
+departamental,24,Tumbes,2016-03-01,2016,3,336
+departamental,24,Tumbes,2016-04-01,2016,4,339
+departamental,24,Tumbes,2016-05-01,2016,5,370
+departamental,24,Tumbes,2016-06-01,2016,6,376
+departamental,24,Tumbes,2016-07-01,2016,7,366
+departamental,24,Tumbes,2016-08-01,2016,8,344
+departamental,24,Tumbes,2016-09-01,2016,9,340
+departamental,24,Tumbes,2016-10-01,2016,10,328
+departamental,24,Tumbes,2016-11-01,2016,11,274
+departamental,24,Tumbes,2016-12-01,2016,12,303
+departamental,24,Tumbes,2017-01-01,2017,1,323
+departamental,24,Tumbes,2017-02-01,2017,2,322
+departamental,24,Tumbes,2017-03-01,2017,3,357
+departamental,24,Tumbes,2017-04-01,2017,4,365
+departamental,24,Tumbes,2017-05-01,2017,5,361
+departamental,24,Tumbes,2017-06-01,2017,6,353
+departamental,24,Tumbes,2017-07-01,2017,7,351
+departamental,24,Tumbes,2017-08-01,2017,8,340
+departamental,24,Tumbes,2017-09-01,2017,9,340
+departamental,24,Tumbes,2017-10-01,2017,10,303
+departamental,24,Tumbes,2017-11-01,2017,11,317
+departamental,24,Tumbes,2017-12-01,2017,12,319
+departamental,24,Tumbes,2018-01-01,2018,1,315
+departamental,24,Tumbes,2018-02-01,2018,2,352
+departamental,24,Tumbes,2018-03-01,2018,3,418
+departamental,24,Tumbes,2018-04-01,2018,4,344
+departamental,24,Tumbes,2018-05-01,2018,5,377
+departamental,24,Tumbes,2018-06-01,2018,6,346
+departamental,24,Tumbes,2018-07-01,2018,7,353
+departamental,24,Tumbes,2018-08-01,2018,8,344
+departamental,24,Tumbes,2018-09-01,2018,9,343
+departamental,24,Tumbes,2018-10-01,2018,10,306
+departamental,24,Tumbes,2018-11-01,2018,11,252
+departamental,24,Tumbes,2018-12-01,2018,12,308
+departamental,24,Tumbes,2019-01-01,2019,1,316
+departamental,24,Tumbes,2019-02-01,2019,2,292
+departamental,24,Tumbes,2019-03-01,2019,3,339
+departamental,24,Tumbes,2019-04-01,2019,4,350
+departamental,24,Tumbes,2019-05-01,2019,5,380
+departamental,24,Tumbes,2019-06-01,2019,6,359
+departamental,24,Tumbes,2019-07-01,2019,7,366
+departamental,24,Tumbes,2019-08-01,2019,8,327
+departamental,24,Tumbes,2019-09-01,2019,9,327
+departamental,24,Tumbes,2019-10-01,2019,10,352
+departamental,24,Tumbes,2019-11-01,2019,11,315
+departamental,24,Tumbes,2019-12-01,2019,12,308
+departamental,24,Tumbes,2020-01-01,2020,1,355
+departamental,24,Tumbes,2020-02-01,2020,2,349
+departamental,24,Tumbes,2020-03-01,2020,3,368
+departamental,24,Tumbes,2020-04-01,2020,4,341
+departamental,24,Tumbes,2020-05-01,2020,5,374
+departamental,24,Tumbes,2020-06-01,2020,6,401
+departamental,24,Tumbes,2020-07-01,2020,7,357
+departamental,24,Tumbes,2020-08-01,2020,8,324
+departamental,24,Tumbes,2020-09-01,2020,9,326
+departamental,24,Tumbes,2020-10-01,2020,10,349
+departamental,24,Tumbes,2020-11-01,2020,11,302
+departamental,24,Tumbes,2020-12-01,2020,12,270
+departamental,24,Tumbes,2021-01-01,2021,1,293
+departamental,24,Tumbes,2021-02-01,2021,2,299
+departamental,24,Tumbes,2021-03-01,2021,3,373
+departamental,24,Tumbes,2021-04-01,2021,4,426
+departamental,24,Tumbes,2021-05-01,2021,5,449
+departamental,24,Tumbes,2021-06-01,2021,6,406
+departamental,24,Tumbes,2021-07-01,2021,7,383
+departamental,24,Tumbes,2021-08-01,2021,8,374
+departamental,24,Tumbes,2021-09-01,2021,9,383
+departamental,24,Tumbes,2021-10-01,2021,10,331
+departamental,24,Tumbes,2021-11-01,2021,11,331
+departamental,24,Tumbes,2021-12-01,2021,12,265
+departamental,24,Tumbes,2022-01-01,2022,1,349
+departamental,24,Tumbes,2022-02-01,2022,2,338
+departamental,24,Tumbes,2022-03-01,2022,3,411
+departamental,24,Tumbes,2022-04-01,2022,4,380
+departamental,24,Tumbes,2022-05-01,2022,5,370
+departamental,24,Tumbes,2022-06-01,2022,6,358
+departamental,24,Tumbes,2022-07-01,2022,7,363
+departamental,24,Tumbes,2022-08-01,2022,8,354
+departamental,24,Tumbes,2022-09-01,2022,9,361
+departamental,24,Tumbes,2022-10-01,2022,10,276
+departamental,24,Tumbes,2022-11-01,2022,11,141
+departamental,24,Tumbes,2022-12-01,2022,12,102
+departamental,24,Tumbes,2023-01-01,2023,1,112
+departamental,24,Tumbes,2023-02-01,2023,2,92
+departamental,24,Tumbes,2023-03-01,2023,3,179
+departamental,24,Tumbes,2023-04-01,2023,4,152
+departamental,24,Tumbes,2023-05-01,2023,5,197
+departamental,24,Tumbes,2023-06-01,2023,6,270
+departamental,24,Tumbes,2023-07-01,2023,7,292
+departamental,24,Tumbes,2023-08-01,2023,8,259
+departamental,24,Tumbes,2023-09-01,2023,9,323
+departamental,24,Tumbes,2023-10-01,2023,10,277
+departamental,24,Tumbes,2023-11-01,2023,11,240
+departamental,24,Tumbes,2023-12-01,2023,12,299
+departamental,24,Tumbes,2024-01-01,2024,1,256
+departamental,24,Tumbes,2024-02-01,2024,2,253
+departamental,24,Tumbes,2024-03-01,2024,3,283
+departamental,24,Tumbes,2024-04-01,2024,4,312
+departamental,24,Tumbes,2024-05-01,2024,5,340
+departamental,24,Tumbes,2024-06-01,2024,6,288
+departamental,24,Tumbes,2024-07-01,2024,7,311
+departamental,24,Tumbes,2024-08-01,2024,8,294
+departamental,24,Tumbes,2024-09-01,2024,9,311
+departamental,24,Tumbes,2024-10-01,2024,10,282
+departamental,24,Tumbes,2024-11-01,2024,11,218
+departamental,24,Tumbes,2024-12-01,2024,12,229
+departamental,24,Tumbes,2025-01-01,2025,1,271
+departamental,24,Tumbes,2025-02-01,2025,2,299
+departamental,24,Tumbes,2025-03-01,2025,3,288
+departamental,24,Tumbes,2025-04-01,2025,4,318
+departamental,24,Tumbes,2025-05-01,2025,5,364
+departamental,24,Tumbes,2025-06-01,2025,6,291
+departamental,24,Tumbes,2025-07-01,2025,7,298
+departamental,24,Tumbes,2025-08-01,2025,8,328
+departamental,24,Tumbes,2025-09-01,2025,9,253
+departamental,24,Tumbes,2025-10-01,2025,10,276
+departamental,24,Tumbes,2025-11-01,2025,11,279
+departamental,24,Tumbes,2025-12-01,2025,12,255
+departamental,24,Tumbes,2026-01-01,2026,1,259
+departamental,24,Tumbes,2026-02-01,2026,2,265
+departamental,24,Tumbes,2026-03-01,2026,3,322
+departamental,24,Tumbes,2026-04-01,2026,4,310
+departamental,24,Tumbes,2026-05-01,2026,5,312
+departamental,25,Ucayali,2015-01-01,2015,1,727
+departamental,25,Ucayali,2015-02-01,2015,2,675
+departamental,25,Ucayali,2015-03-01,2015,3,745
+departamental,25,Ucayali,2015-04-01,2015,4,738
+departamental,25,Ucayali,2015-05-01,2015,5,756
+departamental,25,Ucayali,2015-06-01,2015,6,733
+departamental,25,Ucayali,2015-07-01,2015,7,706
+departamental,25,Ucayali,2015-08-01,2015,8,756
+departamental,25,Ucayali,2015-09-01,2015,9,788
+departamental,25,Ucayali,2015-10-01,2015,10,914
+departamental,25,Ucayali,2015-11-01,2015,11,884
+departamental,25,Ucayali,2015-12-01,2015,12,861
+departamental,25,Ucayali,2016-01-01,2016,1,954
+departamental,25,Ucayali,2016-02-01,2016,2,800
+departamental,25,Ucayali,2016-03-01,2016,3,842
+departamental,25,Ucayali,2016-04-01,2016,4,874
+departamental,25,Ucayali,2016-05-01,2016,5,813
+departamental,25,Ucayali,2016-06-01,2016,6,797
+departamental,25,Ucayali,2016-07-01,2016,7,867
+departamental,25,Ucayali,2016-08-01,2016,8,856
+departamental,25,Ucayali,2016-09-01,2016,9,941
+departamental,25,Ucayali,2016-10-01,2016,10,872
+departamental,25,Ucayali,2016-11-01,2016,11,833
+departamental,25,Ucayali,2016-12-01,2016,12,926
+departamental,25,Ucayali,2017-01-01,2017,1,930
+departamental,25,Ucayali,2017-02-01,2017,2,907
+departamental,25,Ucayali,2017-03-01,2017,3,1058
+departamental,25,Ucayali,2017-04-01,2017,4,984
+departamental,25,Ucayali,2017-05-01,2017,5,975
+departamental,25,Ucayali,2017-06-01,2017,6,895
+departamental,25,Ucayali,2017-07-01,2017,7,902
+departamental,25,Ucayali,2017-08-01,2017,8,920
+departamental,25,Ucayali,2017-09-01,2017,9,917
+departamental,25,Ucayali,2017-10-01,2017,10,982
+departamental,25,Ucayali,2017-11-01,2017,11,922
+departamental,25,Ucayali,2017-12-01,2017,12,965
+departamental,25,Ucayali,2018-01-01,2018,1,936
+departamental,25,Ucayali,2018-02-01,2018,2,828
+departamental,25,Ucayali,2018-03-01,2018,3,973
+departamental,25,Ucayali,2018-04-01,2018,4,953
+departamental,25,Ucayali,2018-05-01,2018,5,883
+departamental,25,Ucayali,2018-06-01,2018,6,860
+departamental,25,Ucayali,2018-07-01,2018,7,875
+departamental,25,Ucayali,2018-08-01,2018,8,913
+departamental,25,Ucayali,2018-09-01,2018,9,972
+departamental,25,Ucayali,2018-10-01,2018,10,916
+departamental,25,Ucayali,2018-11-01,2018,11,836
+departamental,25,Ucayali,2018-12-01,2018,12,1002
+departamental,25,Ucayali,2019-01-01,2019,1,1029
+departamental,25,Ucayali,2019-02-01,2019,2,899
+departamental,25,Ucayali,2019-03-01,2019,3,1004
+departamental,25,Ucayali,2019-04-01,2019,4,936
+departamental,25,Ucayali,2019-05-01,2019,5,965
+departamental,25,Ucayali,2019-06-01,2019,6,903
+departamental,25,Ucayali,2019-07-01,2019,7,921
+departamental,25,Ucayali,2019-08-01,2019,8,989
+departamental,25,Ucayali,2019-09-01,2019,9,996
+departamental,25,Ucayali,2019-10-01,2019,10,1008
+departamental,25,Ucayali,2019-11-01,2019,11,930
+departamental,25,Ucayali,2019-12-01,2019,12,952
+departamental,25,Ucayali,2020-01-01,2020,1,939
+departamental,25,Ucayali,2020-02-01,2020,2,897
+departamental,25,Ucayali,2020-03-01,2020,3,940
+departamental,25,Ucayali,2020-04-01,2020,4,879
+departamental,25,Ucayali,2020-05-01,2020,5,841
+departamental,25,Ucayali,2020-06-01,2020,6,783
+departamental,25,Ucayali,2020-07-01,2020,7,863
+departamental,25,Ucayali,2020-08-01,2020,8,898
+departamental,25,Ucayali,2020-09-01,2020,9,924
+departamental,25,Ucayali,2020-10-01,2020,10,1012
+departamental,25,Ucayali,2020-11-01,2020,11,989
+departamental,25,Ucayali,2020-12-01,2020,12,1002
+departamental,25,Ucayali,2021-01-01,2021,1,963
+departamental,25,Ucayali,2021-02-01,2021,2,984
+departamental,25,Ucayali,2021-03-01,2021,3,1181
+departamental,25,Ucayali,2021-04-01,2021,4,1171
+departamental,25,Ucayali,2021-05-01,2021,5,1102
+departamental,25,Ucayali,2021-06-01,2021,6,1124
+departamental,25,Ucayali,2021-07-01,2021,7,1105
+departamental,25,Ucayali,2021-08-01,2021,8,1146
+departamental,25,Ucayali,2021-09-01,2021,9,1204
+departamental,25,Ucayali,2021-10-01,2021,10,1210
+departamental,25,Ucayali,2021-11-01,2021,11,1225
+departamental,25,Ucayali,2021-12-01,2021,12,1238
+departamental,25,Ucayali,2022-01-01,2022,1,1240
+departamental,25,Ucayali,2022-02-01,2022,2,1125
+departamental,25,Ucayali,2022-03-01,2022,3,1190
+departamental,25,Ucayali,2022-04-01,2022,4,1175
+departamental,25,Ucayali,2022-05-01,2022,5,1119
+departamental,25,Ucayali,2022-06-01,2022,6,1106
+departamental,25,Ucayali,2022-07-01,2022,7,1099
+departamental,25,Ucayali,2022-08-01,2022,8,1071
+departamental,25,Ucayali,2022-09-01,2022,9,1002
+departamental,25,Ucayali,2022-10-01,2022,10,1072
+departamental,25,Ucayali,2022-11-01,2022,11,1184
+departamental,25,Ucayali,2022-12-01,2022,12,1180
+departamental,25,Ucayali,2023-01-01,2023,1,1089
+departamental,25,Ucayali,2023-02-01,2023,2,1004
+departamental,25,Ucayali,2023-03-01,2023,3,1138
+departamental,25,Ucayali,2023-04-01,2023,4,993
+departamental,25,Ucayali,2023-05-01,2023,5,1060
+departamental,25,Ucayali,2023-06-01,2023,6,1020
+departamental,25,Ucayali,2023-07-01,2023,7,948
+departamental,25,Ucayali,2023-08-01,2023,8,1061
+departamental,25,Ucayali,2023-09-01,2023,9,1136
+departamental,25,Ucayali,2023-10-01,2023,10,1099
+departamental,25,Ucayali,2023-11-01,2023,11,1032
+departamental,25,Ucayali,2023-12-01,2023,12,1019
+departamental,25,Ucayali,2024-01-01,2024,1,1034
+departamental,25,Ucayali,2024-02-01,2024,2,955
+departamental,25,Ucayali,2024-03-01,2024,3,1069
+departamental,25,Ucayali,2024-04-01,2024,4,981
+departamental,25,Ucayali,2024-05-01,2024,5,974
+departamental,25,Ucayali,2024-06-01,2024,6,881
+departamental,25,Ucayali,2024-07-01,2024,7,857
+departamental,25,Ucayali,2024-08-01,2024,8,999
+departamental,25,Ucayali,2024-09-01,2024,9,1009
+departamental,25,Ucayali,2024-10-01,2024,10,894
+departamental,25,Ucayali,2024-11-01,2024,11,933
+departamental,25,Ucayali,2024-12-01,2024,12,946
+departamental,25,Ucayali,2025-01-01,2025,1,896
+departamental,25,Ucayali,2025-02-01,2025,2,865
+departamental,25,Ucayali,2025-03-01,2025,3,1064
+departamental,25,Ucayali,2025-04-01,2025,4,997
+departamental,25,Ucayali,2025-05-01,2025,5,1050
+departamental,25,Ucayali,2025-06-01,2025,6,913
+departamental,25,Ucayali,2025-07-01,2025,7,948
+departamental,25,Ucayali,2025-08-01,2025,8,1026
+departamental,25,Ucayali,2025-09-01,2025,9,1093
+departamental,25,Ucayali,2025-10-01,2025,10,1059
+departamental,25,Ucayali,2025-11-01,2025,11,1014
+departamental,25,Ucayali,2025-12-01,2025,12,1006
+departamental,25,Ucayali,2026-01-01,2026,1,1015
+departamental,25,Ucayali,2026-02-01,2026,2,953
+departamental,25,Ucayali,2026-03-01,2026,3,1112
+departamental,25,Ucayali,2026-04-01,2026,4,1052
+departamental,25,Ucayali,2026-05-01,2026,5,1006
+nacional,PE,PERÚ,2015-01-01,2015,1,32402
+nacional,PE,PERÚ,2015-02-01,2015,2,30354
+nacional,PE,PERÚ,2015-03-01,2015,3,34445
+nacional,PE,PERÚ,2015-04-01,2015,4,33104
+nacional,PE,PERÚ,2015-05-01,2015,5,34286
+nacional,PE,PERÚ,2015-06-01,2015,6,33947
+nacional,PE,PERÚ,2015-07-01,2015,7,35268
+nacional,PE,PERÚ,2015-08-01,2015,8,35468
+nacional,PE,PERÚ,2015-09-01,2015,9,37999
+nacional,PE,PERÚ,2015-10-01,2015,10,37305
+nacional,PE,PERÚ,2015-11-01,2015,11,36007
+nacional,PE,PERÚ,2015-12-01,2015,12,36829
+nacional,PE,PERÚ,2016-01-01,2016,1,38690
+nacional,PE,PERÚ,2016-02-01,2016,2,37996
+nacional,PE,PERÚ,2016-03-01,2016,3,39695
+nacional,PE,PERÚ,2016-04-01,2016,4,39448
+nacional,PE,PERÚ,2016-05-01,2016,5,38620
+nacional,PE,PERÚ,2016-06-01,2016,6,37976
+nacional,PE,PERÚ,2016-07-01,2016,7,38850
+nacional,PE,PERÚ,2016-08-01,2016,8,38560
+nacional,PE,PERÚ,2016-09-01,2016,9,39136
+nacional,PE,PERÚ,2016-10-01,2016,10,37267
+nacional,PE,PERÚ,2016-11-01,2016,11,35709
+nacional,PE,PERÚ,2016-12-01,2016,12,37791
+nacional,PE,PERÚ,2017-01-01,2017,1,40340
+nacional,PE,PERÚ,2017-02-01,2017,2,38611
+nacional,PE,PERÚ,2017-03-01,2017,3,43403
+nacional,PE,PERÚ,2017-04-01,2017,4,41059
+nacional,PE,PERÚ,2017-05-01,2017,5,41634
+nacional,PE,PERÚ,2017-06-01,2017,6,39810
+nacional,PE,PERÚ,2017-07-01,2017,7,40236
+nacional,PE,PERÚ,2017-08-01,2017,8,39799
+nacional,PE,PERÚ,2017-09-01,2017,9,40194
+nacional,PE,PERÚ,2017-10-01,2017,10,39329
+nacional,PE,PERÚ,2017-11-01,2017,11,37446
+nacional,PE,PERÚ,2017-12-01,2017,12,38627
+nacional,PE,PERÚ,2018-01-01,2018,1,41902
+nacional,PE,PERÚ,2018-02-01,2018,2,39760
+nacional,PE,PERÚ,2018-03-01,2018,3,44521
+nacional,PE,PERÚ,2018-04-01,2018,4,42373
+nacional,PE,PERÚ,2018-05-01,2018,5,42842
+nacional,PE,PERÚ,2018-06-01,2018,6,40541
+nacional,PE,PERÚ,2018-07-01,2018,7,41606
+nacional,PE,PERÚ,2018-08-01,2018,8,40996
+nacional,PE,PERÚ,2018-09-01,2018,9,41772
+nacional,PE,PERÚ,2018-10-01,2018,10,40601
+nacional,PE,PERÚ,2018-11-01,2018,11,36948
+nacional,PE,PERÚ,2018-12-01,2018,12,40173
+nacional,PE,PERÚ,2019-01-01,2019,1,42088
+nacional,PE,PERÚ,2019-02-01,2019,2,38991
+nacional,PE,PERÚ,2019-03-01,2019,3,43632
+nacional,PE,PERÚ,2019-04-01,2019,4,41256
+nacional,PE,PERÚ,2019-05-01,2019,5,42238
+nacional,PE,PERÚ,2019-06-01,2019,6,39856
+nacional,PE,PERÚ,2019-07-01,2019,7,40294
+nacional,PE,PERÚ,2019-08-01,2019,8,39729
+nacional,PE,PERÚ,2019-09-01,2019,9,41109
+nacional,PE,PERÚ,2019-10-01,2019,10,39382
+nacional,PE,PERÚ,2019-11-01,2019,11,37143
+nacional,PE,PERÚ,2019-12-01,2019,12,39553
+nacional,PE,PERÚ,2020-01-01,2020,1,42129
+nacional,PE,PERÚ,2020-02-01,2020,2,40514
+nacional,PE,PERÚ,2020-03-01,2020,3,41192
+nacional,PE,PERÚ,2020-04-01,2020,4,38354
+nacional,PE,PERÚ,2020-05-01,2020,5,38476
+nacional,PE,PERÚ,2020-06-01,2020,6,36404
+nacional,PE,PERÚ,2020-07-01,2020,7,37736
+nacional,PE,PERÚ,2020-08-01,2020,8,37045
+nacional,PE,PERÚ,2020-09-01,2020,9,38511
+nacional,PE,PERÚ,2020-10-01,2020,10,39063
+nacional,PE,PERÚ,2020-11-01,2020,11,38248
+nacional,PE,PERÚ,2020-12-01,2020,12,34082
+nacional,PE,PERÚ,2021-01-01,2021,1,33851
+nacional,PE,PERÚ,2021-02-01,2021,2,33199
+nacional,PE,PERÚ,2021-03-01,2021,3,38475
+nacional,PE,PERÚ,2021-04-01,2021,4,38941
+nacional,PE,PERÚ,2021-05-01,2021,5,39993
+nacional,PE,PERÚ,2021-06-01,2021,6,39450
+nacional,PE,PERÚ,2021-07-01,2021,7,40709
+nacional,PE,PERÚ,2021-08-01,2021,8,40202
+nacional,PE,PERÚ,2021-09-01,2021,9,41597
+nacional,PE,PERÚ,2021-10-01,2021,10,38636
+nacional,PE,PERÚ,2021-11-01,2021,11,38020
+nacional,PE,PERÚ,2021-12-01,2021,12,39585
+nacional,PE,PERÚ,2022-01-01,2022,1,41362
+nacional,PE,PERÚ,2022-02-01,2022,2,38934
+nacional,PE,PERÚ,2022-03-01,2022,3,43852
+nacional,PE,PERÚ,2022-04-01,2022,4,40873
+nacional,PE,PERÚ,2022-05-01,2022,5,40962
+nacional,PE,PERÚ,2022-06-01,2022,6,38821
+nacional,PE,PERÚ,2022-07-01,2022,7,39299
+nacional,PE,PERÚ,2022-08-01,2022,8,39139
+nacional,PE,PERÚ,2022-09-01,2022,9,37883
+nacional,PE,PERÚ,2022-10-01,2022,10,36159
+nacional,PE,PERÚ,2022-11-01,2022,11,33921
+nacional,PE,PERÚ,2022-12-01,2022,12,34841
+nacional,PE,PERÚ,2023-01-01,2023,1,36289
+nacional,PE,PERÚ,2023-02-01,2023,2,33155
+nacional,PE,PERÚ,2023-03-01,2023,3,37304
+nacional,PE,PERÚ,2023-04-01,2023,4,34150
+nacional,PE,PERÚ,2023-05-01,2023,5,35362
+nacional,PE,PERÚ,2023-06-01,2023,6,33984
+nacional,PE,PERÚ,2023-07-01,2023,7,34384
+nacional,PE,PERÚ,2023-08-01,2023,8,33526
+nacional,PE,PERÚ,2023-09-01,2023,9,34584
+nacional,PE,PERÚ,2023-10-01,2023,10,33767
+nacional,PE,PERÚ,2023-11-01,2023,11,32132
+nacional,PE,PERÚ,2023-12-01,2023,12,31858
+nacional,PE,PERÚ,2024-01-01,2024,1,33272
+nacional,PE,PERÚ,2024-02-01,2024,2,32224
+nacional,PE,PERÚ,2024-03-01,2024,3,35614
+nacional,PE,PERÚ,2024-04-01,2024,4,34009
+nacional,PE,PERÚ,2024-05-01,2024,5,33998
+nacional,PE,PERÚ,2024-06-01,2024,6,32032
+nacional,PE,PERÚ,2024-07-01,2024,7,33079
+nacional,PE,PERÚ,2024-08-01,2024,8,32602
+nacional,PE,PERÚ,2024-09-01,2024,9,32483
+nacional,PE,PERÚ,2024-10-01,2024,10,31154
+nacional,PE,PERÚ,2024-11-01,2024,11,29235
+nacional,PE,PERÚ,2024-12-01,2024,12,30390
+nacional,PE,PERÚ,2025-01-01,2025,1,31965
+nacional,PE,PERÚ,2025-02-01,2025,2,30156
+nacional,PE,PERÚ,2025-03-01,2025,3,34188
+nacional,PE,PERÚ,2025-04-01,2025,4,32238
+nacional,PE,PERÚ,2025-05-01,2025,5,32908
+nacional,PE,PERÚ,2025-06-01,2025,6,30776
+nacional,PE,PERÚ,2025-07-01,2025,7,31212
+nacional,PE,PERÚ,2025-08-01,2025,8,31288
+nacional,PE,PERÚ,2025-09-01,2025,9,31977
+nacional,PE,PERÚ,2025-10-01,2025,10,30750
+nacional,PE,PERÚ,2025-11-01,2025,11,29371
+nacional,PE,PERÚ,2025-12-01,2025,12,30008
+nacional,PE,PERÚ,2026-01-01,2026,1,32164
+nacional,PE,PERÚ,2026-02-01,2026,2,29900
+nacional,PE,PERÚ,2026-03-01,2026,3,33916
+nacional,PE,PERÚ,2026-04-01,2026,4,31850
+nacional,PE,PERÚ,2026-05-01,2026,5,32407

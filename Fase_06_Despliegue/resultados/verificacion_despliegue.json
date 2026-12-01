@@ -1,0 +1,367 @@
+{
+  "correcto": true,
+  "pruebas": 90,
+  "pronosticos_reproducidos": 156,
+  "detalle": [
+    {
+      "prueba": "Contrato: demostración sin objetivos",
+      "correcto": true
+    },
+    {
+      "prueba": "Ocho insumos conservan SHA-256",
+      "correcto": true
+    },
+    {
+      "prueba": "Programa coincide con ejecución registrada",
+      "correcto": true
+    },
+    {
+      "prueba": "26 modelos y 156 pronósticos únicos",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin columna de objetivo futuro",
+      "correcto": true
+    },
+    {
+      "prueba": "137 meses por serie; 3562 filas",
+      "correcto": true
+    },
+    {
+      "prueba": "Puntos e intervalos finitos, ordenados y no negativos",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 01",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 01",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 01",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 02",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 02",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 02",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 03",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 03",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 03",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 04",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 04",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 04",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 05",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 05",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 05",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 06",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 06",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 06",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 07",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 07",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 07",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 08",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 08",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 08",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 09",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 09",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 09",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 10",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 10",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 10",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 11",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 11",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 11",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 12",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 12",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 12",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 13",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 13",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 13",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 14",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 14",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 14",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 15",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 15",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 15",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 16",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 16",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 16",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 17",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 17",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 17",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 18",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 18",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 18",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 19",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 19",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 19",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 20",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 20",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 20",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 21",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 21",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 21",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 22",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 22",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 22",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 23",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 23",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 23",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 24",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 24",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 24",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro 25",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos 25",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual 25",
+      "correcto": true
+    },
+    {
+      "prueba": "Modelo íntegro PE",
+      "correcto": true
+    },
+    {
+      "prueba": "Reproducción seis puntos e intervalos PE",
+      "correcto": true
+    },
+    {
+      "prueba": "Origen, historia y referencia anual PE",
+      "correcto": true
+    },
+    {
+      "prueba": "Tablero: 26 ámbitos y sin observaciones de demostración",
+      "correcto": true
+    },
+    {
+      "prueba": "Tablero reproduce puntos e intervalos de los CSV",
+      "correcto": true
+    },
+    {
+      "prueba": "Separación territorial y nacional; volumen completo",
+      "correcto": true
+    },
+    {
+      "prueba": "Conservación de Fase_04_Modelado",
+      "correcto": true
+    },
+    {
+      "prueba": "Conservación de Fase_05_Evaluacion",
+      "correcto": true
+    }
+  ]
+}
