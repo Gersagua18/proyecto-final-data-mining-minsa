@@ -1,5 +1,9 @@
 # Contexto del proyecto
 
+> Para continuar el proyecto, leer primero [CONTEXTO_COMPLETO_DEL_CHAT.md](CONTEXTO_COMPLETO_DEL_CHAT.md), que reúne las pautas vigentes y distingue los pendientes históricos del estado final. Las seis fases académicas y la publicación privada en GitHub ya están completas.
+
+
+
 
 
 

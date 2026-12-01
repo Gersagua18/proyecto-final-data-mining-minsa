@@ -4,6 +4,10 @@ Proyecto académico de Data Mining desarrollado mediante las seis fases de CRISP
 
 **Integrantes:** Gersael Rojas Quijano (gestor y programador) y Mayerling Dayana Pancca Ccalla (analista). Universidad Nacional de Moquegua, Ingeniería de Sistemas e Informática, curso Data Mining, VII ciclo. Docente: Wildon Rojas Paucar.
 
+## Continuar el proyecto con todo el contexto
+
+Lee **[CONTEXTO_COMPLETO_DEL_CHAT.md](CONTEXTO_COMPLETO_DEL_CHAT.md)**: reúne las pautas del usuario, decisiones vigentes, solicitudes históricas, estado de las seis fases, resultados, límites y anexos del chat aportado. [CONTEXTO_PROYECTO.md](CONTEXTO_PROYECTO.md) conserva el registro técnico anterior.
+
 ## Abrir la aplicación
 
 Descarga o clona el repositorio y abre **[Fase_06_Despliegue/tablero/index.html](Fase_06_Despliegue/tablero/index.html)** en Chrome o Edge. En Windows puedes abrir `Abrir_proyecto.cmd`. El tablero funciona sin servidor y sin conexión a Internet; no necesita Python. Abrir el HTML dentro de la vista de archivos de GitHub muestra su código: para utilizarlo debes descargarlo con el resto de la carpeta.
@@ -67,4 +71,4 @@ Para que sus enlaces documentales funcionen, copia también los informes de fase
 
 ## Colaboración
 
-El repositorio se creará privado. Su propietario puede invitar a otra persona desde la configuración de acceso de GitHub. Esa persona necesitará su propia cuenta y aceptar la invitación. Después podrá descargar el proyecto, consultar los informes y crear ramas para sus cambios. Las invitaciones se gestionan por separado; no se han enviado invitaciones automáticamente.
+El repositorio es privado. Su propietario puede invitar a otra persona desde la configuración de acceso de GitHub. Esa persona necesitará su propia cuenta y aceptar la invitación. Después podrá descargar el proyecto, consultar los informes y crear ramas para sus cambios. Las invitaciones se gestionan por separado; no se han enviado invitaciones automáticamente.
