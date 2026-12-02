@@ -483,5 +483,10 @@
     "archivo": "explicacion/README.md",
     "bytes": 21208,
     "sha256": "19040cb098efc9570e5c7c166540eca5a8c45244cf64ce9a844896c64ed11024"
+  },
+  {
+    "archivo": "explicacion/APRENDER_A_MODELAR_Y_SUSTENTAR.txt",
+    "bytes": 48931,
+    "sha256": "c2a2370eefeb240fa4927f10302a727b5d6eeda7dc8e2f6763618210c2f93fda"
   }
 ]

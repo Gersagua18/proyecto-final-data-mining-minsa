@@ -1,0 +1,960 @@
+APRENDER A MODELAR Y EXPLICAR NUESTRO PROYECTO
+Guía de estudio: desde una explicación sencilla hasta la sustentación
+Pronóstico de nacidos vivos registrados del MINSA
+Fecha: 1 de diciembre de 2026. Corte de la base: mayo de 2026.
+
+Esta guía explica lo que ejecuta nuestra programación. Los ejemplos inventados
+están identificados como didácticos. Los resultados del proyecto proceden de los
+archivos conservados en las fases 4 y 5. Primero comprende qué entra, qué aprende
+el modelo, qué devuelve y cómo comprobamos si resulta útil; después las fórmulas.
+
+RUTA DE LECTURA
+Para comenzar: apartados 1 a 8.
+Para entender las letras y los números: apartados 9 a 14.
+Para explicar pruebas, programación y resultados: apartados 15 a 25.
+Para practicar la sustentación: apartados 26 a 30.
+Para consultar modelos: apartado 24 y el archivo EXPLICACION_FASE_4.txt.
+
+1. ¿QUÉ ES MODELAR? UNA EXPLICACIÓN MUY SENCILLA
+
+Imagina que anotas cuántos panes se venden cada mes. Después de varios años
+observas épocas con más ventas y otras con menos. Quieres estimar cuántos se
+venderán el próximo mes. Un modelo es una regla matemática que aprende del
+historial para producir esa estimación.
+
+En nuestro proyecto reemplazamos los panes por nacidos vivos registrados.
+Tenemos una cantidad por mes y territorio. Buscamos patrones del pasado para
+pronosticar cantidades de meses posteriores.
+
+Modelar significa elegir una representación matemática, ajustar sus valores con
+datos, comprobar sus errores y conservar una versión que podamos volver a usar.
+El resultado puede fallar: el futuro también depende de cambios que el historial
+no permite anticipar. Por eso mostramos intervalos y comparamos alternativas.
+
+Frase para explicarlo:
+"Modelamos el historial mensual de nacidos vivos registrados para estimar los
+seis meses siguientes y medir su desempeño frente a una referencia sencilla."
+
+2. ¿QUÉ ENTRA Y QUÉ SALE EN NUESTRO CASO?
+
+Entrada de un ajuste: una sola serie ordenada de meses y conteos históricos.
+Ejemplo didáctico: enero=200, febrero=190, marzo=210, abril=205, junto con los
+demás meses del historial y de los años anteriores.
+
+Salida: seis cantidades estimadas, una por cada mes siguiente, y sus límites
+predictivos nominales del 95 %. En la consulta mostramos también el territorio,
+el modelo aplicado, el origen y, cuando existen, los valores observados.
+
+Los registros individuales del CNV se agregaron previamente en la fase 3.
+Nuestros modelos reciben conteos mensuales, no una fila por recién nacido.
+La variable objetivo se llama nacidos_vivos. fecha_mes ordena los periodos e
+id_serie identifica la serie; el identificador no se usa como predictor numérico.
+
+Contamos según el domicilio materno. No predecimos qué bebé nacerá, su peso ni
+a qué hospital acudirá. Tampoco calculamos directamente camas, personal o
+presupuesto: eso necesitaría otras variables y reglas de planificación.
+
+3. PALABRAS BÁSICAS QUE NECESITO DOMINAR
+
+Dato: una observación registrada, por ejemplo un conteo mensual.
+Serie temporal: observaciones de una variable ordenadas en el tiempo.
+Frecuencia mensual: una observación por mes.
+Variable objetivo: la cantidad que queremos estimar.
+Observado o real: el valor que figura en la base para un periodo.
+Pronóstico: estimación de un periodo posterior al último dato utilizado.
+Origen: último mes de historia disponible para generar un pronóstico.
+Corte de la fuente: fecha hasta la que llega la base descargada.
+Horizonte: distancia hacia el futuro; h=1 es el mes siguiente y h=6 el sexto.
+Nivel: magnitud habitual de una serie, que puede ir cambiando.
+Tendencia: movimiento sostenido de crecimiento o disminución.
+Estacionalidad: patrón que se repite con una periodicidad conocida.
+Periodo estacional m=12: doce observaciones mensuales por ciclo anual.
+Ruido: variación que el modelo no explica de manera sistemática.
+Rezago o lag: cuánto miramos hacia atrás; lag 1 es un mes y lag 12 un año.
+Familia: grupo de modelos con principios comunes, como ETS o SARIMA.
+Configuración: estructura elegida dentro de una familia.
+Parámetro: número que se estima durante el ajuste, como un coeficiente.
+Hiperparámetro: decisión de estructura o control fijada antes de estimar.
+Estado: componente interno que se actualiza, como nivel o tendencia.
+Ajustar, entrenar o estimar: obtener parámetros y estados usando la historia.
+Reajustar o refit: estimar otra vez una configuración con historia actualizada.
+Validación: datos que ayudan a elegir entre candidatos.
+Prueba: datos separados para evaluar la estrategia elegida.
+Backtest: reconstrucción de pronósticos de periodos cuyo resultado conocemos.
+Referencia o baseline: procedimiento sencillo contra el que nos comparamos.
+Error de pronóstico: diferencia entre pronóstico y observado.
+Residuo: error del ajuste dentro de la historia; no equivale a una prueba futura.
+Sesgo: tendencia de los errores a sobreestimar o subestimar.
+Métrica: número que resume una propiedad del desempeño.
+Convergencia: el procedimiento numérico satisface sus criterios de terminación.
+Sobreajuste: adaptación excesiva al pasado que no se sostiene después.
+Fuga de información: utilizar datos que no correspondían al origen simulado.
+Intervalo predictivo: rango calculado para una observación futura.
+Cobertura: proporción de observaciones reales que quedaron dentro del rango.
+Amplitud: ancho del intervalo; límite superior menos límite inferior.
+Reproducibilidad: poder repetir el procedimiento y comprobar sus resultados.
+Artefacto: archivo guardado del ajuste, listo para cargarlo y consultarlo.
+Semilla: número que permite repetir la parte aleatoria de una simulación.
+SHA-256: huella que permite comprobar si cambió el contenido de un archivo.
+
+No confundas corte de la fuente y origen de una prueba: aunque nuestra fuente
+llega hasta mayo de 2026, un backtest puede tener origen diciembre de 2024.
+
+4. ¿QUÉ METODOLOGÍA UTILIZAMOS Y POR QUÉ?
+
+Distinguimos tres niveles.
+
+A. Organización del proyecto: CRISP-DM.
+Ordena comprensión del negocio, comprensión de datos, preparación, modelado,
+evaluación y despliegue. La fase 4 incluye elegir técnicas, diseñar pruebas,
+construir modelos y valorarlos técnicamente. La fase 5 revisa, además, su relación
+con los objetivos del negocio. Se puede volver a fases anteriores.
+La tarea 4.2 de la guía original pide definir el diseño de prueba. [1]
+
+B. Enfoque estadístico: pronóstico univariante de series temporales.
+Cada modelo utiliza el pasado de su propio conteo mensual. Elegimos ETS y SARIMA
+porque permiten representar regularidades temporales con una historia mensual
+y un horizonte definido. No incorporamos predictores externos como presupuesto,
+población o número de establecimientos.
+
+C. Selección: comparación de una cuadrícula finita de candidatos con validación
+temporal de origen móvil y ventana expansiva.
+En palabras sencillas: probamos una lista definida de configuraciones, avanzamos
+la fecha desde la que se pronostica y medimos errores en meses posteriores.
+La historia crece entre ventanas. Son dos ventanas semestrales; no hacemos una
+validación aleatoria ni una búsqueda ilimitada.
+
+Para SARIMA seguimos una lógica de identificación, estimación y diagnóstico
+compatible con el enfoque Box-Jenkins, pero la selección concreta consiste en
+ocho candidatos predefinidos. No implementamos auto_arima ni exploramos todos
+los órdenes posibles. Tampoco elegimos automáticamente los órdenes solo por ACF.
+
+CRISP-DM no obliga a usar ETS/SARIMA, dividir 80/20 o cortar en 2024. Son
+decisiones de nuestro diseño. Respetar la secuencia temporal al evaluar
+pronósticos es una práctica estadística reconocida. [2]
+
+5. ¿CÓMO SE MODELA? EL PROCESO COMPLETO
+
+Primero definimos qué queremos pronosticar y para qué: cantidades mensuales de
+nacidos vivos registrados como información de apoyo a la planificación.
+
+Después preparamos una fila por mes y serie, verificamos continuidad y fijamos
+las ventanas de entrenamiento, validación y prueba. Esa preparación pertenece
+a la fase 3; el programa de modelado vuelve a verificar sus requisitos.
+
+En la fase 4 definimos candidatos, los ajustamos a cada historia permitida,
+producimos seis pronósticos y medimos errores de validación. Elegimos por serie
+un candidato válido que mejore la referencia o conservamos la referencia.
+Reajustamos la configuración hasta diciembre de 2024 y guardamos el ajuste.
+
+En la fase 5 medimos los pronósticos de 2025 y el contraste parcial de 2026.
+Mantenemos configuraciones; actualizamos parámetros cuando avanza el origen.
+Revisamos también limitaciones y objetivos del negocio.
+
+En la fase 6 reajustamos con historia hasta mayo de 2026 y generamos la
+demostración junio-noviembre de 2026. El tablero presenta esos pronósticos y
+permite consultar las pruebas anteriores.
+
+6. ¿POR QUÉ TENEMOS 26 MODELOS? ¿SON MINI MODELOS?
+
+Tenemos 25 series territoriales: los 24 departamentos y Callao. Además tenemos
+una serie nacional independiente. Por eso:
+  25 territorios + 1 nacional = 26 series y 26 ajustes finales guardados.
+
+Cada territorio tiene magnitud y evolución propias. Dos pueden usar SARIMA_02
+y tener coeficientes y pronósticos diferentes porque aprendieron de historias
+diferentes. Compartir una receta no significa compartir el ajuste.
+
+Ejemplo didáctico: dos estudiantes siguen la misma receta de pan, pero trabajan
+con cantidades distintas. La receta representa la configuración; los ingredientes
+y el resultado concreto representan la historia y el modelo ajustado.
+
+Podemos decir "un modelo por serie" o "conjunto de modelos independientes".
+"Mini modelos" es informal; no es una categoría técnica aquí. No son 26 capas
+de una red neuronal ni partes de un único ensamblado. No promediamos sus
+resultados para elegir un ganador general.
+
+La serie nacional incluye registros sin domicilio territorial identificable.
+Su pronóstico se calcula por separado. No exigimos que coincida con la suma de
+los pronósticos territoriales; no implementamos reconciliación jerárquica.
+Nunca sumamos el nacional y los departamentos: duplicaría los conteos.
+
+7. MODELO, CONFIGURACIÓN, CANDIDATO Y ARCHIVO SON CONCEPTOS DISTINTOS
+
+Familia: ETS.
+Configuración: ETS_A_N_A.
+Candidato: esa configuración cuando participa en la comparación de una serie.
+Modelo entrenado: configuración más parámetros, estados e historia del ajuste.
+Archivo: por ejemplo modelos/departamental_04.pkl.gz, donde se guarda el ajuste.
+Pronóstico: los valores que obtenemos al utilizarlo.
+
+Un ajuste produce seis pronósticos; no se convierte en seis modelos.
+Dos mil trayectorias simuladas tampoco son dos mil modelos entrenados: son
+posibles recorridos generados desde un ajuste para calcular sus intervalos.
+
+8. ¿POR QUÉ COMPARAMOS ETS, SARIMA Y UNA REFERENCIA?
+
+ETS representa componentes como nivel, tendencia y estacionalidad. SARIMA
+representa dependencias con el pasado y con errores pasados, usando diferencias
+cuando corresponde. No sabemos de antemano cuál tendrá menor error en cada
+territorio; son enfoques complementarios. [3][4]
+
+REF_12 pronostica el mismo valor del mismo mes del año anterior.
+Ejemplo didáctico: si enero del año pasado tuvo 200 registros, la referencia
+para este enero es 200. Es sencilla, interpretable y respeta el ciclo anual.
+Sirve como una exigencia mínima de comparación.
+
+Ganamos evidencia para decidir si un método más elaborado merece utilizarse.
+Si no mejora en validación, conservamos REF_12. Mayor complejidad no garantiza
+menor error. Comparar tampoco garantiza que el ganador mantenga su ventaja
+en todos los periodos posteriores.
+
+Fuera de este trabajo, estos enfoques también pueden probarse con ventas,
+consumo eléctrico, pasajeros o atenciones mensuales. Son ejemplos de problemas
+temporales; no significa que hayamos modelado esas variables en este proyecto.
+
+9. ¿QUÉ ES ETS Y CÓMO APRENDE?
+
+ETS significa Error, Trend, Seasonal: error, tendencia y estacionalidad.
+Es una familia estadística de suavizamiento exponencial en espacio de estados.
+Suavizar permite actualizar componentes sin reaccionar igual a cada fluctuación.
+Los parámetros controlan cuánto se actualizan esos componentes.
+
+Ejemplo didáctico de suavizamiento simple:
+  nivel anterior=200; dato nuevo=180; alfa=0,30.
+  nivel actualizado=0,30 x 180 + 0,70 x 200 = 194.
+El nivel cambia hacia el dato nuevo sin convertirse inmediatamente en 180.
+Este ejemplo no reproduce por sí solo nuestro ETS estacional completo.
+
+En los modelos completos intervienen estados estacionales, posibles tendencias
+y una estructura de error. Usamos ETSModel de statsmodels; no una media móvil
+calculada a mano. Parámetros y estados iniciales se estiman con cada historia.
+La representación y los parámetros están documentados en statsmodels. [3][5]
+
+Puedes encontrar smoothing_level, smoothing_trend, smoothing_seasonal y
+damping_trend, relacionados con alfa, beta, gamma y phi. No todos aparecen en
+todas las configuraciones.
+
+10. CÓMO LEER A, N, M Y Ad EN ETS
+
+Lee siempre tres posiciones: ETS(error, tendencia, estacionalidad).
+Los guiones bajos del programa separan esas posiciones.
+
+A: aditivo; variación en unidades que se suman o restan.
+M: multiplicativo; variación proporcional al nivel.
+N: ninguno; no se incluye ese componente.
+Ad: tendencia aditiva amortiguada; su aportación futura se atenúa.
+
+La posición cambia la interpretación. La primera M describe el error, no la
+tendencia. En ETS_M_A_M la tendencia es aditiva. N en la segunda posición
+significa sin tendencia explícita; el nivel todavía puede actualizarse.
+No obliga a que todos los pronósticos sean iguales.
+
+Ejemplos didácticos:
+  Estación aditiva: un mes agrega aproximadamente 20 al nivel.
+    Nivel 100 -> 120; nivel 200 -> 220.
+  Estación multiplicativa: un mes multiplica aproximadamente por 1,20.
+    Nivel 100 -> 120; nivel 200 -> 240.
+  Error aditivo: una desviación se expresa como +10 registros.
+  Error multiplicativo: una desviación se expresa como +10 % de lo esperado.
+
+Error dentro de ETS describe la variación aleatoria del modelo. WAPE resume
+errores al comparar pronósticos con observaciones. No son la misma cantidad.
+
+11. LAS SEIS CONFIGURACIONES ETS QUE PROBAMOS
+
+Código          Notación ETS  Interpretación de las tres posiciones
+ETS_A_N_A       (A,N,A)       Error aditivo; sin tendencia; estación aditiva.
+ETS_A_A_A       (A,A,A)       Error, tendencia y estación aditivos.
+ETS_A_Ad_A      (A,Ad,A)      Error aditivo; tendencia amortiguada; estación aditiva.
+ETS_M_N_M       (M,N,M)       Error multiplicativo; sin tendencia; estación multiplicativa.
+ETS_M_A_M       (M,A,M)       Error multiplicativo; tendencia aditiva; estación multiplicativa.
+ETS_M_Ad_M      (M,Ad,M)      Error multiplicativo; tendencia amortiguada; estación multiplicativa.
+
+ANA equivale aquí a ETS_A_N_A; AAA a ETS_A_A_A; MNM a ETS_M_N_M; MAM a
+ETS_M_A_M. Conserva los separadores para evitar confusiones. ETS_A_NA no es
+el identificador literal que utiliza nuestro programa.
+
+Ejemplos didácticos para imaginar el pronóstico de un paso:
+  ETS(A,A,A): nivel 200 + tendencia 2 + efecto de enero 15 = 217.
+  ETS(M,A,M): (nivel 200 + tendencia 2) x factor de enero 1,10 = 222,2.
+No son parámetros reales de un territorio. En el segundo ejemplo la primera M
+determina la representación de la incertidumbre; no agrega otro multiplicador
+al pronóstico puntual.
+
+La tendencia amortiguada utiliza phi para reducir progresivamente el efecto de
+continuar una tendencia. No borra de golpe el crecimiento o descenso. El programa
+estima phi cuando la configuración incluye amortiguación.
+
+¿Cuál uso? Probamos las seis junto a los otros candidatos y aplicamos la regla
+de validación. No elegimos por gusto o porque MAM parezca más avanzado.
+El nacional seleccionó ETS_M_A_M; Callao, ETS_A_A_A; Ica, ETS_M_N_M.
+Son resultados de nuestro experimento, no recomendaciones universales.
+Las variantes multiplicativas requieren valores estrictamente positivos; el
+código rechaza el ajuste si encuentra ceros o negativos.
+
+12. ¿QUÉ ES SARIMA? PRIMERO LAS IDEAS, DESPUÉS LOS NÚMEROS
+
+SARIMA significa Seasonal Autoregressive Integrated Moving Average:
+modelo autorregresivo integrado de media móvil con componente estacional.
+Se escribe SARIMA(p,d,q)(P,D,Q)[m]. Nuestro periodo m es 12.
+
+AR: utiliza dependencias con valores pasados de la serie transformada.
+I: aplica diferencias para trabajar con cambios cuando corresponde.
+MA: utiliza errores o innovaciones pasadas. Aquí "media móvil" no significa
+tomar el promedio aritmético de los últimos meses.
+S: incorpora estructura estacional, además de la parte no estacional. [4][6]
+
+Minúsculas: parte no estacional. Mayúsculas: parte estacional.
+Los números son órdenes, no coeficientes ya aprendidos:
+  p: orden autorregresivo no estacional.
+  d: número de diferencias no estacionales.
+  q: orden de media móvil no estacional.
+  P: orden autorregresivo estacional.
+  D: número de diferencias estacionales.
+  Q: orden de media móvil estacional.
+  m: longitud del ciclo; aquí doce meses.
+
+Orden 1 incluye un término de ese tipo; todavía hay que estimar su coeficiente.
+Orden 0 excluye ese término, pero puede haber otros componentes temporales.
+
+13. CÓMO ENTENDER 011, LAS DIFERENCIAS Y EL MODELO DE MOQUEGUA
+
+011 abrevia (0,1,1): p=0, d=1, q=1. Está incompleto para describir un SARIMA:
+faltan (P,D,Q) y m. SARIMA_01 y SARIMA_02 son etiquetas de nuestra lista;
+01 y 02 no son sus órdenes.
+
+Ejemplo didáctico de diferencia no estacional:
+  enero=200; febrero=210; marzo=205.
+  diferencia de febrero: 210-200=10.
+  diferencia de marzo: 205-210=-5.
+Con d=1 trabajamos con cambios entre meses, además de los demás componentes.
+
+Ejemplo didáctico de diferencia estacional:
+  enero de este año=220; enero del anterior=200; diferencia anual=20.
+Con D=1 restamos el valor de doce meses atrás. Diferenciar transforma la
+representación interna; no borra registros del CSV original.
+Si d=1 y D=1, se aplican ambas diferencias, no se elige una de ellas.
+
+Moquegua utiliza SARIMA_02:
+  SARIMA(1,1,0)(0,1,1)[12], sin constante.
+Un término AR no estacional, una diferencia mensual, ningún MA no estacional;
+ningún AR estacional, una diferencia anual y un MA estacional.
+Las dependencias actúan sobre la serie transformada. La librería devuelve el
+pronóstico en la escala original, deshaciendo las transformaciones internas.
+
+Frase sencilla:
+"Aprende cómo se relacionan los cambios del conteo con su pasado y utiliza
+también la estructura anual y los errores estacionales anteriores."
+
+En este caso, la doble diferencia se escribe:
+  z_t = y_t - y_(t-1) - y_(t-12) + y_(t-13).
+Ayuda a leer d=1 y D=1; el modelo completo incluye también los coeficientes AR
+y MA que se estiman. Los órdenes no sustituyen a esos valores.
+
+14. LAS OCHO CONFIGURACIONES SARIMA DEL PROYECTO
+
+Código      (p,d,q)   (P,D,Q)[m]   Constante
+SARIMA_01   (0,1,1)   (0,1,1)[12]  No
+SARIMA_02   (1,1,0)   (0,1,1)[12]  No
+SARIMA_03   (1,0,0)   (1,0,0)[12]  Sí
+SARIMA_04   (1,0,1)   (1,0,0)[12]  Sí
+SARIMA_05   (0,1,1)   (1,0,0)[12]  No
+SARIMA_06   (1,1,0)   (1,0,0)[12]  No
+SARIMA_07   (0,1,1)   (0,0,1)[12]  No
+SARIMA_08   (1,1,1)   (0,1,1)[12]  No
+
+En SARIMAX, trend='c' incluye constante y trend='n' no la incluye. No se
+interpretan igual que trend='add' de ETSModel. Una constante de SARIMA no
+significa que el pronóstico deba ser constante.
+
+SARIMA_03 incluye dependencias mensuales y anuales sin aplicar diferencias.
+SARIMA_06 utiliza diferencia mensual y términos AR mensual y anual.
+SARIMA_08 contiene más términos; no por eso tiene que ganar.
+
+Usamos la clase SARIMAX de statsmodels para implementar SARIMA. La X permite
+regresores externos en otros trabajos, pero aquí no pasamos exog: nuestros
+modelos son univariantes. No debemos afirmar que usamos variables externas.
+
+15. CÓMO ELEGIMOS: LA COMPARACIÓN REAL DE LA FASE 4
+
+Por cada una de las 26 series:
+  6 ETS + 8 SARIMA + 1 REF_12 = 15 opciones.
+  26 x 15 = 390 comparaciones de candidatos por serie.
+  Dos ventanas por opción: 390 x 2 = 780 ejecuciones de validación.
+
+Las 780 incluyen la referencia, que no estima coeficientes como ETS/SARIMA.
+También hay reajustes y cálculos posteriores; 780 no es el total de llamadas
+de todo el proyecto. Hubo cuatro ejecuciones de validación inválidas y sus
+errores se conservaron para poder revisarlos.
+
+Ventana 1: historia enero de 2015-diciembre de 2023, 108 meses.
+Pronóstico: enero-junio de 2024, sin actualizar historia entre esos seis meses.
+Ventana 2: historia enero de 2015-junio de 2024, 114 meses.
+Pronóstico: julio-diciembre de 2024, otros seis meses.
+
+Cada candidato necesita ambas ventanas válidas. Medimos WAPE con los doce
+objetivos reunidos; no con una media simple de dos porcentajes WAPE.
+Entre los válidos que mejoran REF_12, elegimos por WAPE y después por MAE,
+complejidad y código para resolver empates de forma reproducible.
+La tolerancia numérica es 1e-9 puntos de WAPE; no es un umbral de utilidad
+institucional. No impusimos una mejora porcentual mínima adicional.
+
+Si ninguno mejora, usamos REF_12. Si el ganador falla al reajustar o producir
+intervalos finales, usamos REF_12 y registramos el motivo. No buscamos otro
+ganador mirando los errores de prueba. La complejidad es un criterio secundario
+de nuestro programa; no es una medida universal de calidad estadística.
+
+16. EJEMPLO DE UNA COMPETENCIA
+
+Ejemplo didáctico, no resultado de un territorio:
+  REF_12: WAPE=8 %.
+  ETS_A_N_A: WAPE=6 %, válido en ambas ventanas.
+  ETS_M_A_M: WAPE=5 %, válido en ambas ventanas.
+  SARIMA_02: WAPE=4 %, pero falla una ventana.
+Elegimos ETS_M_A_M: mejora la referencia y tiene ambas ventanas válidas.
+SARIMA_02 no es elegible aunque su resultado parcial parezca menor.
+Si todos los candidatos válidos tienen WAPE>=8 %, conservamos REF_12.
+
+Esto no afirma que ETS sea superior para todo el Perú: elegimos por serie y
+después evaluamos la estrategia formada por esas elecciones.
+
+17. WAPE Y MAE: CÓMO MEDIMOS EL ERROR
+
+Ejemplo didáctico de tres meses:
+  Observados:     100, 120, 80. Total=300.
+  Pronósticos:     90, 130, 80.
+  Errores absolutos: 10, 10, 0. Suma=20.
+
+MAE = suma de errores absolutos / cantidad de observaciones.
+MAE = 20/3 = 6,67 registros por observación mensual, en promedio.
+WAPE = 100 x suma de errores absolutos / suma de observados.
+WAPE = 100 x 20/300 = 6,67 %.
+
+WAPE es el error porcentual absoluto ponderado. Los errores no se cancelan
+porque usamos su valor absoluto. Si la suma de observados es cero, el programa
+no informa un WAPE definido.
+Elegimos WAPE como criterio principal y MAE para expresar el error en registros.
+El WAPE conjunto da más peso a los territorios con mayor volumen. Revisamos
+también cada territorio para que una mejora global no oculte deterioros locales.
+
+WAPE=4,22 % no significa "95,78 % de probabilidades de acertar", ni que cada
+mes falle exactamente un 4,22 %. No es una tasa de clasificación de bebés:
+predecimos conteos, no etiquetas individuales.
+
+Sesgo en fase 5 = promedio de (pronóstico - observado).
+Positivo: sobreestimación promedio. Negativo: subestimación promedio.
+En el ejemplo el sesgo es cero y el MAE no: los signos opuestos se cancelan
+en el sesgo, pero sus errores siguen existiendo.
+
+18. ¿POR QUÉ NO AJUSTAMOS DESDE EL INICIO HASTA MAYO DE 2026?
+
+Primero necesitamos medir errores en meses posteriores al origen simulado.
+Un pronóstico situado al terminar 2024 no puede aprender de 2025 o 2026.
+Eso no impide aprovechar los meses recientes al preparar el modelo de uso.
+
+Secuencia exacta:
+  Selección 2024: dos ventanas semestrales para escoger configuraciones.
+  Origen diciembre de 2024, historia 120 meses: prueba enero-junio de 2025.
+  Origen junio de 2025, historia 126 meses: prueba julio-diciembre de 2025.
+  Origen diciembre de 2025, historia 132 meses: contraste enero-mayo de 2026.
+  Origen mayo de 2026, historia 137 meses: demostración junio-noviembre de 2026.
+
+La prueba de todo 2025 combina dos orígenes semestrales. No generamos sus doce
+meses de una sola vez desde diciembre de 2024. Para el segundo semestre
+actualizamos parámetros incluyendo enero-junio en la historia, sin repetir
+la búsqueda de configuraciones con sus errores de prueba.
+
+No aplicamos exactamente 80/20: usamos periodos calendarios y horizontes
+semestrales. Elegimos 2025 como prueba principal porque tiene doce meses.
+De 2026 solo tenemos cinco meses observados en esta fuente.
+
+Fase 4 conserva el ajuste de diciembre de 2024 para reproducir la prueba inicial.
+Fase 6 conserva el actualizado hasta mayo de 2026. CRISP-DM permite iterar:
+no impone esos años ni exige guardar la actualización en determinada carpeta.
+
+19. ¿QUÉ SIGNIFICA CONFIGURACIÓN CONGELADA?
+
+Conservar la estructura elegida, como SARIMA_02, al avanzar de origen. Los
+coeficientes pueden volver a estimarse con historia más reciente.
+Configuración fija no significa parámetros idénticos para siempre.
+
+Ejemplo: Moquegua mantiene (1,1,0)(0,1,1)[12], pero los valores estimados cambian
+al incorporar historia. Si usáramos el error de 2025 para elegir otros órdenes
+y luego anunciáramos ese mismo 2025 como prueba intacta, estaríamos usando la
+prueba para seleccionar.
+
+seleccion_congelada.json registra la elección y la regla de respaldo. El código
+separa producir pronósticos de leer después sus objetivos de prueba.
+
+20. ¿QUÉ GANAMOS REALMENTE CON LA COMPARACIÓN?
+
+En los 25 territorios durante 2025:
+  WAPE de la estrategia seleccionada: 4,22 %.
+  WAPE de REF_12: 6,07 %.
+  MAE de la estrategia: 52,87 registros por territorio-mes.
+  MAE de REF_12: 76,10 registros por territorio-mes.
+La reducción relativa del WAPE, calculada con valores completos, es 30,53 %.
+Son aproximadamente 1,85 puntos porcentuales de diferencia; no 30,53 puntos.
+
+17 territorios mejoraron, seis empeoraron y dos igualaron la referencia.
+Empeoraron Arequipa, Ica, Loreto, San Martín, Tumbes y Ucayali.
+En el nacional durante 2025: WAPE 1,26 % frente a 3,59 % de REF_12.
+En el contraste nacional enero-mayo de 2026: WAPE 1,77 % frente a 1,01 %;
+allí la estrategia seleccionada fue peor que la referencia.
+
+Tenemos evidencia de mejora retrospectiva conjunta en 2025 y una limitación de
+estabilidad. No demostramos precisión futura garantizada ni ahorro presupuestal.
+La utilidad real necesita revisión con responsables de planificación.
+
+No usamos esos errores para volver a elegir candidatos. Las comparaciones por
+familia en fase 5 agrupan series diferentes; no son una nueva competencia de
+todos los ETS contra todos los SARIMA en 2025.
+
+21. QUÉ MODELO SE CONSERVÓ EN CADA UNA DE LAS 26 SERIES
+
+Tabla procedente de resultados/seleccion_por_serie.csv de fase 4:
+
+ID   Serie             Modelo aplicado
+01   Amazonas          ETS_A_Ad_A
+02   Áncash            ETS_M_A_M
+03   Apurímac          ETS_A_Ad_A
+04   Arequipa          ETS_A_N_A
+05   Ayacucho          ETS_A_Ad_A
+06   Cajamarca         REF_12
+07   Callao            ETS_A_A_A
+08   Cusco             REF_12
+09   Huancavelica      SARIMA_06
+10   Huánuco           SARIMA_06
+11   Ica               ETS_M_N_M
+12   Junín             SARIMA_02
+13   La Libertad       ETS_A_Ad_A
+14   Lambayeque        ETS_A_N_A
+15   Lima              ETS_M_A_M
+16   Loreto            SARIMA_03
+17   Madre de Dios     SARIMA_02
+18   Moquegua          SARIMA_02
+19   Pasco             SARIMA_06
+20   Piura             ETS_A_N_A
+21   Puno              ETS_M_A_M
+22   San Martín        SARIMA_07
+23   Tacna             SARIMA_05
+24   Tumbes            SARIMA_03
+25   Ucayali           SARIMA_03
+PE   PERÚ              ETS_M_A_M
+
+En los 25 territorios hay 12 ETS, 11 SARIMA y dos referencias. Agregando el
+nacional ETS: 13 ETS + 11 SARIMA + 2 referencias = 26 ajustes.
+Cajamarca conservó REF_12 porque los candidatos no mejoraron en validación.
+Cusco terminó con REF_12 porque SARIMA_02, ganador de validación, falló en el
+reajuste final. La referencia también cuenta como modelo operativo, aunque no
+estime coeficientes como los otros.
+
+En el contraste enero-mayo de 2026, Ucayali necesitó REF_12 por fallo al reajustar
+SARIMA_03. Su configuración fija siguió siendo SARIMA_03 y volvió a ajustarse
+en la demostración hasta mayo de 2026. Un respaldo de un origen no cambia
+automáticamente toda la selección histórica.
+
+22. INTERVALOS: CÓMO EXPLICAR LA INCERTIDUMBRE
+
+El pronóstico puntual es una cifra. El intervalo añade un rango para mostrar
+incertidumbre estimada. Ejemplo real, Moquegua, enero de 2025:
+  Pronóstico=171,14; límite inferior=132,16; superior=210,12; observado=171.
+Los decimales representan una expectativa estadística; no una fracción de bebé.
+Podemos redondear para presentar conteos, pero medimos errores sin redondear.
+
+El 95 % es nominal y depende de supuestos. No garantiza cubrir todos los
+valores reales ni alcanzar igual cobertura en todos los territorios.
+Revisamos cobertura y amplitud juntas: un rango muy ancho puede cubrir casi
+todo y resultar poco preciso para tomar decisiones.
+
+Nuestra implementación:
+  ETS: 2.000 trayectorias condicionales, semilla y cuantiles 2,5/97,5 %.
+  SARIMA: get_forecast y conf_int(alpha=0.05), distribución gaussiana condicional.
+  REF_12: aproximación normal con el RMS de las diferencias anuales históricas.
+Recortamos límites en cero y los ampliamos si hace falta para contener el punto.
+Los puntos también se restringen a no negativos. Son intervalos condicionales:
+no incorporan toda la incertidumbre de parámetros, selección, cambios de registro
+o rupturas estructurales.
+
+En los 300 objetivos territoriales de 2025: cobertura 296/300=98,67 % y amplitud
+media 423,80 registros. Eso no demuestra por sí solo una calibración perfecta.
+No sumamos límites territoriales para obtener un intervalo nacional: necesitaríamos
+representar dependencias entre sus errores.
+
+23. CÓMO ESTÁ PROGRAMADO Y QUÉ HACE CADA PARTE
+
+Rutas relativas a Fase_04_Modelado, salvo cuando se menciona otra fase.
+
+configuracion/protocolo_modelado.json
+  Lista candidatos, ventanas, métrica, tolerancia, intervalos y regla de respaldo.
+
+programacion/modelos_pronostico.py
+  validar_historia: exige una sola serie, meses ordenados y únicos, continuidad,
+  origen exacto, al menos 24 meses y valores finitos no negativos.
+  ajustar: estima la configuración recibida con la historia permitida.
+  pronosticar: devuelve puntos e intervalos para el horizonte solicitado.
+  metricas: calcula MAE, WAPE y sus sumas de apoyo.
+  diagnosticos: resume residuos y aplica Ljung-Box como señal exploratoria.
+  parametros: extrae los números estimados para inspeccionarlos.
+
+programacion/modelar.py
+  insumos: carga solo las ventanas de validación autorizadas de fase 3.
+  evaluar_serie: recorre candidatos, ajusta ventanas, mide y decide por serie.
+  main: organiza ejecuciones, guarda comparaciones, modelos y selección congelada.
+
+programacion/diagnosticar_historia.py
+  Explora las historias con ADF, ACF y PACF. Leerlo junto a sus resultados;
+  un diagnóstico no promete automáticamente buen pronóstico.
+
+programacion/verificar_modelos.py
+  Comprueba propiedades técnicas y reproducción. Una prueba de software no
+  sustituye la evaluación estadística de los pronósticos.
+
+programacion/consultar_modelo.py y Consultar_modelo.cmd
+  Permiten elegir serie, comprobar la huella del artefacto, cargarlo y reproducir
+  seis pronósticos históricos. Después muestran la comparación disponible.
+  --solo-consulta lee resultados conservados sin reproducir el ajuste.
+
+Fase_05_Evaluacion/programacion/evaluar.py aplica configuraciones fijas en prueba
+y contraste. En fase 6, generar_demostracion.py reajusta para la demostración
+y generar_tablero.py prepara los datos que muestra el tablero.
+
+¿Quién hace la matemática? statsmodels estima los modelos mediante sus rutinas.
+Nuestra programación organiza datos, candidatos, controles temporales, selección,
+respaldo, métricas, archivos y consulta. Podemos explicar esas decisiones con
+precisión; no debemos afirmar que reescribimos sus algoritmos desde cero.
+
+24. EJEMPLOS DE CÓDIGO Y CÓMO VERLOS FUNCIONAR
+
+historia_escalada representa un vector de una sola serie hasta el origen.
+Estos fragmentos son educativos; no reemplazan los modelos guardados ni son
+instrucciones para ejecutar todo el experimento otra vez.
+
+Ejemplo ETS_A_N_A:
+  from statsmodels.tsa.exponential_smoothing.ets import ETSModel
+  modelo = ETSModel(historia_escalada, error='add', trend=None,
+                    damped_trend=False, seasonal='add',
+                    seasonal_periods=12, initialization_method='estimated')
+  ajuste = modelo.fit(maxiter=500, disp=False)
+  puntos_escalados = ajuste.forecast(6)
+
+Ejemplo SARIMA_02:
+  from statsmodels.tsa.statespace.sarimax import SARIMAX
+  modelo = SARIMAX(historia_escalada, order=(1,1,0),
+                   seasonal_order=(0,1,1,12), trend='n',
+                   enforce_stationarity=True, enforce_invertibility=True)
+  ajuste = modelo.fit(method='lbfgs', maxiter=200, disp=False)
+  puntos_escalados = ajuste.forecast(6)
+
+El código real escala dividiendo la historia por max(media de esa historia,1).
+Después multiplica por la misma escala para volver a registros. La media usa
+solo la historia permitida de cada origen. Escalar no convierte por sí solo
+la serie en estacionaria ni agrega información futura.
+
+La librería estima parámetros mediante máxima verosimilitud con optimización
+numérica. La selección entre configuraciones utiliza WAPE, no verosimilitud
+ni el menor AIC. El AIC se conserva como información del ajuste.
+Son tareas distintas: estimar los números de una estructura y escoger entre
+estructuras con sus errores de validación.
+
+Para verlo funcionando, abre PowerShell en la raíz del proyecto:
+  .\Fase_04_Modelado\Consultar_modelo.cmd --territorio Moquegua
+  .\Fase_04_Modelado\Consultar_modelo.cmd --territorio PE
+  .\Fase_04_Modelado\Consultar_modelo.cmd --listar
+
+O haz doble clic en Consultar_modelo.cmd y escribe 18 o Moquegua.
+Para la demostración actualizada hasta mayo de 2026 abre Abrir_proyecto.cmd en
+la raíz. Fase 4 consulta la versión histórica; no la actualiza silenciosamente.
+La preparación de Python se explica en EXPLICACION_FASE_4.txt.
+
+Pseudocódigo para explicarlo sin memorizar cada instrucción:
+  Para cada serie:
+      Para cada candidato:
+          ajustar con historia de cada ventana de validación
+          pronosticar seis meses sin pasar sus valores reales al ajuste
+          comparar después con los valores reales de validación
+      elegir un candidato válido que mejore REF_12, o conservar REF_12
+      reajustar hasta diciembre de 2024 y guardar
+  Evaluar con configuraciones fijas en los orígenes posteriores
+  Reajustar hasta mayo de 2026 para la demostración
+
+25. DIAGNÓSTICOS, FALLOS Y LÍMITES QUE DEBO EXPLICAR
+
+Estacionariedad: ciertas propiedades estadísticas se mantienen estables en el
+tiempo; no significa que todos los meses tengan igual valor. Las diferencias
+ayudan a tratar cambios de nivel cuando la configuración lo requiere.
+
+ADF tiene hipótesis nula de raíz unitaria bajo su especificación. Un p pequeño
+aporta evidencia contra ella; no demuestra que cualquier modelo sea correcto.
+ACF muestra relaciones con rezagos. PACF muestra relaciones parciales descontando
+los rezagos intermedios en su interpretación lineal.
+
+Ljung-Box comprueba conjuntamente autocorrelaciones de residuos. Revisamos
+rezagos 12 y 24. Un p pequeño señala patrones para investigar; no es una
+medida de precisión futura ni una explicación causal. [7][8]
+
+En los ajustes históricos hubo alertas Ljung-Box en 15 de las 26 series. Para
+ETS usamos model_df=0 como aproximación exploratoria, sin corregir todos sus
+estados. No usamos ese diagnóstico como filtro automático ni afirmamos que
+todos los residuos sean ruido blanco. Es una limitación registrada.
+
+Convergencia: el optimizador terminó según sus criterios. No demuestra buen
+pronóstico ni un óptimo global. Rechazamos ajustes no convergentes, parámetros
+no finitos y pronósticos no válidos. Registrar fallos y usar un respaldo previsto
+forma parte de un procedimiento defendible.
+
+La fuente es una descarga con corte mayo de 2026. No tenemos versiones históricas
+de lo que estaba publicado en cada origen. El backtest conserva el orden temporal
+de los conteos, pero no reproduce los retrasos reales de notificación.
+Es retrospectivo, no ciego ni preregistrado. Los objetivos ya se habían preparado
+y revisado en fase 3 y existía un antecedente de modelado.
+
+La demostración junio-noviembre de 2026 parte de mayo de 2026. No se convierte
+automáticamente en un pronóstico hecho con datos de diciembre. En esta fuente
+no hay observados junio-noviembre para medir esos errores. No debemos inventarlos
+ni sustituir un valor ausente por cero.
+
+26. CÓMO DEFENDER LAS DECISIONES DE PROGRAMACIÓN
+
+Explica decisiones y muestra el archivo que las implementa. Aprende a recorrerlo;
+no necesitas recitar todo el código.
+
+Decisión: una función recibe una sola serie.
+Motivo: evitar mezclar historias y escalas territoriales.
+Evidencia: validar_historia y agrupaciones por nivel e id_serie.
+
+Decisión: separar ajuste, pronóstico y métricas.
+Motivo: el ajuste no necesita conocer el resultado que se evaluará después.
+Evidencia: ajustar recibe historia/configuración/origen; metricas compara después.
+
+Decisión: candidatos definidos en JSON.
+Motivo: dejar visible y reproducible la búsqueda.
+Evidencia: protocolo_modelado.json y su huella en el contrato de ejecución.
+
+Decisión: no sustituir modelos porque vimos un error de prueba.
+Motivo: conservar la separación entre selección y evaluación.
+Evidencia: seleccion_congelada.json y ausencia de nueva búsqueda en fase 5.
+
+Decisión: conservar ajustes, versiones y huellas de archivos.
+Motivo: detectar cambios y reproducir el experimento.
+Evidencia: manifiestos SHA-256, modelos guardados y contratos.
+
+Decisión: dos procesos de ejecución y un hilo BLAS por proceso.
+Motivo: repartir ajustes independientes y controlar concurrencia numérica.
+Evidencia: ProcessPoolExecutor en modelar.py y entorno_modelado.json.
+Esto acelera la ejecución; no mejora por sí mismo la precisión estadística.
+
+Decisión: utilizar una biblioteca científica.
+Motivo: emplear una implementación especializada y concentrar el desarrollo
+en el procedimiento del proyecto. Entender y documentar lo que usamos también
+es parte del trabajo; no atribuyas una implementación propia a esas rutinas.
+
+27. PREGUNTAS POSIBLES DE SUSTENTACIÓN
+
+1) ¿Qué problema resolviste?
+   Evaluamos pronósticos mensuales de nacidos vivos registrados como información
+   de apoyo a la planificación materno-neonatal, con sus límites explícitos.
+
+2) ¿Por qué no una regresión con edad y peso?
+   La pregunta es sobre conteos mensuales futuros. Edad y peso individuales
+   pertenecen a otra unidad de análisis y no son entradas conocidas de esos
+   meses futuros. Sería otra pregunta y necesitaría otro diseño.
+
+3) ¿Son modelos de clasificación o agrupamiento?
+   Son modelos estadísticos de pronóstico temporal de una cantidad. No
+   clasificamos personas ni construimos clústeres en este modelado.
+
+4) ¿Por qué 26 y no uno?
+   Una serie por cada territorio y otra nacional. Elegimos y ajustamos por
+   separado porque sus historias y magnitudes son diferentes.
+
+5) ¿Programaste 26 algoritmos distintos?
+   No. Reutilizamos funciones y familias comunes en distintas series.
+   Tenemos 26 ajustes finales; no 26 algoritmos escritos desde cero.
+
+6) ¿Por qué ETS y SARIMA?
+   Son enfoques temporales complementarios que podemos ajustar a historias
+   mensuales y comparar con una referencia anual en las mismas ventanas.
+
+7) ¿Qué significa ETS_M_A_M?
+   Error multiplicativo, tendencia aditiva y estacionalidad multiplicativa.
+   Las posiciones siempre son error, tendencia y estacionalidad.
+
+8) ¿Qué es mejor, AAA o MAM?
+   Depende de la serie y del periodo. Elegimos con desempeño temporal válido,
+   no con el nombre. MAM no es automáticamente superior.
+
+9) ¿Qué significa SARIMA_02?
+   Es nuestra etiqueta para (1,1,0)(0,1,1)[12], sin constante. Los órdenes
+   definen estructura; los coeficientes se estiman con la historia.
+
+10) ¿MA(1) significa promediar el último mes?
+    No. Representa dependencia con una innovación pasada dentro del modelo.
+
+11) ¿Por qué periodo 12?
+    Son datos mensuales con estructura estacional anual. Considerar ese ciclo
+    no garantiza que todos los territorios tengan el mismo patrón.
+
+12) ¿Cómo comprobaste que funciona?
+    Comparamos candidatos en dos ventanas de 2024; fijamos configuraciones y
+    evaluamos en dos ventanas de 2025 y un contraste parcial de 2026.
+    También comprobamos integridad y reproducción de los productos del código.
+
+13) ¿Es 80/20?
+    No exactamente: es una separación temporal por años y semestres, con
+    ventana expansiva y horizonte de seis meses.
+
+14) ¿Por qué fase 4 termina en 2024?
+    Conserva el ajuste de la prueba inicial de 2025. La versión de demostración
+    se reajustó hasta mayo de 2026 en fase 6.
+
+15) ¿Cuál ganó para todo el país?
+    En la serie nacional se seleccionó ETS_M_A_M. Los territorios tienen
+    configuraciones diferentes; no hay un ganador universal.
+
+16) ¿Qué ganaste frente a copiar el año anterior?
+    En el conjunto territorial 2025, WAPE 4,22 % frente a 6,07 %: reducción
+    relativa 30,53 %. También mostramos los territorios que empeoraron.
+
+17) ¿Siempre supera al sencillo?
+    No. Seis territorios empeoraron en 2025 y el nacional empeoró en el
+    contraste parcial de 2026. Hay que monitorear y delimitar la conclusión.
+
+18) ¿El intervalo del 95 % garantiza el resultado?
+    No. Es nominal y depende de supuestos. Revisamos cobertura y amplitud
+    con los observados y reconocemos incertidumbre no representada.
+
+19) ¿WAPE 4,22 % significa exactitud 95,78 %?
+    No. WAPE resume errores absolutos respecto al volumen observado. No es
+    una tasa de clasificación ni una probabilidad de acertar.
+
+20) ¿Podemos calcular camas directamente?
+    No con este modelo solamente. Necesitamos ubicación de la atención,
+    capacidad, utilización, complejidad y criterios de gestión, además de
+    validación institucional.
+
+21) ¿Por qué no sumar los intervalos de departamentos?
+    Un intervalo conjunto depende de las relaciones entre errores. No
+    implementamos reconciliación ni una distribución conjunta territorial.
+
+22) ¿Qué hiciste en la programación?
+    Explica las partes que realmente comprendes y trabajaste: preparación,
+    ventanas, configuración, comparación, controles, consulta o presentación.
+    Describe el trabajo del equipo y el uso de statsmodels con precisión.
+    No atribuyas una escritura manual o una prueba presencial que no hiciste.
+
+23) ¿Por qué conservar la referencia?
+    Establece una comparación útil y un respaldo previsto cuando no hay
+    mejora o cuando falla un ajuste.
+
+24) ¿Cómo lo mejorarías?
+    Investigar deterioros locales, retrasos de registro, estabilidad,
+    calibración de intervalos y validación con usuarios. Cada cambio necesita
+    otra evaluación; son propuestas, no mejoras ya ejecutadas.
+
+28. GUIÓN PARA EXPLICARLO CON TUS PALABRAS
+
+Versión de un minuto:
+"Trabajamos con conteos mensuales de nacidos vivos registrados por domicilio
+materno. Construimos una serie por territorio y otra nacional: por eso hay 26
+modelos finales. Comparamos seis configuraciones ETS, ocho SARIMA y la referencia
+del mismo mes del año anterior. Elegimos con dos ventanas de 2024 y evaluamos
+en 2025 respetando el tiempo. El WAPE territorial bajó de 6,07 % a 4,22 %, aunque
+no mejoró en todos los territorios. Después reajustamos con datos hasta mayo
+de 2026 para una demostración de seis meses. Los resultados apoyan el análisis
+de planificación, pero necesitan revisión institucional y seguimiento."
+
+Para explicar la programación agrega:
+"El flujo separa carga de datos, ajuste, pronóstico y métricas. El protocolo
+enumera candidatos y el programa los recorre por serie y ventana. statsmodels
+estima parámetros; revisamos convergencia y guardamos fallos. Elegimos por WAPE
+y conservamos la referencia si no hay mejora o falla el ajuste. Guardamos modelos
+y huellas para reproducirlos. Después evaluamos con configuraciones fijas y
+actualizamos sus parámetros por origen. El tablero muestra la versión reajustada
+hasta el último mes de la fuente, mayo de 2026."
+
+Adapta el guion a tu participación real. Mostrar un archivo, explicar una decisión
+y reconocer un límite es más sólido que repetir términos sin comprenderlos.
+
+29. EJERCICIOS PARA COMPROBAR QUE YA LO ENTIENDO
+
+A. Lee ETS_M_Ad_M.
+Respuesta: error multiplicativo, tendencia aditiva amortiguada, estación multiplicativa.
+
+B. Lee SARIMA(0,1,1)(1,0,0)[12].
+Respuesta: diferencia mensual, MA no estacional de orden 1 y AR estacional de
+orden 1, sin diferencia estacional. Es SARIMA_05 en nuestra lista.
+
+C. Observados 100 y 200; pronósticos 110 y 180.
+Respuesta: errores absolutos 10 y 20; MAE=15; WAPE=100x30/300=10 %;
+sesgo=(10-20)/2=-5: subestimación promedio.
+
+D. Un candidato da WAPE 3 % en una ventana y falla la otra.
+Respuesta: no es elegible; necesita ambas ventanas válidas.
+
+E. Dos territorios eligen ETS_A_N_A. ¿Son el mismo modelo ajustado?
+Respuesta: comparten estructura, pero tienen historias y parámetros propios.
+
+F. ¿Podemos entrenar hasta mayo de 2026 y anunciar una prueba de 2025?
+Respuesta: no como pronóstico construido solo con información anterior a 2025.
+Estaríamos usando meses posteriores al origen que pretendemos simular.
+
+G. ¿Dos mil simulaciones ETS son dos mil modelos?
+Respuesta: son trayectorias condicionales de un mismo ajuste para calcular rangos.
+
+Práctica frente al programa:
+  1. Consulta Moquegua y explica por qué muestra SARIMA_02.
+  2. Consulta Perú y lee correctamente ETS_M_A_M.
+  3. Busca Callao e Ica en seleccion_por_serie.csv; compara configuraciones.
+  4. Busca los 15 candidatos de una serie en comparacion_candidatos_2024.csv.
+  5. Encuentra un deterioro de 2025 en comparacion_con_referencia.csv de fase 5.
+  6. Abre Abrir_proyecto.cmd y distingue demostración, prueba y contraste.
+No cambies parámetros sobre los archivos originales para hacer estos ejercicios.
+
+30. ARCHIVOS DE APOYO Y FUENTES PARA ESTUDIAR
+
+Rutas desde la raíz del proyecto:
+  Fase_04_Modelado/configuracion/protocolo_modelado.json
+  Fase_04_Modelado/configuracion/seleccion_congelada.json
+  Fase_04_Modelado/resultados/comparacion_candidatos_2024.csv
+  Fase_04_Modelado/resultados/ajustes_validacion.csv
+  Fase_04_Modelado/resultados/seleccion_por_serie.csv
+  Fase_04_Modelado/resultados/parametros_modelos_refit.csv
+  Fase_04_Modelado/resultados/diagnosticos_residuos.csv
+  Fase_04_Modelado/resultados/entorno_modelado.json
+  Fase_05_Evaluacion/resultados/metricas_por_periodo.csv
+  Fase_05_Evaluacion/resultados/comparacion_con_referencia.csv
+  Fase_05_Evaluacion/resultados/ejecuciones_por_origen.csv
+  Fase_06_Despliegue/resultados/reajustes_demostracion.csv
+  Fase_06_Despliegue/resultados/resumen_demostracion.json
+
+Las fuentes sustentan conceptos generales. Nuestras decisiones, cantidades y
+resultados se comprobaron con el código y los archivos: no son reglas universales
+de estas publicaciones. Utilizamos statsmodels 0.14.5; las páginas stable pueden
+describir versiones posteriores.
+
+[1] CRISP-DM 1.0, tarea 4.2, diseño de prueba. Documento original publicado por IBM.
+https://public.dhe.ibm.com/software/analytics/spss/documentation/modeler/14.2/fr/CRISP-DM.pdf
+
+[2] Hyndman y Athanasopoulos, Forecasting: Principles and Practice, capítulo 5,
+evaluación de pronósticos y validación temporal, apartados 5.8 y 5.10.
+https://otexts.com/fpp3/toolbox.html
+
+[3] statsmodels, ETSModel: error, tendencia, estacionalidad y estados.
+https://www.statsmodels.org/stable/generated/statsmodels.tsa.exponential_smoothing.ets.ETSModel.html
+
+[4] statsmodels, SARIMAX: órdenes no estacionales, estacionales y variables externas.
+https://www.statsmodels.org/stable/generated/statsmodels.tsa.statespace.sarimax.SARIMAX.html
+
+[5] statsmodels, ejemplos de ETS y su representación en espacio de estados.
+https://www.statsmodels.org/stable/examples/notebooks/generated/ets.html
+
+[6] Hyndman y Athanasopoulos, capítulo 9: ARIMA, diferencias y estacionalidad.
+https://otexts.com/fpp3/arima.html
+
+[7] statsmodels, prueba Augmented Dickey-Fuller.
+https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.html
+
+[8] statsmodels, prueba Ljung-Box y corrección por grados del modelo.
+https://www.statsmodels.org/stable/generated/statsmodels.stats.diagnostic.acorr_ljungbox.html
