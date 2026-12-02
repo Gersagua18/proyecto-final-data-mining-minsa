@@ -8,6 +8,7 @@ def read_csv(path):
 def normal(text):return ''.join(c for c in unicodedata.normalize('NFD',text.strip().casefold()) if unicodedata.category(c)!='Mn')
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def selected():return json.loads((BASE/'configuracion/seleccion_congelada.json').read_text(encoding='utf-8'))['seleccion']
+
 def identify(value):
  token=normal(value)
  if token in ('peru','nacional'):token='pe'
@@ -15,11 +16,13 @@ def identify(value):
  candidates=[s for s in selected() if normal(s['departamento'])==token or s['id_serie'].casefold()==token]
  if len(candidates)!=1:raise ValueError('Territorio no reconocido. Usa --listar para ver nombres y códigos.')
  return candidates[0]
+
 def describe(c):
  if c['familia']=='REFERENCIA':return 'Referencia anual: repite el conteo del mismo mes del año anterior.'
  if c['familia']=='SARIMA':return 'SARIMA '+str(tuple(c['order']))+str(tuple(c['seasonal_order'][:3]))+'12: combina dependencias mensuales/anuales y diferencias para representar el conteo.'
  trend='sin tendencia' if c['trend'] is None else 'con tendencia amortiguada' if c['damped_trend'] else 'con tendencia aditiva'
  return 'ETS: nivel y patrón anual, '+trend+'. Error y estacionalidad '+('multiplicativos (proporcionales al nivel).' if c['error']=='mul' else 'aditivos (en la escala del conteo).')
+
 def consult(value,reproduce=True):
  s=identify(value);sid=s['id_serie'];level=s['nivel'];config=json.loads(s['configuracion_json']);file=BASE/s['archivo_modelo']
  if sha(file)!=s['sha256_modelo']:raise ValueError('El artefacto no coincide con la huella de la selección fijada.')
@@ -43,6 +46,7 @@ def consult(value,reproduce=True):
    if r['resultado']=='empeora':alerts.append('La selección empeora frente a la referencia en '+('2025.' if r['periodo']=='PRUEBA_2025' else 'el contraste enero-mayo de 2026.'))
   real={(r['fecha_mes']):int(r['real']) for r in read_csv(f5/'predicciones/evaluacion_2025_y_contraste_2026.csv') if (r['nivel'],r['id_serie'],r['estrategia'],r['ventana'])==(level,sid,'seleccion','T2025_S1')}
  return dict(territorio=s['departamento'],id_serie=sid,nivel=level,modelo=config['id'],explicacion=describe(config),motivo_seleccion=s['motivo'],detalle_respaldo=s['fallback_refit'],historia='2015-01 a 2024-12',meses_entrenamiento=120,origen='2024-12',horizonte=6,caracter='Pronóstico histórico de enero-junio 2025; no es un pronóstico actual.',reproducido_desde_modelo=reproduce,intervalo='95 % nominal; cobertura futura no garantizada.',predicciones=[dict(mes=r['fecha_mes'][:7],pronostico=points[i],inferior_95=lower[i],superior_95=upper[i],observado=real.get(r['fecha_mes'])) for i,r in enumerate(stored)],evaluacion=metrics,alertas=alerts)
+
 def show(data):
  print('\n'+data['territorio']+' | '+data['modelo']);print(data['explicacion'])
  print('Entrenamiento: '+data['historia']+' (120 meses). Origen: diciembre 2024.')
@@ -57,8 +61,10 @@ def show(data):
   m=data['evaluacion']['PRUEBA_2025'];print(f"\nPrueba 2025: WAPE {m['wape_seleccion']:.2f}% frente a {m['wape_referencia']:.2f}% de referencia.");print(f"MAE {m['mae_seleccion']:.2f} nacimientos. Resultado: {m['resultado']}.")
  for alert in data['alertas']:print('Resultado a revisar: '+alert)
  print('Los límites y resultados se interpretan con el informe de evaluación de fase 5.')
+
 def listing():
  for s in selected():print(s['id_serie']+'  '+s['departamento']+'  | '+s['candidato'])
+
 def main():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--territorio');ap.add_argument('--listar',action='store_true');ap.add_argument('--json',action='store_true');ap.add_argument('--solo-consulta',action='store_true',help='Lee resultados guardados sin cargar el modelo ni necesitar bibliotecas científicas.');ap.add_argument('--interactivo',action='store_true');args=ap.parse_args()
  try:
