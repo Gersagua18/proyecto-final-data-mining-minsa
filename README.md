@@ -8,6 +8,29 @@ Proyecto académico de Data Mining desarrollado mediante las seis fases de CRISP
 
 Lee **[CONTEXTO_COMPLETO_DEL_CHAT.md](CONTEXTO_COMPLETO_DEL_CHAT.md)**: reúne las pautas del usuario, decisiones vigentes, solicitudes históricas, estado de las seis fases, resultados, límites y anexos del chat aportado. [CONTEXTO_PROYECTO.md](CONTEXTO_PROYECTO.md) conserva el registro técnico anterior.
 
+## Ejecutar la demostración fase por fase
+
+En Windows, abre **`Ejecutar_fases.cmd`**, elige un territorio (Enter para Moquegua) y pulsa Enter para avanzar entre fases. Usa el entorno Python indicado en [Reproducir los modelos](#reproducir-los-modelos).
+
+Desde la terminal de VS Code, en la raíz del proyecto:
+
+```powershell
+./Ejecutar_fases.cmd --territorio Moquegua --pausa
+./Ejecutar_fases.cmd --territorio PE
+./Ejecutar_fases.cmd --listar
+```
+
+| Fase | Qué verás en pantalla |
+| --- | --- |
+| 1. Comprensión del negocio | Objetivo, territorio y referencia anual de comparación. |
+| 2. Comprensión de los datos | Volumen, cobertura temporal y calidad según el perfil entregado. |
+| 3. Preparación de los datos | Muestra de la serie agregada y ventanas de validación, prueba, contraste y demostración. |
+| 4. Modelado | Comparación de los 15 candidatos en 2024 y ejecución del ajuste seleccionado para enero–junio de 2025. |
+| 5. Evaluación | Observados y errores del primer semestre de 2025, más WAPE, MAE y cobertura recalculados para todo 2025 y enero–mayo de 2026. |
+| 6. Despliegue | Ejecución del modelo reajustado a mayo de 2026 y seis pronósticos con intervalos nominales del 95 %. |
+
+La demostración utiliza el perfil y los agregados entregados en las fases 2 y 3 y ejecuta los ajustes guardados en las fases 4 y 6. Para repetir el perfilado y la preparación desde los registros se requiere el CSV original. El horizonte de demostración no tiene observados en la fuente.
+
 ## Abrir la aplicación
 
 Descarga o clona el repositorio y abre **[Fase_06_Despliegue/tablero/index.html](Fase_06_Despliegue/tablero/index.html)** en Chrome o Edge. En Windows puedes abrir `Abrir_proyecto.cmd`. El tablero funciona sin servidor y sin conexión a Internet; no necesita Python. Abrir el HTML dentro de la vista de archivos de GitHub muestra su código: para utilizarlo debes descargarlo con el resto de la carpeta.
