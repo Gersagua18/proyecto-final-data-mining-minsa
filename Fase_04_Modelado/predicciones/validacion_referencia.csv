@@ -1,0 +1,313 @@
+﻿nivel,id_serie,departamento,candidato,familia,ventana,origen,fecha_mes,horizonte,real,pronostico,limite_inferior_95,limite_superior_95,semilla,metodo_intervalo
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,426,418.0,289.93724960061064,546.0627503993894,493039,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,410,399.0,270.93724960061064,527.0627503993894,493039,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,483,468.0,339.93724960061064,596.0627503993894,493039,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,452,383.0,254.93724960061064,511.06275039938936,493039,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,419,439.0,310.93724960061064,567.0627503993894,493039,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,434,414.0,285.93724960061064,542.0627503993894,493039,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,387,452.0,326.8591427965534,577.1408572034467,493040,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,421,445.0,319.8591427965534,570.1408572034467,493040,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,461,445.0,319.8591427965534,570.1408572034467,493040,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,431,404.0,278.8591427965534,529.1408572034467,493040,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,392,454.0,328.8591427965534,579.1408572034467,493040,Normal aproximado de errores estacionales del entrenamiento
+departamental,01,Amazonas,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,438,459.0,333.8591427965534,584.1408572034467,493040,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1228,1491.0,1222.220769950516,1759.779230049484,939469,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1284,1311.0,1042.220769950516,1579.779230049484,939469,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1389,1490.0,1221.220769950516,1758.779230049484,939469,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1235,1346.0,1077.220769950516,1614.779230049484,939469,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1305,1390.0,1121.220769950516,1658.779230049484,939469,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1237,1349.0,1080.220769950516,1617.779230049484,939469,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1252,1376.0,1107.2660807143802,1644.7339192856198,939470,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1271,1330.0,1061.2660807143802,1598.7339192856198,939470,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1196,1317.0,1048.2660807143802,1585.7339192856198,939470,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1109,1334.0,1065.2660807143802,1602.7339192856198,939470,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1154,1232.0,963.2660807143801,1500.7339192856198,939470,Normal aproximado de errores estacionales del entrenamiento
+departamental,02,Áncash,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1093,1219.0,950.2660807143801,1487.7339192856198,939470,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,565,628.0,492.3754253132094,763.6245746867905,508549,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,541,574.0,438.3754253132094,709.6245746867905,508549,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,577,634.0,498.3754253132094,769.6245746867905,508549,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,526,580.0,444.3754253132094,715.6245746867905,508549,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,527,611.0,475.3754253132094,746.6245746867905,508549,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,482,563.0,427.3754253132094,698.6245746867905,508549,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,494,583.0,447.9165739993507,718.0834260006493,508550,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,485,551.0,415.9165739993507,686.0834260006493,508550,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,547,563.0,427.9165739993507,698.0834260006493,508550,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,527,529.0,393.9165739993507,664.0834260006493,508550,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,500,493.0,357.9165739993507,628.0834260006493,508550,Normal aproximado de errores estacionales del entrenamiento
+departamental,03,Apurímac,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,454,505.0,369.9165739993507,640.0834260006493,508550,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1413,1533.0,1224.1332515346953,1841.8667484653047,534978,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1307,1322.0,1013.1332515346953,1630.8667484653047,534978,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1403,1595.0,1286.1332515346953,1903.8667484653047,534978,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1316,1379.0,1070.1332515346953,1687.8667484653047,534978,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1311,1455.0,1146.1332515346953,1763.8667484653047,534978,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1137,1364.0,1055.1332515346953,1672.8667484653047,534978,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1347,1463.0,1155.4334154270553,1770.5665845729447,534979,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1330,1418.0,1110.4334154270553,1725.5665845729447,534979,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1385,1440.0,1132.4334154270553,1747.5665845729447,534979,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1355,1378.0,1070.4334154270553,1685.5665845729447,534979,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1300,1306.0,998.4334154270553,1613.5665845729447,534979,Normal aproximado de errores estacionales del entrenamiento
+departamental,04,Arequipa,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1362,1314.0,1006.4334154270553,1621.5665845729447,534979,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,726,858.0,693.639850168569,1022.360149831431,772218,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,670,830.0,665.639850168569,994.360149831431,772218,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,798,799.0,634.639850168569,963.360149831431,772218,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,745,804.0,639.639850168569,968.360149831431,772218,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,734,802.0,637.639850168569,966.360149831431,772218,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,729,759.0,594.639850168569,923.360149831431,772218,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,716,804.0,638.5167518610394,969.4832481389606,772219,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,665,808.0,642.5167518610394,973.4832481389606,772219,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,697,792.0,626.5167518610394,957.4832481389606,772219,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,751,772.0,606.5167518610394,937.4832481389606,772219,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,654,738.0,572.5167518610394,903.4832481389606,772219,Normal aproximado de errores estacionales del entrenamiento
+departamental,05,Ayacucho,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,696,720.0,554.5167518610394,885.4832481389606,772219,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1776,1824.0,1404.266627368801,2243.733372631199,284709,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1602,1636.0,1216.266627368801,2055.733372631199,284709,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1781,1799.0,1379.266627368801,2218.733372631199,284709,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1726,1683.0,1263.266627368801,2102.733372631199,284709,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1679,1643.0,1223.266627368801,2062.733372631199,284709,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1554,1653.0,1233.266627368801,2072.733372631199,284709,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1671,1640.0,1232.0258850999503,2047.9741149000497,284710,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1677,1638.0,1230.0258850999503,2045.9741149000497,284710,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1587,1564.0,1156.0258850999503,1971.9741149000497,284710,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1690,1654.0,1246.0258850999503,2061.9741149000497,284710,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1623,1676.0,1268.0258850999503,2083.9741149000497,284710,Normal aproximado de errores estacionales del entrenamiento
+departamental,06,Cajamarca,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1602,1673.0,1265.0258850999503,2080.9741149000497,284710,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,990,1159.0,895.3242852337195,1422.6757147662806,475946,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,942,1005.0,741.3242852337195,1268.6757147662806,475946,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1062,1062.0,798.3242852337195,1325.6757147662806,475946,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1032,1044.0,780.3242852337195,1307.6757147662806,475946,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1023,1098.0,834.3242852337195,1361.6757147662806,475946,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,979,1073.0,809.3242852337195,1336.6757147662806,475946,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1015,1070.0,810.7504062998953,1329.2495937001047,475947,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,969,1021.0,761.7504062998953,1280.2495937001047,475947,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,972,1056.0,796.7504062998953,1315.2495937001047,475947,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,879,1038.0,778.7504062998953,1297.2495937001047,475947,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,826,967.0,707.7504062998953,1226.2495937001047,475947,Normal aproximado de errores estacionales del entrenamiento
+departamental,07,Callao,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,875,887.0,627.7504062998953,1146.2495937001047,475947,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1493,1627.0,1337.6851078206478,1916.3148921793522,115747,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1524,1414.0,1124.6851078206478,1703.3148921793522,115747,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1598,1571.0,1281.6851078206478,1860.3148921793522,115747,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1514,1429.0,1139.6851078206478,1718.3148921793522,115747,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1445,1470.0,1180.6851078206478,1759.3148921793522,115747,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1369,1403.0,1113.6851078206478,1692.3148921793522,115747,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1405,1411.0,1127.6663135366284,1694.3336864633716,115748,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1344,1441.0,1157.6663135366284,1724.3336864633716,115748,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1423,1461.0,1177.6663135366284,1744.3336864633716,115748,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1376,1433.0,1149.6663135366284,1716.3336864633716,115748,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1289,1437.0,1153.6663135366284,1720.3336864633716,115748,Normal aproximado de errores estacionales del entrenamiento
+departamental,08,Cusco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1403,1359.0,1075.6663135366284,1642.3336864633716,115748,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,461,577.0,463.1931521765106,690.8068478234894,11305,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,422,495.0,381.1931521765106,608.8068478234894,11305,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,471,567.0,453.1931521765106,680.8068478234894,11305,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,475,516.0,402.1931521765106,629.8068478234894,11305,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,439,585.0,471.1931521765106,698.8068478234894,11305,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,480,534.0,420.1931521765106,647.8068478234894,11305,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,428,531.0,411.74988068552375,650.2501193144763,11306,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,386,526.0,406.74988068552375,645.2501193144763,11306,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,413,512.0,392.74988068552375,631.2501193144763,11306,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,402,485.0,365.74988068552375,604.2501193144763,11306,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,424,421.0,301.74988068552375,540.2501193144763,11306,Normal aproximado de errores estacionales del entrenamiento
+departamental,09,Huancavelica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,383,449.0,329.74988068552375,568.2501193144763,11306,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1112,981.0,686.1168669300444,1275.8831330699556,423502,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1125,859.0,564.1168669300444,1153.8831330699556,423502,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1109,1040.0,745.1168669300444,1334.8831330699556,423502,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1142,993.0,698.1168669300444,1287.8831330699556,423502,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1138,988.0,693.1168669300444,1282.8831330699556,423502,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1044,1058.0,763.1168669300444,1352.8831330699556,423502,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1084,1153.0,858.0046416866387,1447.9953583133613,423503,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1064,1021.0,726.0046416866387,1315.9953583133613,423503,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1077,1133.0,838.0046416866387,1427.9953583133613,423503,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,998,1110.0,815.0046416866387,1404.9953583133613,423503,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,951,1145.0,850.0046416866387,1439.9953583133613,423503,Normal aproximado de errores estacionales del entrenamiento
+departamental,10,Huánuco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1014,1109.0,814.0046416866387,1403.9953583133613,423503,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1099,1263.0,1071.6515625715504,1454.3484374284496,158494,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1123,1164.0,972.6515625715505,1355.3484374284496,158494,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1200,1353.0,1161.6515625715504,1544.3484374284496,158494,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1136,1187.0,995.6515625715505,1378.3484374284496,158494,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1114,1205.0,1013.6515625715505,1396.3484374284496,158494,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1033,1052.0,860.6515625715505,1243.3484374284496,158494,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1061,1152.0,960.0579858706465,1343.9420141293535,158495,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1028,1111.0,919.0579858706465,1302.9420141293535,158495,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1071,1062.0,870.0579858706465,1253.9420141293535,158495,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,920,1064.0,872.0579858706465,1255.9420141293535,158495,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,917,1069.0,877.0579858706465,1260.9420141293535,158495,Normal aproximado de errores estacionales del entrenamiento
+departamental,11,Ica,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,913,1073.0,881.0579858706465,1264.9420141293535,158495,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1652,1740.0,1229.234661061098,2250.765338938902,621406,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1536,1554.0,1043.234661061098,2064.765338938902,621406,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1689,1764.0,1253.234661061098,2274.765338938902,621406,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1641,1617.0,1106.234661061098,2127.765338938902,621406,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1594,1643.0,1132.234661061098,2153.765338938902,621406,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1498,1612.0,1101.234661061098,2122.765338938902,621406,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1557,1566.0,1069.358742546924,2062.641257453076,621407,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1555,1521.0,1024.358742546924,2017.641257453076,621407,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1462,1614.0,1117.358742546924,2110.641257453076,621407,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1587,1537.0,1040.358742546924,2033.641257453076,621407,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1425,1511.0,1014.3587425469241,2007.641257453076,621407,Normal aproximado de errores estacionales del entrenamiento
+departamental,12,Junín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1512,1546.0,1049.358742546924,2042.641257453076,621407,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1812,1997.0,1440.4986717478362,2553.501328252164,665435,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1753,1887.0,1330.4986717478362,2443.501328252164,665435,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,2027,1974.0,1417.4986717478362,2530.501328252164,665435,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1964,1891.0,1334.4986717478362,2447.501328252164,665435,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,2069,2066.0,1509.4986717478362,2622.501328252164,665435,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1968,1921.0,1364.4986717478362,2477.501328252164,665435,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,2050,1942.0,1399.9375693331494,2484.0624306668506,665436,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1868,1782.0,1239.9375693331494,2324.0624306668506,665436,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1948,1961.0,1418.9375693331494,2503.0624306668506,665436,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1805,1956.0,1413.9375693331494,2498.0624306668506,665436,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1749,1749.0,1206.9375693331494,2291.0624306668506,665436,Normal aproximado de errores estacionales del entrenamiento
+departamental,13,La Libertad,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1757,1836.0,1293.9375693331494,2378.0624306668506,665436,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1108,1339.0,895.6929841995575,1782.3070158004425,101238,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1113,1324.0,880.6929841995575,1767.3070158004425,101238,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1361,1440.0,996.6929841995575,1883.3070158004425,101238,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1361,1329.0,885.6929841995575,1772.3070158004425,101238,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1394,1290.0,846.6929841995575,1733.3070158004425,101238,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1309,1301.0,857.6929841995575,1744.3070158004425,101238,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1342,1299.0,863.8784311484118,1734.121568851588,101239,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1326,1264.0,828.8784311484118,1699.121568851588,101239,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1297,1331.0,895.8784311484118,1766.121568851588,101239,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1158,1302.0,866.8784311484118,1737.121568851588,101239,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1071,1173.0,737.8784311484118,1608.121568851588,101239,Normal aproximado de errores estacionales del entrenamiento
+departamental,14,Lambayeque,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1097,1026.0,590.8784311484118,1461.121568851588,101239,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,9126,10216.0,8179.093245269641,12252.90675473036,399445,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,9110,9392.0,7355.093245269641,11428.90675473036,399445,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,9713,10491.0,8454.09324526964,12527.90675473036,399445,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,9318,9614.0,7577.093245269641,11650.90675473036,399445,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,9292,10318.0,8281.09324526964,12354.90675473036,399445,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,8895,9700.0,7663.093245269641,11736.90675473036,399445,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,9096,9713.0,7702.324078853601,11723.675921146398,399446,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,8879,9326.0,7315.324078853601,11336.675921146398,399446,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,8609,9680.0,7669.324078853601,11690.675921146398,399446,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,8258,9283.0,7272.324078853601,11293.675921146398,399446,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,7507,8597.0,6586.324078853601,10607.675921146398,399446,Normal aproximado de errores estacionales del entrenamiento
+departamental,15,Lima,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,8262,8548.0,6537.324078853601,10558.675921146398,399446,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1724,1594.0,1110.560371433332,2077.439628566668,195084,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1481,1397.0,913.560371433332,1880.439628566668,195084,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1606,1735.0,1251.560371433332,2218.439628566668,195084,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1603,1509.0,1025.560371433332,1992.439628566668,195084,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1512,1545.0,1061.560371433332,2028.439628566668,195084,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1463,1511.0,1027.560371433332,1994.439628566668,195084,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1482,1525.0,1053.878467319268,1996.121532680732,195085,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1529,1590.0,1118.878467319268,2061.121532680732,195085,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1558,1719.0,1247.878467319268,2190.121532680732,195085,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1560,1736.0,1264.878467319268,2207.121532680732,195085,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1445,1681.0,1209.878467319268,2152.121532680732,195085,Normal aproximado de errores estacionales del entrenamiento
+departamental,16,Loreto,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1472,1695.0,1223.878467319268,2166.121532680732,195085,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,330,330.0,258.2067038459276,401.7932961540724,316727,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,325,331.0,259.2067038459276,402.7932961540724,316727,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,331,378.0,306.2067038459276,449.7932961540724,316727,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,298,322.0,250.20670384592762,393.7932961540724,316727,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,294,294.0,222.20670384592762,365.7932961540724,316727,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,262,295.0,223.20670384592762,366.7932961540724,316727,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,277,313.0,242.30105723917188,383.6989427608281,316728,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,286,327.0,256.3010572391719,397.6989427608281,316728,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,339,315.0,244.30105723917188,385.6989427608281,316728,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,287,303.0,232.30105723917188,373.6989427608281,316728,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,288,324.0,253.30105723917188,394.6989427608281,316728,Normal aproximado de errores estacionales del entrenamiento
+departamental,17,Madre de Dios,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,279,297.0,226.30105723917188,367.6989427608281,316728,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,192,173.0,120.51527749900853,225.48472250099147,566099,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,177,159.0,106.51527749900853,211.48472250099147,566099,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,197,202.0,149.51527749900853,254.48472250099147,566099,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,152,184.0,131.51527749900853,236.48472250099147,566099,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,166,176.0,123.51527749900853,228.48472250099147,566099,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,144,154.0,101.51527749900853,206.48472250099147,566099,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,139,170.0,118.3720505684382,221.6279494315618,566100,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,187,167.0,115.3720505684382,218.6279494315618,566100,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,165,167.0,115.3720505684382,218.6279494315618,566100,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,156,175.0,123.3720505684382,226.6279494315618,566100,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,144,164.0,112.3720505684382,215.6279494315618,566100,Normal aproximado de errores estacionales del entrenamiento
+departamental,18,Moquegua,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,162,182.0,130.3720505684382,233.6279494315618,566100,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,304,342.0,257.80729322744287,426.19270677255713,52671,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,340,334.0,249.80729322744287,418.19270677255713,52671,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,394,384.0,299.80729322744287,468.19270677255713,52671,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,322,363.0,278.80729322744287,447.19270677255713,52671,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,324,364.0,279.80729322744287,448.19270677255713,52671,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,323,323.0,238.80729322744287,407.19270677255713,52671,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,307,334.0,251.20798139244425,416.79201860755575,52672,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,320,367.0,284.20798139244425,449.79201860755575,52672,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,299,364.0,281.20798139244425,446.79201860755575,52672,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,262,352.0,269.20798139244425,434.79201860755575,52672,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,280,347.0,264.20798139244425,429.79201860755575,52672,Normal aproximado de errores estacionales del entrenamiento
+departamental,19,Pasco,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,312,353.0,270.20798139244425,435.79201860755575,52672,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1741,2199.0,1351.592528208289,3046.407471791711,231568,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1795,2094.0,1246.592528208289,2941.407471791711,231568,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,2312,2348.0,1500.592528208289,3195.407471791711,231568,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,2199,2194.0,1346.592528208289,3041.407471791711,231568,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,2308,2014.0,1166.592528208289,2861.407471791711,231568,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,2181,1897.0,1049.592528208289,2744.407471791711,231568,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,2396,1968.0,1135.2527967311648,2800.747203268835,231569,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,2387,1956.0,1123.2527967311648,2788.747203268835,231569,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,2244,1989.0,1156.2527967311648,2821.747203268835,231569,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,2012,1933.0,1100.2527967311648,2765.747203268835,231569,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1799,1904.0,1071.2527967311648,2736.747203268835,231569,Normal aproximado de errores estacionales del entrenamiento
+departamental,20,Piura,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1892,1696.0,863.2527967311647,2528.747203268835,231569,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1142,1225.0,938.386120206384,1511.613879793616,340110,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,977,1142.0,855.386120206384,1428.613879793616,340110,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1180,1215.0,928.386120206384,1501.613879793616,340110,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1033,1107.0,820.386120206384,1393.613879793616,340110,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1077,1143.0,856.386120206384,1429.613879793616,340110,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,961,1189.0,902.386120206384,1475.613879793616,340110,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,982,1159.0,874.4401665937085,1443.5598334062915,340111,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,896,1172.0,887.4401665937085,1456.5598334062915,340111,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1004,1191.0,906.4401665937085,1475.5598334062915,340111,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1015,1075.0,790.4401665937085,1359.5598334062915,340111,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,983,1033.0,748.4401665937085,1317.5598334062915,340111,Normal aproximado de errores estacionales del entrenamiento
+departamental,21,Puno,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,922,988.0,703.4401665937085,1272.5598334062915,340111,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1249,1208.0,865.3018829702008,1550.698117029799,245702,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,1120,1106.0,763.3018829702008,1448.698117029799,245702,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1228,1300.0,957.3018829702008,1642.698117029799,245702,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,1183,1215.0,872.3018829702008,1557.698117029799,245702,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,1190,1240.0,897.3018829702008,1582.698117029799,245702,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,1044,1246.0,903.3018829702008,1588.698117029799,245702,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,1109,1180.0,844.6359795852707,1515.3640204147293,245703,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,1088,1088.0,752.6359795852707,1423.3640204147293,245703,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1074,1145.0,809.6359795852707,1480.3640204147293,245703,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,1097,1221.0,885.6359795852707,1556.3640204147293,245703,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,1050,1119.0,783.6359795852707,1454.3640204147293,245703,Normal aproximado de errores estacionales del entrenamiento
+departamental,22,San Martín,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,1011,1250.0,914.6359795852707,1585.3640204147293,245703,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,264,328.0,248.68197440939542,407.3180255906046,935297,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,283,295.0,215.68197440939542,374.3180255906046,935297,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,301,333.0,253.68197440939542,412.3180255906046,935297,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,277,278.0,198.68197440939542,357.3180255906046,935297,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,267,275.0,195.68197440939542,354.3180255906046,935297,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,274,286.0,206.68197440939542,365.3180255906046,935297,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,254,279.0,200.7223502618146,357.2776497381854,935298,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,283,283.0,204.7223502618146,361.2776497381854,935298,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,251,255.0,176.7223502618146,333.2776497381854,935298,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,272,269.0,190.7223502618146,347.2776497381854,935298,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,248,274.0,195.7223502618146,352.2776497381854,935298,Normal aproximado de errores estacionales del entrenamiento
+departamental,23,Tacna,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,246,305.0,226.7223502618146,383.2776497381854,935298,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,256,112.0,0.0,250.97184719293332,755508,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,253,92.0,0.0,230.97184719293332,755508,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,283,179.0,40.028152807066675,317.9718471929333,755508,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,312,152.0,13.028152807066675,290.9718471929333,755508,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,340,197.0,58.028152807066675,335.9718471929333,755508,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,288,270.0,131.02815280706668,408.9718471929333,755508,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,311,292.0,143.37938592475362,440.6206140752464,755509,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,294,259.0,110.37938592475362,407.6206140752464,755509,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,311,323.0,174.37938592475362,471.6206140752464,755509,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,282,277.0,128.37938592475362,425.6206140752464,755509,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,218,240.0,91.37938592475362,388.6206140752464,755509,Normal aproximado de errores estacionales del entrenamiento
+departamental,24,Tumbes,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,229,299.0,150.37938592475362,447.6206140752464,755509,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,1034,1089.0,844.5859946749247,1333.4140053250753,854243,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,955,1004.0,759.5859946749247,1248.4140053250753,854243,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,1069,1138.0,893.5859946749247,1382.4140053250753,854243,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,981,993.0,748.5859946749247,1237.4140053250753,854243,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,974,1060.0,815.5859946749247,1304.4140053250753,854243,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,881,1020.0,775.5859946749247,1264.4140053250753,854243,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,857,948.0,707.9594367959684,1188.0405632040315,854244,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,999,1061.0,820.9594367959684,1301.0405632040315,854244,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,1009,1136.0,895.9594367959684,1376.0405632040315,854244,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,894,1099.0,858.9594367959684,1339.0405632040315,854244,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,933,1032.0,791.9594367959684,1272.0405632040315,854244,Normal aproximado de errores estacionales del entrenamiento
+departamental,25,Ucayali,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,946,1019.0,778.9594367959684,1259.0405632040315,854244,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S1,2023-12,2024-01-01,1,33272,36289.0,29762.325207225145,42815.67479277485,267152,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S1,2023-12,2024-02-01,2,32224,33155.0,26628.325207225145,39681.67479277485,267152,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S1,2023-12,2024-03-01,3,35614,37304.0,30777.325207225145,43830.67479277485,267152,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S1,2023-12,2024-04-01,4,34009,34150.0,27623.325207225145,40676.67479277485,267152,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S1,2023-12,2024-05-01,5,33998,35362.0,28835.325207225145,41888.67479277485,267152,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S1,2023-12,2024-06-01,6,32032,33984.0,27457.325207225145,40510.67479277485,267152,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S2,2024-06,2024-07-01,1,33079,34384.0,27997.36701369523,40770.63298630477,267153,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S2,2024-06,2024-08-01,2,32602,33526.0,27139.36701369523,39912.63298630477,267153,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S2,2024-06,2024-09-01,3,32483,34584.0,28197.36701369523,40970.63298630477,267153,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S2,2024-06,2024-10-01,4,31154,33767.0,27380.36701369523,40153.63298630477,267153,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S2,2024-06,2024-11-01,5,29235,32132.0,25745.36701369523,38518.63298630477,267153,Normal aproximado de errores estacionales del entrenamiento
+nacional,PE,PERÚ,REF_12,REFERENCIA,V2024_S2,2024-06,2024-12-01,6,30390,31858.0,25471.36701369523,38244.63298630477,267153,Normal aproximado de errores estacionales del entrenamiento

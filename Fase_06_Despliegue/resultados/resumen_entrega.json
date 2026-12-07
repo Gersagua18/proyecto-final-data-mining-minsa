@@ -1,0 +1,13 @@
+{
+  "correcto": true,
+  "modelos": 26,
+  "pronosticos": 156,
+  "origen": "2026-05",
+  "horizonte": "2026-06 a 2026-11",
+  "documentos": [
+    "Informe_Fase_06_Despliegue_MINSA.pdf",
+    "Informe_Final_Proyecto_MINSA.pdf",
+    "Manual_Uso_y_Actualizacion_MINSA.pdf",
+    "Sustentacion_Proyecto_MINSA.pptx"
+  ]
+}

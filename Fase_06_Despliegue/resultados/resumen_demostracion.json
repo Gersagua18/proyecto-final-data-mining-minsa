@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-11-30",
+  "modelos": 26,
+  "pronosticos": 156,
+  "filas_historia": 3562,
+  "origen": "2026-05",
+  "horizonte": 6,
+  "respaldos": 0,
+  "familias": {
+    "ETS": 13,
+    "REFERENCIA": 2,
+    "SARIMA": 11
+  },
+  "objetivos_demo_consultados": false,
+  "metricas_demo_calculadas": false,
+  "seleccion_intacta": true,
+  "segundos": 12.17200000000048
+}

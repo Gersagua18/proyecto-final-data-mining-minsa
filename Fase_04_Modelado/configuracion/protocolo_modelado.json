@@ -1,0 +1,242 @@
+{
+  "version": "2.0",
+  "fecha_diseno": "2026-11-30",
+  "corte_fuente": "2026-05-31",
+  "source_sha256": "9872da47c0b39e086176ef88cb0b283594f206033f0f8c5f1a82a72aa159705a",
+  "tarea": "Pronóstico mensual de conteos",
+  "horizonte": 6,
+  "niveles": [
+    "departamental",
+    "nacional"
+  ],
+  "ventanas_seleccion": [
+    "V2024_S1",
+    "V2024_S2"
+  ],
+  "ultimo_mes_permitido_entrenamiento": "2024-12",
+  "candidatos": [
+    {
+      "id": "REF_12",
+      "familia": "REFERENCIA",
+      "descripcion": "Mismo mes del año anterior"
+    },
+    {
+      "id": "ETS_A_N_A",
+      "familia": "ETS",
+      "error": "add",
+      "trend": null,
+      "damped_trend": false,
+      "seasonal": "add",
+      "periodo": 12
+    },
+    {
+      "id": "ETS_A_A_A",
+      "familia": "ETS",
+      "error": "add",
+      "trend": "add",
+      "damped_trend": false,
+      "seasonal": "add",
+      "periodo": 12
+    },
+    {
+      "id": "ETS_A_Ad_A",
+      "familia": "ETS",
+      "error": "add",
+      "trend": "add",
+      "damped_trend": true,
+      "seasonal": "add",
+      "periodo": 12
+    },
+    {
+      "id": "ETS_M_N_M",
+      "familia": "ETS",
+      "error": "mul",
+      "trend": null,
+      "damped_trend": false,
+      "seasonal": "mul",
+      "periodo": 12
+    },
+    {
+      "id": "ETS_M_A_M",
+      "familia": "ETS",
+      "error": "mul",
+      "trend": "add",
+      "damped_trend": false,
+      "seasonal": "mul",
+      "periodo": 12
+    },
+    {
+      "id": "ETS_M_Ad_M",
+      "familia": "ETS",
+      "error": "mul",
+      "trend": "add",
+      "damped_trend": true,
+      "seasonal": "mul",
+      "periodo": 12
+    },
+    {
+      "id": "SARIMA_01",
+      "familia": "SARIMA",
+      "order": [
+        0,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        1,
+        1,
+        12
+      ],
+      "trend": "n"
+    },
+    {
+      "id": "SARIMA_02",
+      "familia": "SARIMA",
+      "order": [
+        1,
+        1,
+        0
+      ],
+      "seasonal_order": [
+        0,
+        1,
+        1,
+        12
+      ],
+      "trend": "n"
+    },
+    {
+      "id": "SARIMA_03",
+      "familia": "SARIMA",
+      "order": [
+        1,
+        0,
+        0
+      ],
+      "seasonal_order": [
+        1,
+        0,
+        0,
+        12
+      ],
+      "trend": "c"
+    },
+    {
+      "id": "SARIMA_04",
+      "familia": "SARIMA",
+      "order": [
+        1,
+        0,
+        1
+      ],
+      "seasonal_order": [
+        1,
+        0,
+        0,
+        12
+      ],
+      "trend": "c"
+    },
+    {
+      "id": "SARIMA_05",
+      "familia": "SARIMA",
+      "order": [
+        0,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        1,
+        0,
+        0,
+        12
+      ],
+      "trend": "n"
+    },
+    {
+      "id": "SARIMA_06",
+      "familia": "SARIMA",
+      "order": [
+        1,
+        1,
+        0
+      ],
+      "seasonal_order": [
+        1,
+        0,
+        0,
+        12
+      ],
+      "trend": "n"
+    },
+    {
+      "id": "SARIMA_07",
+      "familia": "SARIMA",
+      "order": [
+        0,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        0,
+        1,
+        12
+      ],
+      "trend": "n"
+    },
+    {
+      "id": "SARIMA_08",
+      "familia": "SARIMA",
+      "order": [
+        1,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        1,
+        1,
+        12
+      ],
+      "trend": "n"
+    }
+  ],
+  "regla_seleccion": "Candidato completo y convergente en las dos ventanas; menor WAPE 2024 que referencia, desempate por MAE, complejidad y código. Si no mejora, referencia.",
+  "complejidad": {
+    "REFERENCIA": 0,
+    "ETS": "2 + indicador de tendencia + indicador de amortiguación",
+    "SARIMA": "p+q+P+Q+d+D+indicador de constante"
+  },
+  "no_negatividad": "max(pronóstico,0), sin redondear para métricas; mismo criterio para todos",
+  "escalado_numerico": "Cada ajuste usa y/media(historia de ese origen), mínimo divisor 1; se devuelve a conteos.",
+  "intervalos": {
+    "nivel_nominal": 0.95,
+    "ets": "2000 simulaciones condicionales con semilla por serie/ventana",
+    "sarima": "get_forecast + conf_int(.05)",
+    "referencia": "Normal aproximado con RMSE de diferencias estacionales históricas",
+    "limites": "Recortar en cero y ampliar para contener el pronóstico; no incluyen incertidumbre de parámetros."
+  },
+  "optimizacion": {
+    "ETS_maxiter": 500,
+    "SARIMA_metodo": "lbfgs",
+    "SARIMA_maxiter": 200,
+    "no_convergencia": "No elegible; registrar el fallo sin modificar búsqueda"
+  },
+  "refit_final": "Configuración ganadora hasta diciembre 2024; si falla el ajuste o el pronóstico con intervalos, referencia. Durante fase 5 se mantiene configuración y misma regla de respaldo, sin nueva búsqueda.",
+  "reserva": "No leer objetivos T2025_S1, T2025_S2 o C2026_PARCIAL; no calcular métricas de esos períodos.",
+  "pronosticos_reservados": "Se pueden guardar enero-junio 2025 sin objetivos, para transferencia a fase 5.",
+  "limite": "Backtest retrospectivo sobre corte fijo mayo 2026; disponibilidad histórica real no verificable.",
+  "paquetes": {
+    "statsmodels": "0.14.5",
+    "scipy": "1.13.1",
+    "patsy": "1.0.1"
+  },
+  "semilla": 42,
+  "repeticiones_intervalos": 2000,
+  "tolerancia_mejora_wape": 1e-09,
+  "antecedente": "Se conserva el diseño de comparación previo; se ejecuta nuevamente sobre los productos de la fase 3 revisada. El antecedente seleccionó con 2024; no se acredita un estudio preregistrado ni validación externa.",
+  "control_informacion": "Solo historias y objetivos V2024_S1/V2024_S2. Prohibida lectura de paneles completos y ventanas 2025/2026 en esta ejecución.",
+  "diagnostico": "Ljung-Box a rezagos 12 y 24; p+q+P+Q grados en SARIMA, cero en ETS como alerta exploratoria aproximada, sin filtro de selección ni afirmación de ruido blanco."
+}

@@ -1,0 +1,6 @@
+﻿"regla","proceso","accion","afectados","unidad","registros_eliminados"
+"L01","Lectura estructural","Interpretar separadores adicionales en ocupación para recuperar la estructura de 22 campos",402,"líneas",0
+"L02","Espacios de campos seleccionados","Eliminar espacios laterales solo en año, mes y domicilio antes de validar",0,"celdas",0
+"L03","Año y mes","Comprobar formato y rango dentro del corte; no corregir por suposición",0,"valores inválidos",0
+"L04","Domicilio desconocido","Conservar aparte, sin imputar ni redistribuir",9181,"registros",0
+"L05","Atributos clínicos y duplicación","No filtrar nacimientos por peso, talla, edad o coincidencia de atributos",0,"registros eliminados",0

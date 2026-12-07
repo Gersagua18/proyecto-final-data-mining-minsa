@@ -1,0 +1,1844 @@
+{
+  "fecha_revision": "2026-11-30",
+  "fuente": "DATOS_ABIERTOS_CNV_31052026.CSV",
+  "bytes": 857244174,
+  "sha256": "9872da47c0b39e086176ef88cb0b283594f206033f0f8c5f1a82a72aa159705a",
+  "registros": 5065065,
+  "variables": [
+    "FecNac_Año",
+    "FecNac_Mes",
+    "PESO_NACIDO",
+    "TALLA_NACIDO",
+    "DUR_EMB_PARTO",
+    "Condicion_Parto",
+    "sexo_nacido",
+    "Tipo_Parto",
+    "Edad_Madre",
+    "Estado_Civil",
+    "Nivel_Intrucción_Madre",
+    "DESC_OCUPACION",
+    "Num_embar_madre",
+    "Hijos_vivo_madre",
+    "Hijos_fallec_madre",
+    "nacmuer_abort_madre",
+    "Pais_Madre",
+    "IdUbigeoInei",
+    "Ipress",
+    "Lugar_Nacido",
+    "Atiende_Parto",
+    "Financiador_Parto"
+  ],
+  "meses": 137,
+  "primer_mes": "2015-01",
+  "ultimo_mes": "2026-05",
+  "anomalias_estructura": 402,
+  "lineas_vacias": 0,
+  "fechas_invalidas": 0,
+  "territorio_identificado": 5055884,
+  "territorio_desconocido": 9181,
+  "celdas": 111431430,
+  "calidad": [
+    {
+      "variable": "FecNac_Año",
+      "distintos_originales": 12,
+      "distintos_interpretados": 12,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 0,
+      "sin_informacion": 0,
+      "porcentaje_sin_informacion": 0.0,
+      "completitud_pct": 100.0,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "FecNac_Mes",
+      "distintos_originales": 12,
+      "distintos_interpretados": 12,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 0,
+      "sin_informacion": 0,
+      "porcentaje_sin_informacion": 0.0,
+      "completitud_pct": 100.0,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "PESO_NACIDO",
+      "distintos_originales": 5166,
+      "distintos_interpretados": 5166,
+      "vacios": 0,
+      "menos_uno": 1338,
+      "ignorado": 0,
+      "sin_informacion": 1338,
+      "porcentaje_sin_informacion": 0.026416245398627657,
+      "completitud_pct": 99.97358375460138,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "TALLA_NACIDO",
+      "distintos_originales": 431,
+      "distintos_interpretados": 431,
+      "vacios": 0,
+      "menos_uno": 4811,
+      "ignorado": 0,
+      "sin_informacion": 4811,
+      "porcentaje_sin_informacion": 0.09498397355216567,
+      "completitud_pct": 99.90501602644784,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "DUR_EMB_PARTO",
+      "distintos_originales": 26,
+      "distintos_interpretados": 26,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 0,
+      "sin_informacion": 0,
+      "porcentaje_sin_informacion": 0.0,
+      "completitud_pct": 100.0,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "Condicion_Parto",
+      "distintos_originales": 4,
+      "distintos_interpretados": 4,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 16060,
+      "sin_informacion": 16060,
+      "porcentaje_sin_informacion": 0.3170739171165622,
+      "completitud_pct": 99.68292608288344,
+      "espacios_laterales": 0,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    },
+    {
+      "variable": "sexo_nacido",
+      "distintos_originales": 3,
+      "distintos_interpretados": 3,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 193,
+      "sin_informacion": 193,
+      "porcentaje_sin_informacion": 0.0038104150687108657,
+      "completitud_pct": 99.99618958493129,
+      "espacios_laterales": 0,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    },
+    {
+      "variable": "Tipo_Parto",
+      "distintos_originales": 5,
+      "distintos_interpretados": 5,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 8809,
+      "sin_informacion": 8809,
+      "porcentaje_sin_informacion": 0.17391682041592754,
+      "completitud_pct": 99.82608317958407,
+      "espacios_laterales": 0,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    },
+    {
+      "variable": "Edad_Madre",
+      "distintos_originales": 61,
+      "distintos_interpretados": 61,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 0,
+      "sin_informacion": 0,
+      "porcentaje_sin_informacion": 0.0,
+      "completitud_pct": 100.0,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "Estado_Civil",
+      "distintos_originales": 7,
+      "distintos_interpretados": 7,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 209114,
+      "sin_informacion": 209114,
+      "porcentaje_sin_informacion": 4.128555112323337,
+      "completitud_pct": 95.87144488767666,
+      "espacios_laterales": 0,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    },
+    {
+      "variable": "Nivel_Intrucción_Madre",
+      "distintos_originales": 11,
+      "distintos_interpretados": 11,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 2776,
+      "sin_informacion": 2776,
+      "porcentaje_sin_informacion": 0.05480679912301224,
+      "completitud_pct": 99.94519320087699,
+      "espacios_laterales": 0,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    },
+    {
+      "variable": "DESC_OCUPACION",
+      "distintos_originales": 2895,
+      "distintos_interpretados": 2895,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 3,
+      "sin_informacion": 3,
+      "porcentaje_sin_informacion": 5.922924977270776e-05,
+      "completitud_pct": 99.99994077075023,
+      "espacios_laterales": 0,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    },
+    {
+      "variable": "Num_embar_madre",
+      "distintos_originales": 6,
+      "distintos_interpretados": 6,
+      "vacios": 0,
+      "menos_uno": 51354,
+      "ignorado": 0,
+      "sin_informacion": 51354,
+      "porcentaje_sin_informacion": 1.0138862976092113,
+      "completitud_pct": 98.9861137023908,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "Hijos_vivo_madre",
+      "distintos_originales": 6,
+      "distintos_interpretados": 6,
+      "vacios": 0,
+      "menos_uno": 39060,
+      "ignorado": 0,
+      "sin_informacion": 39060,
+      "porcentaje_sin_informacion": 0.771164832040655,
+      "completitud_pct": 99.22883516795935,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "Hijos_fallec_madre",
+      "distintos_originales": 6,
+      "distintos_interpretados": 6,
+      "vacios": 0,
+      "menos_uno": 4912089,
+      "ignorado": 0,
+      "sin_informacion": 4912089,
+      "porcentaje_sin_informacion": 96.97978209559008,
+      "completitud_pct": 3.020217904409914,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "nacmuer_abort_madre",
+      "distintos_originales": 13,
+      "distintos_interpretados": 13,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 430066,
+      "sin_informacion": 430066,
+      "porcentaje_sin_informacion": 8.490828844249778,
+      "completitud_pct": 91.50917115575022,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "Pais_Madre",
+      "distintos_originales": 127,
+      "distintos_interpretados": 127,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 0,
+      "sin_informacion": 0,
+      "porcentaje_sin_informacion": 0.0,
+      "completitud_pct": 100.0,
+      "espacios_laterales": 5064324,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    },
+    {
+      "variable": "IdUbigeoInei",
+      "distintos_originales": 1893,
+      "distintos_interpretados": 1893,
+      "vacios": 0,
+      "menos_uno": 9181,
+      "ignorado": 0,
+      "sin_informacion": 9181,
+      "porcentaje_sin_informacion": 0.1812612473877433,
+      "completitud_pct": 99.81873875261226,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "Ipress",
+      "distintos_originales": 2400,
+      "distintos_interpretados": 2400,
+      "vacios": 0,
+      "menos_uno": 1,
+      "ignorado": 0,
+      "sin_informacion": 1,
+      "porcentaje_sin_informacion": 1.9743083257569252e-05,
+      "completitud_pct": 99.99998025691674,
+      "espacios_laterales": 0,
+      "errores_formato_regla": 0,
+      "validos_formales_no_missing_pct": 100.0
+    },
+    {
+      "variable": "Lugar_Nacido",
+      "distintos_originales": 6,
+      "distintos_interpretados": 6,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 254,
+      "sin_informacion": 254,
+      "porcentaje_sin_informacion": 0.00501474314742259,
+      "completitud_pct": 99.99498525685257,
+      "espacios_laterales": 0,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    },
+    {
+      "variable": "Atiende_Parto",
+      "distintos_originales": 13,
+      "distintos_interpretados": 13,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 4706,
+      "sin_informacion": 4706,
+      "porcentaje_sin_informacion": 0.0929109498101209,
+      "completitud_pct": 99.90708905018988,
+      "espacios_laterales": 0,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    },
+    {
+      "variable": "Financiador_Parto",
+      "distintos_originales": 9,
+      "distintos_interpretados": 9,
+      "vacios": 0,
+      "menos_uno": 0,
+      "ignorado": 40771,
+      "sin_informacion": 40771,
+      "porcentaje_sin_informacion": 0.8049452474943559,
+      "completitud_pct": 99.19505475250564,
+      "espacios_laterales": 0,
+      "errores_formato_regla": null,
+      "validos_formales_no_missing_pct": null
+    }
+  ],
+  "estadisticas": {
+    "PESO_NACIDO": {
+      "n": 5063727,
+      "media": 3248.042037218831,
+      "minimo": 30.0,
+      "q1": 2970.0,
+      "mediana": 3270.0,
+      "q3": 3576.0,
+      "maximo": 8000.0,
+      "iqr": 606.0,
+      "limite_inferior": 2061.0,
+      "limite_superior": 4485.0,
+      "bigote_inferior": 2061.0,
+      "bigote_superior": 4485.0,
+      "alertas_iqr": 156281,
+      "porcentaje_alertas": 3.0862840749511182,
+      "desviacion": 526.1917945351665
+    },
+    "TALLA_NACIDO": {
+      "n": 5060254,
+      "media": 49.142912015879034,
+      "minimo": 22.0,
+      "q1": 48.0,
+      "mediana": 49.5,
+      "q3": 50.5,
+      "maximo": 5334.0,
+      "iqr": 2.5,
+      "limite_inferior": 44.25,
+      "limite_superior": 54.25,
+      "bigote_inferior": 44.3,
+      "bigote_superior": 54.2,
+      "alertas_iqr": 207287,
+      "porcentaje_alertas": 4.096375399337662,
+      "desviacion": 5.1895249847964635
+    },
+    "DUR_EMB_PARTO": {
+      "n": 5065065,
+      "media": 38.611518114772466,
+      "minimo": 3.0,
+      "q1": 38.0,
+      "mediana": 39.0,
+      "q3": 40.0,
+      "maximo": 99.0,
+      "iqr": 2.0,
+      "limite_inferior": 35.0,
+      "limite_superior": 43.0,
+      "bigote_inferior": 35.0,
+      "bigote_superior": 43.0,
+      "alertas_iqr": 129818,
+      "porcentaje_alertas": 2.563007582331125,
+      "desviacion": 1.7223448061577984
+    },
+    "Edad_Madre": {
+      "n": 5065065,
+      "media": 27.820839021809196,
+      "minimo": 0.0,
+      "q1": 22.0,
+      "mediana": 28.0,
+      "q3": 33.0,
+      "maximo": 61.0,
+      "iqr": 11.0,
+      "limite_inferior": 5.5,
+      "limite_superior": 49.5,
+      "bigote_inferior": 7.0,
+      "bigote_superior": 49.0,
+      "alertas_iqr": 921,
+      "porcentaje_alertas": 0.01818337968022128,
+      "desviacion": 6.934385082748267
+    }
+  },
+  "departamentos": [
+    {
+      "codigo": "01",
+      "departamento": "Amazonas",
+      "registros": 61973,
+      "porcentaje_total": 1.2235380987213391,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 49398,
+      "participacion_entrenamiento_pct": 1.1958348402914856
+    },
+    {
+      "codigo": "02",
+      "departamento": "Áncash",
+      "registros": 185090,
+      "porcentaje_total": 3.6542472801434926,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 150469,
+      "participacion_entrenamiento_pct": 3.642578091902902
+    },
+    {
+      "codigo": "03",
+      "departamento": "Apurímac",
+      "registros": 81224,
+      "porcentaje_total": 1.6036121945128048,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 66637,
+      "participacion_entrenamiento_pct": 1.6131593637901074
+    },
+    {
+      "codigo": "04",
+      "departamento": "Arequipa",
+      "registros": 217347,
+      "porcentaje_total": 4.291099916782904,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 179683,
+      "participacion_entrenamiento_pct": 4.349795368397405
+    },
+    {
+      "codigo": "05",
+      "departamento": "Ayacucho",
+      "registros": 123186,
+      "porcentaje_total": 2.432071454166926,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 103183,
+      "participacion_entrenamiento_pct": 2.497870892056285
+    },
+    {
+      "codigo": "06",
+      "departamento": "Cajamarca",
+      "registros": 229186,
+      "porcentaje_total": 4.524838279469266,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 182425,
+      "participacion_entrenamiento_pct": 4.416174151588613
+    },
+    {
+      "codigo": "07",
+      "departamento": "Callao",
+      "registros": 162564,
+      "porcentaje_total": 3.209514586683488,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 135404,
+      "participacion_entrenamiento_pct": 3.2778821149606934
+    },
+    {
+      "codigo": "08",
+      "departamento": "Cusco",
+      "registros": 229383,
+      "porcentaje_total": 4.528727666871007,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 189027,
+      "participacion_entrenamiento_pct": 4.575996444305005
+    },
+    {
+      "codigo": "09",
+      "departamento": "Huancavelica",
+      "registros": 77708,
+      "porcentaje_total": 1.5341955137791914,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 65641,
+      "participacion_entrenamiento_pct": 1.5890480333530388
+    },
+    {
+      "codigo": "10",
+      "departamento": "Huánuco",
+      "registros": 163649,
+      "porcentaje_total": 3.23093583201795,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 133743,
+      "participacion_entrenamiento_pct": 3.237672356069156
+    },
+    {
+      "codigo": "11",
+      "departamento": "Ica",
+      "registros": 160756,
+      "porcentaje_total": 3.1738190921538028,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 130364,
+      "participacion_entrenamiento_pct": 3.155872972989984
+    },
+    {
+      "codigo": "12",
+      "departamento": "Junín",
+      "registros": 219941,
+      "porcentaje_total": 4.3423134747530385,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 175635,
+      "participacion_entrenamiento_pct": 4.251800724211407
+    },
+    {
+      "codigo": "13",
+      "departamento": "La Libertad",
+      "registros": 280601,
+      "porcentaje_total": 5.53992890515719,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 225084,
+      "participacion_entrenamiento_pct": 5.448870180820453
+    },
+    {
+      "codigo": "14",
+      "departamento": "Lambayeque",
+      "registros": 185739,
+      "porcentaje_total": 3.6670605411776553,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 150162,
+      "participacion_entrenamiento_pct": 3.635146185834448
+    },
+    {
+      "codigo": "15",
+      "departamento": "Lima",
+      "registros": 1492775,
+      "porcentaje_total": 29.47198110981794,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 1245005,
+      "participacion_entrenamiento_pct": 30.139284087151324
+    },
+    {
+      "codigo": "16",
+      "departamento": "Loreto",
+      "registros": 218290,
+      "porcentaje_total": 4.309717644294792,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 172521,
+      "participacion_entrenamiento_pct": 4.176416504350933
+    },
+    {
+      "codigo": "17",
+      "departamento": "Madre de Dios",
+      "registros": 38593,
+      "porcentaje_total": 0.7619448121593702,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 29293,
+      "participacion_entrenamiento_pct": 0.7091297213785678
+    },
+    {
+      "codigo": "18",
+      "departamento": "Moquegua",
+      "registros": 26055,
+      "porcentaje_total": 0.5144060342759669,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 21538,
+      "participacion_entrenamiento_pct": 0.5213954166200659
+    },
+    {
+      "codigo": "19",
+      "departamento": "Pasco",
+      "registros": 51971,
+      "porcentaje_total": 1.0260677799791316,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 43020,
+      "participacion_entrenamiento_pct": 1.041435176107124
+    },
+    {
+      "codigo": "20",
+      "departamento": "Piura",
+      "registros": 297186,
+      "porcentaje_total": 5.867367940983976,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 235959,
+      "participacion_entrenamiento_pct": 5.712133954417966
+    },
+    {
+      "codigo": "21",
+      "departamento": "Puno",
+      "registros": 166838,
+      "porcentaje_total": 3.293896524526339,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 138307,
+      "participacion_entrenamiento_pct": 3.348158412409298
+    },
+    {
+      "codigo": "22",
+      "departamento": "San Martín",
+      "registros": 163488,
+      "porcentaje_total": 3.227757195613482,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 130745,
+      "participacion_entrenamiento_pct": 3.1650962831270557
+    },
+    {
+      "codigo": "23",
+      "departamento": "Tacna",
+      "registros": 46043,
+      "porcentaje_total": 0.9090307824282611,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 38263,
+      "participacion_entrenamiento_pct": 0.9262769442907226
+    },
+    {
+      "codigo": "24",
+      "departamento": "Tumbes",
+      "registros": 43421,
+      "porcentaje_total": 0.8572644181269145,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 35056,
+      "participacion_entrenamiento_pct": 0.8486413652629321
+    },
+    {
+      "codigo": "25",
+      "departamento": "Ucayali",
+      "registros": 132877,
+      "porcentaje_total": 2.6234016740160295,
+      "meses_observados": 137,
+      "meses_esperados": 137,
+      "meses_ausentes": 0,
+      "registros_entrenamiento": 104276,
+      "participacion_entrenamiento_pct": 2.524330414313028
+    }
+  ],
+  "anual": [
+    {
+      "anio": "2015",
+      "registros": 417414,
+      "meses": 12,
+      "variacion_pct": ""
+    },
+    {
+      "anio": "2016",
+      "registros": 459738,
+      "meses": 12,
+      "variacion_pct": 10.139573660682201
+    },
+    {
+      "anio": "2017",
+      "registros": 480488,
+      "meses": 12,
+      "variacion_pct": 4.513440263802426
+    },
+    {
+      "anio": "2018",
+      "registros": 494035,
+      "meses": 12,
+      "variacion_pct": 2.819425250994822
+    },
+    {
+      "anio": "2019",
+      "registros": 485271,
+      "meses": 12,
+      "variacion_pct": -1.7739633831611121
+    },
+    {
+      "anio": "2020",
+      "registros": 461754,
+      "meses": 12,
+      "variacion_pct": -4.846158126078006
+    },
+    {
+      "anio": "2021",
+      "registros": 462658,
+      "meses": 12,
+      "variacion_pct": 0.19577523962975957
+    },
+    {
+      "anio": "2022",
+      "registros": 466046,
+      "meses": 12,
+      "variacion_pct": 0.732290374315369
+    },
+    {
+      "anio": "2023",
+      "registros": 410495,
+      "meses": 12,
+      "variacion_pct": -11.919638833934847
+    },
+    {
+      "anio": "2024",
+      "registros": 390092,
+      "meses": 12,
+      "variacion_pct": -4.970340686244656
+    },
+    {
+      "anio": "2025",
+      "registros": 376837,
+      "meses": 12,
+      "variacion_pct": -3.3979163889544006
+    },
+    {
+      "anio": "2026",
+      "registros": 160237,
+      "meses": 5,
+      "variacion_pct": ""
+    }
+  ],
+  "mensual": [
+    {
+      "periodo": "2015-01",
+      "registros": 32402,
+      "domicilio_desconocido": 60,
+      "porcentaje_desconocido": 0.1851737547064996,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-02",
+      "registros": 30354,
+      "domicilio_desconocido": 63,
+      "porcentaje_desconocido": 0.20755089938723068,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-03",
+      "registros": 34445,
+      "domicilio_desconocido": 74,
+      "porcentaje_desconocido": 0.21483524459282916,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-04",
+      "registros": 33104,
+      "domicilio_desconocido": 64,
+      "porcentaje_desconocido": 0.1933301111648139,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-05",
+      "registros": 34286,
+      "domicilio_desconocido": 61,
+      "porcentaje_desconocido": 0.177915184040133,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-06",
+      "registros": 33947,
+      "domicilio_desconocido": 52,
+      "porcentaje_desconocido": 0.1531799569917813,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-07",
+      "registros": 35268,
+      "domicilio_desconocido": 72,
+      "porcentaje_desconocido": 0.20415107179312691,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-08",
+      "registros": 35468,
+      "domicilio_desconocido": 65,
+      "porcentaje_desconocido": 0.18326378707567384,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-09",
+      "registros": 37999,
+      "domicilio_desconocido": 66,
+      "porcentaje_desconocido": 0.17368878128371798,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-10",
+      "registros": 37305,
+      "domicilio_desconocido": 57,
+      "porcentaje_desconocido": 0.1527945315641335,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-11",
+      "registros": 36007,
+      "domicilio_desconocido": 68,
+      "porcentaje_desconocido": 0.18885216763407114,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2015-12",
+      "registros": 36829,
+      "domicilio_desconocido": 60,
+      "porcentaje_desconocido": 0.16291509408346683,
+      "variacion_interanual_pct": ""
+    },
+    {
+      "periodo": "2016-01",
+      "registros": 38690,
+      "domicilio_desconocido": 61,
+      "porcentaje_desconocido": 0.15766347893512536,
+      "variacion_interanual_pct": 19.406209493241157
+    },
+    {
+      "periodo": "2016-02",
+      "registros": 37996,
+      "domicilio_desconocido": 57,
+      "porcentaje_desconocido": 0.15001579113590904,
+      "variacion_interanual_pct": 25.176253541543126
+    },
+    {
+      "periodo": "2016-03",
+      "registros": 39695,
+      "domicilio_desconocido": 64,
+      "porcentaje_desconocido": 0.16122937397657136,
+      "variacion_interanual_pct": 15.241689650166933
+    },
+    {
+      "periodo": "2016-04",
+      "registros": 39448,
+      "domicilio_desconocido": 73,
+      "porcentaje_desconocido": 0.18505374163455687,
+      "variacion_interanual_pct": 19.16384726921218
+    },
+    {
+      "periodo": "2016-05",
+      "registros": 38620,
+      "domicilio_desconocido": 75,
+      "porcentaje_desconocido": 0.19419989642672192,
+      "variacion_interanual_pct": 12.640727993933384
+    },
+    {
+      "periodo": "2016-06",
+      "registros": 37976,
+      "domicilio_desconocido": 66,
+      "porcentaje_desconocido": 0.17379397514219508,
+      "variacion_interanual_pct": 11.868500898459363
+    },
+    {
+      "periodo": "2016-07",
+      "registros": 38850,
+      "domicilio_desconocido": 67,
+      "porcentaje_desconocido": 0.17245817245817247,
+      "variacion_interanual_pct": 10.156515821708064
+    },
+    {
+      "periodo": "2016-08",
+      "registros": 38560,
+      "domicilio_desconocido": 71,
+      "porcentaje_desconocido": 0.1841286307053942,
+      "variacion_interanual_pct": 8.7177173790459
+    },
+    {
+      "periodo": "2016-09",
+      "registros": 39136,
+      "domicilio_desconocido": 70,
+      "porcentaje_desconocido": 0.17886345053147998,
+      "variacion_interanual_pct": 2.992184004842233
+    },
+    {
+      "periodo": "2016-10",
+      "registros": 37267,
+      "domicilio_desconocido": 74,
+      "porcentaje_desconocido": 0.1985670968953766,
+      "variacion_interanual_pct": -0.10186302104275566
+    },
+    {
+      "periodo": "2016-11",
+      "registros": 35709,
+      "domicilio_desconocido": 64,
+      "porcentaje_desconocido": 0.1792265255257778,
+      "variacion_interanual_pct": -0.8276168522787236
+    },
+    {
+      "periodo": "2016-12",
+      "registros": 37791,
+      "domicilio_desconocido": 71,
+      "porcentaje_desconocido": 0.18787542007356248,
+      "variacion_interanual_pct": 2.6120720084715847
+    },
+    {
+      "periodo": "2017-01",
+      "registros": 40340,
+      "domicilio_desconocido": 53,
+      "porcentaje_desconocido": 0.13138324243926625,
+      "variacion_interanual_pct": 4.264667872835358
+    },
+    {
+      "periodo": "2017-02",
+      "registros": 38611,
+      "domicilio_desconocido": 50,
+      "porcentaje_desconocido": 0.1294967755302893,
+      "variacion_interanual_pct": 1.6185914306769134
+    },
+    {
+      "periodo": "2017-03",
+      "registros": 43403,
+      "domicilio_desconocido": 50,
+      "porcentaje_desconocido": 0.11519941017901988,
+      "variacion_interanual_pct": 9.341226854767603
+    },
+    {
+      "periodo": "2017-04",
+      "registros": 41059,
+      "domicilio_desconocido": 64,
+      "porcentaje_desconocido": 0.15587325555907353,
+      "variacion_interanual_pct": 4.083857229770838
+    },
+    {
+      "periodo": "2017-05",
+      "registros": 41634,
+      "domicilio_desconocido": 67,
+      "porcentaje_desconocido": 0.16092616611423355,
+      "variacion_interanual_pct": 7.804246504401864
+    },
+    {
+      "periodo": "2017-06",
+      "registros": 39810,
+      "domicilio_desconocido": 59,
+      "porcentaje_desconocido": 0.14820396885204723,
+      "variacion_interanual_pct": 4.829365915314936
+    },
+    {
+      "periodo": "2017-07",
+      "registros": 40236,
+      "domicilio_desconocido": 65,
+      "porcentaje_desconocido": 0.16154687344666468,
+      "variacion_interanual_pct": 3.5675675675675675
+    },
+    {
+      "periodo": "2017-08",
+      "registros": 39799,
+      "domicilio_desconocido": 73,
+      "porcentaje_desconocido": 0.18342169401241237,
+      "variacion_interanual_pct": 3.2131742738589213
+    },
+    {
+      "periodo": "2017-09",
+      "registros": 40194,
+      "domicilio_desconocido": 65,
+      "porcentaje_desconocido": 0.16171567895705827,
+      "variacion_interanual_pct": 2.7033932951757973
+    },
+    {
+      "periodo": "2017-10",
+      "registros": 39329,
+      "domicilio_desconocido": 56,
+      "porcentaje_desconocido": 0.14238856823209337,
+      "variacion_interanual_pct": 5.5330453215981965
+    },
+    {
+      "periodo": "2017-11",
+      "registros": 37446,
+      "domicilio_desconocido": 57,
+      "porcentaje_desconocido": 0.1522191956417241,
+      "variacion_interanual_pct": 4.8643199193480635
+    },
+    {
+      "periodo": "2017-12",
+      "registros": 38627,
+      "domicilio_desconocido": 67,
+      "porcentaje_desconocido": 0.17345380174489347,
+      "variacion_interanual_pct": 2.212166918049271
+    },
+    {
+      "periodo": "2018-01",
+      "registros": 41902,
+      "domicilio_desconocido": 83,
+      "porcentaje_desconocido": 0.19808123717245,
+      "variacion_interanual_pct": 3.8720872583044126
+    },
+    {
+      "periodo": "2018-02",
+      "registros": 39760,
+      "domicilio_desconocido": 76,
+      "porcentaje_desconocido": 0.19114688128772636,
+      "variacion_interanual_pct": 2.975835901686048
+    },
+    {
+      "periodo": "2018-03",
+      "registros": 44521,
+      "domicilio_desconocido": 86,
+      "porcentaje_desconocido": 0.19316726937849554,
+      "variacion_interanual_pct": 2.5758588116028847
+    },
+    {
+      "periodo": "2018-04",
+      "registros": 42373,
+      "domicilio_desconocido": 82,
+      "porcentaje_desconocido": 0.1935194581455172,
+      "variacion_interanual_pct": 3.2002727781972284
+    },
+    {
+      "periodo": "2018-05",
+      "registros": 42842,
+      "domicilio_desconocido": 95,
+      "porcentaje_desconocido": 0.2217450165725223,
+      "variacion_interanual_pct": 2.901474756208868
+    },
+    {
+      "periodo": "2018-06",
+      "registros": 40541,
+      "domicilio_desconocido": 86,
+      "porcentaje_desconocido": 0.2121309291828026,
+      "variacion_interanual_pct": 1.8362220547601105
+    },
+    {
+      "periodo": "2018-07",
+      "registros": 41606,
+      "domicilio_desconocido": 98,
+      "porcentaje_desconocido": 0.2355429505359804,
+      "variacion_interanual_pct": 3.4049110249527788
+    },
+    {
+      "periodo": "2018-08",
+      "registros": 40996,
+      "domicilio_desconocido": 98,
+      "porcentaje_desconocido": 0.2390477119718997,
+      "variacion_interanual_pct": 3.007613256614488
+    },
+    {
+      "periodo": "2018-09",
+      "registros": 41772,
+      "domicilio_desconocido": 126,
+      "porcentaje_desconocido": 0.30163746049985635,
+      "variacion_interanual_pct": 3.9259590983728914
+    },
+    {
+      "periodo": "2018-10",
+      "registros": 40601,
+      "domicilio_desconocido": 117,
+      "porcentaje_desconocido": 0.2881702421122632,
+      "variacion_interanual_pct": 3.234254621271835
+    },
+    {
+      "periodo": "2018-11",
+      "registros": 36948,
+      "domicilio_desconocido": 86,
+      "porcentaje_desconocido": 0.23275955396773845,
+      "variacion_interanual_pct": -1.329915077711905
+    },
+    {
+      "periodo": "2018-12",
+      "registros": 40173,
+      "domicilio_desconocido": 72,
+      "porcentaje_desconocido": 0.17922485251288178,
+      "variacion_interanual_pct": 4.002381753695602
+    },
+    {
+      "periodo": "2019-01",
+      "registros": 42088,
+      "domicilio_desconocido": 92,
+      "porcentaje_desconocido": 0.21858962174491542,
+      "variacion_interanual_pct": 0.4438928929406711
+    },
+    {
+      "periodo": "2019-02",
+      "registros": 38991,
+      "domicilio_desconocido": 82,
+      "porcentaje_desconocido": 0.2103049421661409,
+      "variacion_interanual_pct": -1.9341046277665996
+    },
+    {
+      "periodo": "2019-03",
+      "registros": 43632,
+      "domicilio_desconocido": 85,
+      "porcentaje_desconocido": 0.19481114778144482,
+      "variacion_interanual_pct": -1.9968104939242155
+    },
+    {
+      "periodo": "2019-04",
+      "registros": 41256,
+      "domicilio_desconocido": 91,
+      "porcentaje_desconocido": 0.22057397711847973,
+      "variacion_interanual_pct": -2.6361126188846673
+    },
+    {
+      "periodo": "2019-05",
+      "registros": 42238,
+      "domicilio_desconocido": 80,
+      "porcentaje_desconocido": 0.18940290733462758,
+      "variacion_interanual_pct": -1.409831473787405
+    },
+    {
+      "periodo": "2019-06",
+      "registros": 39856,
+      "domicilio_desconocido": 72,
+      "porcentaje_desconocido": 0.18065034122842233,
+      "variacion_interanual_pct": -1.689647517328137
+    },
+    {
+      "periodo": "2019-07",
+      "registros": 40294,
+      "domicilio_desconocido": 89,
+      "porcentaje_desconocido": 0.22087655730381694,
+      "variacion_interanual_pct": -3.153391337787819
+    },
+    {
+      "periodo": "2019-08",
+      "registros": 39729,
+      "domicilio_desconocido": 87,
+      "porcentaje_desconocido": 0.21898361398474667,
+      "variacion_interanual_pct": -3.0905454190652746
+    },
+    {
+      "periodo": "2019-09",
+      "registros": 41109,
+      "domicilio_desconocido": 83,
+      "porcentaje_desconocido": 0.20190225984577587,
+      "variacion_interanual_pct": -1.5871875897730536
+    },
+    {
+      "periodo": "2019-10",
+      "registros": 39382,
+      "domicilio_desconocido": 74,
+      "porcentaje_desconocido": 0.18790310294042964,
+      "variacion_interanual_pct": -3.002389103716657
+    },
+    {
+      "periodo": "2019-11",
+      "registros": 37143,
+      "domicilio_desconocido": 72,
+      "porcentaje_desconocido": 0.1938454082868912,
+      "variacion_interanual_pct": 0.5277687560896395
+    },
+    {
+      "periodo": "2019-12",
+      "registros": 39553,
+      "domicilio_desconocido": 78,
+      "porcentaje_desconocido": 0.19720375192779308,
+      "variacion_interanual_pct": -1.5433251188609265
+    },
+    {
+      "periodo": "2020-01",
+      "registros": 42129,
+      "domicilio_desconocido": 115,
+      "porcentaje_desconocido": 0.2729711125353082,
+      "variacion_interanual_pct": 0.09741494012545143
+    },
+    {
+      "periodo": "2020-02",
+      "registros": 40514,
+      "domicilio_desconocido": 75,
+      "porcentaje_desconocido": 0.18512119267413735,
+      "variacion_interanual_pct": 3.906029596573568
+    },
+    {
+      "periodo": "2020-03",
+      "registros": 41192,
+      "domicilio_desconocido": 98,
+      "porcentaje_desconocido": 0.2379102738395805,
+      "variacion_interanual_pct": -5.592225889255592
+    },
+    {
+      "periodo": "2020-04",
+      "registros": 38354,
+      "domicilio_desconocido": 83,
+      "porcentaje_desconocido": 0.21640506857172656,
+      "variacion_interanual_pct": -7.034128369206903
+    },
+    {
+      "periodo": "2020-05",
+      "registros": 38476,
+      "domicilio_desconocido": 102,
+      "porcentaje_desconocido": 0.2651003222788232,
+      "variacion_interanual_pct": -8.906671717410862
+    },
+    {
+      "periodo": "2020-06",
+      "registros": 36404,
+      "domicilio_desconocido": 83,
+      "porcentaje_desconocido": 0.22799692341500935,
+      "variacion_interanual_pct": -8.661180248896025
+    },
+    {
+      "periodo": "2020-07",
+      "registros": 37736,
+      "domicilio_desconocido": 81,
+      "porcentaje_desconocido": 0.21464914140343438,
+      "variacion_interanual_pct": -6.348339703181615
+    },
+    {
+      "periodo": "2020-08",
+      "registros": 37045,
+      "domicilio_desconocido": 78,
+      "porcentaje_desconocido": 0.21055473073289244,
+      "variacion_interanual_pct": -6.755770344081149
+    },
+    {
+      "periodo": "2020-09",
+      "registros": 38511,
+      "domicilio_desconocido": 69,
+      "porcentaje_desconocido": 0.1791695879099478,
+      "variacion_interanual_pct": -6.319783988907538
+    },
+    {
+      "periodo": "2020-10",
+      "registros": 39063,
+      "domicilio_desconocido": 75,
+      "porcentaje_desconocido": 0.19199754243145686,
+      "variacion_interanual_pct": -0.8100147275405007
+    },
+    {
+      "periodo": "2020-11",
+      "registros": 38248,
+      "domicilio_desconocido": 78,
+      "porcentaje_desconocido": 0.2039322317506798,
+      "variacion_interanual_pct": 2.9749885577363164
+    },
+    {
+      "periodo": "2020-12",
+      "registros": 34082,
+      "domicilio_desconocido": 56,
+      "porcentaje_desconocido": 0.16430960624376503,
+      "variacion_interanual_pct": -13.832073420473794
+    },
+    {
+      "periodo": "2021-01",
+      "registros": 33851,
+      "domicilio_desconocido": 54,
+      "porcentaje_desconocido": 0.15952261380756846,
+      "variacion_interanual_pct": -19.649172778845927
+    },
+    {
+      "periodo": "2021-02",
+      "registros": 33199,
+      "domicilio_desconocido": 42,
+      "porcentaje_desconocido": 0.1265098346335733,
+      "variacion_interanual_pct": -18.05548699215086
+    },
+    {
+      "periodo": "2021-03",
+      "registros": 38475,
+      "domicilio_desconocido": 48,
+      "porcentaje_desconocido": 0.12475633528265107,
+      "variacion_interanual_pct": -6.595940959409594
+    },
+    {
+      "periodo": "2021-04",
+      "registros": 38941,
+      "domicilio_desconocido": 46,
+      "porcentaje_desconocido": 0.11812742353817314,
+      "variacion_interanual_pct": 1.530479219898837
+    },
+    {
+      "periodo": "2021-05",
+      "registros": 39993,
+      "domicilio_desconocido": 49,
+      "porcentaje_desconocido": 0.12252144125221914,
+      "variacion_interanual_pct": 3.9427175382056348
+    },
+    {
+      "periodo": "2021-06",
+      "registros": 39450,
+      "domicilio_desconocido": 40,
+      "porcentaje_desconocido": 0.10139416983523447,
+      "variacion_interanual_pct": 8.36721239424239
+    },
+    {
+      "periodo": "2021-07",
+      "registros": 40709,
+      "domicilio_desconocido": 40,
+      "porcentaje_desconocido": 0.09825837038492717,
+      "variacion_interanual_pct": 7.878418486326055
+    },
+    {
+      "periodo": "2021-08",
+      "registros": 40202,
+      "domicilio_desconocido": 70,
+      "porcentaje_desconocido": 0.1741206905129098,
+      "variacion_interanual_pct": 8.522067755432582
+    },
+    {
+      "periodo": "2021-09",
+      "registros": 41597,
+      "domicilio_desconocido": 49,
+      "porcentaje_desconocido": 0.11779695651128687,
+      "variacion_interanual_pct": 8.013294902755057
+    },
+    {
+      "periodo": "2021-10",
+      "registros": 38636,
+      "domicilio_desconocido": 51,
+      "porcentaje_desconocido": 0.132001242364634,
+      "variacion_interanual_pct": -1.0931060082430946
+    },
+    {
+      "periodo": "2021-11",
+      "registros": 38020,
+      "domicilio_desconocido": 38,
+      "porcentaje_desconocido": 0.09994739610731194,
+      "variacion_interanual_pct": -0.596109600501987
+    },
+    {
+      "periodo": "2021-12",
+      "registros": 39585,
+      "domicilio_desconocido": 70,
+      "porcentaje_desconocido": 0.1768346595932803,
+      "variacion_interanual_pct": 16.14635291356141
+    },
+    {
+      "periodo": "2022-01",
+      "registros": 41362,
+      "domicilio_desconocido": 51,
+      "porcentaje_desconocido": 0.12330158116145254,
+      "variacion_interanual_pct": 22.188413931641605
+    },
+    {
+      "periodo": "2022-02",
+      "registros": 38934,
+      "domicilio_desconocido": 54,
+      "porcentaje_desconocido": 0.13869625520110956,
+      "variacion_interanual_pct": 17.27461670532245
+    },
+    {
+      "periodo": "2022-03",
+      "registros": 43852,
+      "domicilio_desconocido": 49,
+      "porcentaje_desconocido": 0.11173948736659674,
+      "variacion_interanual_pct": 13.975308641975309
+    },
+    {
+      "periodo": "2022-04",
+      "registros": 40873,
+      "domicilio_desconocido": 49,
+      "porcentaje_desconocido": 0.11988354170234629,
+      "variacion_interanual_pct": 4.961351788603271
+    },
+    {
+      "periodo": "2022-05",
+      "registros": 40962,
+      "domicilio_desconocido": 46,
+      "porcentaje_desconocido": 0.11229920414042283,
+      "variacion_interanual_pct": 2.422924011702048
+    },
+    {
+      "periodo": "2022-06",
+      "registros": 38821,
+      "domicilio_desconocido": 41,
+      "porcentaje_desconocido": 0.10561294144921562,
+      "variacion_interanual_pct": -1.5944233206590621
+    },
+    {
+      "periodo": "2022-07",
+      "registros": 39299,
+      "domicilio_desconocido": 48,
+      "porcentaje_desconocido": 0.12214051248123362,
+      "variacion_interanual_pct": -3.4636075560686828
+    },
+    {
+      "periodo": "2022-08",
+      "registros": 39139,
+      "domicilio_desconocido": 42,
+      "porcentaje_desconocido": 0.10730984440072562,
+      "variacion_interanual_pct": -2.6441470573603305
+    },
+    {
+      "periodo": "2022-09",
+      "registros": 37883,
+      "domicilio_desconocido": 41,
+      "porcentaje_desconocido": 0.10822796505028641,
+      "variacion_interanual_pct": -8.928528499651417
+    },
+    {
+      "periodo": "2022-10",
+      "registros": 36159,
+      "domicilio_desconocido": 30,
+      "porcentaje_desconocido": 0.08296689620841284,
+      "variacion_interanual_pct": -6.4111191634744795
+    },
+    {
+      "periodo": "2022-11",
+      "registros": 33921,
+      "domicilio_desconocido": 38,
+      "porcentaje_desconocido": 0.11202499926299343,
+      "variacion_interanual_pct": -10.781167806417676
+    },
+    {
+      "periodo": "2022-12",
+      "registros": 34841,
+      "domicilio_desconocido": 39,
+      "porcentaje_desconocido": 0.11193708561751958,
+      "variacion_interanual_pct": -11.984337501578882
+    },
+    {
+      "periodo": "2023-01",
+      "registros": 36289,
+      "domicilio_desconocido": 38,
+      "porcentaje_desconocido": 0.10471492738846483,
+      "variacion_interanual_pct": -12.264880808471544
+    },
+    {
+      "periodo": "2023-02",
+      "registros": 33155,
+      "domicilio_desconocido": 35,
+      "porcentaje_desconocido": 0.10556477152767305,
+      "variacion_interanual_pct": -14.843067755689114
+    },
+    {
+      "periodo": "2023-03",
+      "registros": 37304,
+      "domicilio_desconocido": 45,
+      "porcentaje_desconocido": 0.1206304953892344,
+      "variacion_interanual_pct": -14.932044148499498
+    },
+    {
+      "periodo": "2023-04",
+      "registros": 34150,
+      "domicilio_desconocido": 38,
+      "porcentaje_desconocido": 0.11127379209370425,
+      "variacion_interanual_pct": -16.448511242140288
+    },
+    {
+      "periodo": "2023-05",
+      "registros": 35362,
+      "domicilio_desconocido": 51,
+      "porcentaje_desconocido": 0.14422261184322155,
+      "variacion_interanual_pct": -13.671207460573214
+    },
+    {
+      "periodo": "2023-06",
+      "registros": 33984,
+      "domicilio_desconocido": 37,
+      "porcentaje_desconocido": 0.10887476459510358,
+      "variacion_interanual_pct": -12.459751165606244
+    },
+    {
+      "periodo": "2023-07",
+      "registros": 34384,
+      "domicilio_desconocido": 61,
+      "porcentaje_desconocido": 0.17740809678920427,
+      "variacion_interanual_pct": -12.506679559276318
+    },
+    {
+      "periodo": "2023-08",
+      "registros": 33526,
+      "domicilio_desconocido": 53,
+      "porcentaje_desconocido": 0.15808626140905566,
+      "variacion_interanual_pct": -14.341194205268403
+    },
+    {
+      "periodo": "2023-09",
+      "registros": 34584,
+      "domicilio_desconocido": 49,
+      "porcentaje_desconocido": 0.14168401572981726,
+      "variacion_interanual_pct": -8.708391626851094
+    },
+    {
+      "periodo": "2023-10",
+      "registros": 33767,
+      "domicilio_desconocido": 48,
+      "porcentaje_desconocido": 0.14215062042822874,
+      "variacion_interanual_pct": -6.615227191017451
+    },
+    {
+      "periodo": "2023-11",
+      "registros": 32132,
+      "domicilio_desconocido": 46,
+      "porcentaje_desconocido": 0.14315946719780903,
+      "variacion_interanual_pct": -5.274019044249875
+    },
+    {
+      "periodo": "2023-12",
+      "registros": 31858,
+      "domicilio_desconocido": 51,
+      "porcentaje_desconocido": 0.16008537886872998,
+      "variacion_interanual_pct": -8.561751958898999
+    },
+    {
+      "periodo": "2024-01",
+      "registros": 33272,
+      "domicilio_desconocido": 49,
+      "porcentaje_desconocido": 0.14727097860062516,
+      "variacion_interanual_pct": -8.313814103447326
+    },
+    {
+      "periodo": "2024-02",
+      "registros": 32224,
+      "domicilio_desconocido": 56,
+      "porcentaje_desconocido": 0.17378351539225423,
+      "variacion_interanual_pct": -2.8080229226361033
+    },
+    {
+      "periodo": "2024-03",
+      "registros": 35614,
+      "domicilio_desconocido": 52,
+      "porcentaje_desconocido": 0.14600999606896164,
+      "variacion_interanual_pct": -4.530345271284581
+    },
+    {
+      "periodo": "2024-04",
+      "registros": 34009,
+      "domicilio_desconocido": 66,
+      "porcentaje_desconocido": 0.1940662765738481,
+      "variacion_interanual_pct": -0.4128843338213763
+    },
+    {
+      "periodo": "2024-05",
+      "registros": 33998,
+      "domicilio_desconocido": 63,
+      "porcentaje_desconocido": 0.1853050179422319,
+      "variacion_interanual_pct": -3.8572478932187093
+    },
+    {
+      "periodo": "2024-06",
+      "registros": 32032,
+      "domicilio_desconocido": 63,
+      "porcentaje_desconocido": 0.19667832167832167,
+      "variacion_interanual_pct": -5.743879472693032
+    },
+    {
+      "periodo": "2024-07",
+      "registros": 33079,
+      "domicilio_desconocido": 60,
+      "porcentaje_desconocido": 0.1813839596118383,
+      "variacion_interanual_pct": -3.7953699395067475
+    },
+    {
+      "periodo": "2024-08",
+      "registros": 32602,
+      "domicilio_desconocido": 65,
+      "porcentaje_desconocido": 0.19937427151708484,
+      "variacion_interanual_pct": -2.756069915886178
+    },
+    {
+      "periodo": "2024-09",
+      "registros": 32483,
+      "domicilio_desconocido": 84,
+      "porcentaje_desconocido": 0.2585968044823446,
+      "variacion_interanual_pct": -6.075063613231552
+    },
+    {
+      "periodo": "2024-10",
+      "registros": 31154,
+      "domicilio_desconocido": 71,
+      "porcentaje_desconocido": 0.22790010913526354,
+      "variacion_interanual_pct": -7.738324399561702
+    },
+    {
+      "periodo": "2024-11",
+      "registros": 29235,
+      "domicilio_desconocido": 65,
+      "porcentaje_desconocido": 0.2223362408072516,
+      "variacion_interanual_pct": -9.015934271131583
+    },
+    {
+      "periodo": "2024-12",
+      "registros": 30390,
+      "domicilio_desconocido": 58,
+      "porcentaje_desconocido": 0.19085225403093123,
+      "variacion_interanual_pct": -4.607947768221483
+    },
+    {
+      "periodo": "2025-01",
+      "registros": 31965,
+      "domicilio_desconocido": 78,
+      "porcentaje_desconocido": 0.24401689347724073,
+      "variacion_interanual_pct": -3.9282279394085116
+    },
+    {
+      "periodo": "2025-02",
+      "registros": 30156,
+      "domicilio_desconocido": 70,
+      "porcentaje_desconocido": 0.23212627669452182,
+      "variacion_interanual_pct": -6.417576961271102
+    },
+    {
+      "periodo": "2025-03",
+      "registros": 34188,
+      "domicilio_desconocido": 74,
+      "porcentaje_desconocido": 0.21645021645021645,
+      "variacion_interanual_pct": -4.004043353737294
+    },
+    {
+      "periodo": "2025-04",
+      "registros": 32238,
+      "domicilio_desconocido": 75,
+      "porcentaje_desconocido": 0.23264470500651405,
+      "variacion_interanual_pct": -5.207445088064924
+    },
+    {
+      "periodo": "2025-05",
+      "registros": 32908,
+      "domicilio_desconocido": 90,
+      "porcentaje_desconocido": 0.27348972894129087,
+      "variacion_interanual_pct": -3.2060709453497265
+    },
+    {
+      "periodo": "2025-06",
+      "registros": 30776,
+      "domicilio_desconocido": 76,
+      "porcentaje_desconocido": 0.24694567195217051,
+      "variacion_interanual_pct": -3.921078921078921
+    },
+    {
+      "periodo": "2025-07",
+      "registros": 31212,
+      "domicilio_desconocido": 69,
+      "porcentaje_desconocido": 0.22106881968473663,
+      "variacion_interanual_pct": -5.644064209921702
+    },
+    {
+      "periodo": "2025-08",
+      "registros": 31288,
+      "domicilio_desconocido": 73,
+      "porcentaje_desconocido": 0.23331628739452825,
+      "variacion_interanual_pct": -4.030427581129992
+    },
+    {
+      "periodo": "2025-09",
+      "registros": 31977,
+      "domicilio_desconocido": 79,
+      "porcentaje_desconocido": 0.24705256903399317,
+      "variacion_interanual_pct": -1.5577378936674569
+    },
+    {
+      "periodo": "2025-10",
+      "registros": 30750,
+      "domicilio_desconocido": 72,
+      "porcentaje_desconocido": 0.23414634146341465,
+      "variacion_interanual_pct": -1.29678371958657
+    },
+    {
+      "periodo": "2025-11",
+      "registros": 29371,
+      "domicilio_desconocido": 71,
+      "porcentaje_desconocido": 0.24173504477205407,
+      "variacion_interanual_pct": 0.46519582691978795
+    },
+    {
+      "periodo": "2025-12",
+      "registros": 30008,
+      "domicilio_desconocido": 89,
+      "porcentaje_desconocido": 0.29658757664622765,
+      "variacion_interanual_pct": -1.2569924317209609
+    },
+    {
+      "periodo": "2026-01",
+      "registros": 32164,
+      "domicilio_desconocido": 93,
+      "porcentaje_desconocido": 0.2891431414003233,
+      "variacion_interanual_pct": 0.6225559205380885
+    },
+    {
+      "periodo": "2026-02",
+      "registros": 29900,
+      "domicilio_desconocido": 80,
+      "porcentaje_desconocido": 0.26755852842809363,
+      "variacion_interanual_pct": -0.848918954768537
+    },
+    {
+      "periodo": "2026-03",
+      "registros": 33916,
+      "domicilio_desconocido": 95,
+      "porcentaje_desconocido": 0.28010378582379997,
+      "variacion_interanual_pct": -0.7956007956007956
+    },
+    {
+      "periodo": "2026-04",
+      "registros": 31850,
+      "domicilio_desconocido": 90,
+      "porcentaje_desconocido": 0.282574568288854,
+      "variacion_interanual_pct": -1.2035486072336994
+    },
+    {
+      "periodo": "2026-05",
+      "registros": 32407,
+      "domicilio_desconocido": 94,
+      "porcentaje_desconocido": 0.29006078933563734,
+      "variacion_interanual_pct": -1.522426157773186
+    }
+  ],
+  "perfil_mensual": [
+    {
+      "mes": 1,
+      "media_indice": 101.17899369544115,
+      "mediana": 101.77902375337779,
+      "q1": 100.74757330047785,
+      "q3": 106.08363073849866,
+      "n_anios": 9
+    },
+    {
+      "mes": 2,
+      "media_indice": 96.04787913869853,
+      "mediana": 96.57615351139088,
+      "q1": 96.41870212726496,
+      "q3": 99.17648747765031,
+      "n_anios": 9
+    },
+    {
+      "mes": 3,
+      "media_indice": 106.20817215723443,
+      "mediana": 107.89517609747955,
+      "q1": 103.61118724142881,
+      "q3": 108.39729608231632,
+      "n_anios": 9
+    },
+    {
+      "mes": 4,
+      "media_indice": 101.2632704097034,
+      "mediana": 102.01969621098314,
+      "q1": 99.83069221305985,
+      "q3": 102.92307225196595,
+      "n_anios": 9
+    },
+    {
+      "mes": 5,
+      "media_indice": 102.71418523563287,
+      "mediana": 103.73018514756039,
+      "q1": 100.80524124610103,
+      "q3": 104.06226279514608,
+      "n_anios": 9
+    },
+    {
+      "mes": 6,
+      "media_indice": 98.82258193587633,
+      "mediana": 99.12428383122561,
+      "q1": 98.47318509822178,
+      "q3": 99.42391901566741,
+      "n_anios": 9
+    },
+    {
+      "mes": 7,
+      "media_indice": 101.0381392507857,
+      "mediana": 101.06004635299118,
+      "q1": 100.48783736534524,
+      "q3": 101.38998691946125,
+      "n_anios": 9
+    },
+    {
+      "mes": 8,
+      "media_indice": 99.90667837812079,
+      "mediana": 99.57836995354579,
+      "q1": 98.24366178897976,
+      "q3": 100.77717650189038,
+      "n_anios": 9
+    },
+    {
+      "mes": 9,
+      "media_indice": 102.39006552539674,
+      "mediana": 101.46325665185664,
+      "q1": 100.3829440069263,
+      "q3": 102.15209532385838,
+      "n_anios": 9
+    },
+    {
+      "mes": 10,
+      "media_indice": 99.14321708207052,
+      "mediana": 98.61892376046231,
+      "q1": 97.385584549664,
+      "q3": 100.21052267549679,
+      "n_anios": 9
+    },
+    {
+      "mes": 11,
+      "media_indice": 94.56893511257965,
+      "mediana": 93.5199214132299,
+      "q1": 91.84888443776777,
+      "q3": 98.61279822244508,
+      "n_anios": 9
+    },
+    {
+      "mes": 12,
+      "media_indice": 96.71788207845992,
+      "mediana": 97.57932130314653,
+      "q1": 93.13048880010719,
+      "q3": 98.64140010179712,
+      "n_anios": 9
+    }
+  ],
+  "verificaciones": {
+    "22_columnas_documentadas": true,
+    "frecuencias_cada_columna_coinciden": true,
+    "conteo_anual_coincide": true,
+    "conteo_mensual_coincide": true,
+    "territorios_mas_desconocidos_coinciden": true,
+    "meses_consecutivos": true,
+    "fechas_dentro_del_corte": true,
+    "completitud_dentro_de_limites": true,
+    "patron_solo_2015_2023": true,
+    "sin_conteos_negativos": true
+  },
+  "correcto": true,
+  "duracion_segundos": 55.86
+}

@@ -1,0 +1,75 @@
+{
+  "corte": "2026-05",
+  "inicio": "2015-01",
+  "codificacion": "utf-8-sig",
+  "delimitador": ",",
+  "frecuencia": "mensual",
+  "fecha_mes": "Primer día técnico del mes; no fecha individual de nacimiento",
+  "origen": "Mes de cierre de la historia disponible",
+  "niveles": [
+    "departamental",
+    "nacional"
+  ],
+  "ventanas": [
+    {
+      "codigo": "V2024_S1",
+      "uso": "validacion",
+      "origen": "2023-12",
+      "primer_objetivo": "2024-01",
+      "ultimo_objetivo": "2024-06",
+      "horizonte": 6,
+      "meses_historia": 108,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "V2024_S2",
+      "uso": "validacion",
+      "origen": "2024-06",
+      "primer_objetivo": "2024-07",
+      "ultimo_objetivo": "2024-12",
+      "horizonte": 6,
+      "meses_historia": 114,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "T2025_S1",
+      "uso": "prueba",
+      "origen": "2024-12",
+      "primer_objetivo": "2025-01",
+      "ultimo_objetivo": "2025-06",
+      "horizonte": 6,
+      "meses_historia": 120,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "T2025_S2",
+      "uso": "prueba",
+      "origen": "2025-06",
+      "primer_objetivo": "2025-07",
+      "ultimo_objetivo": "2025-12",
+      "horizonte": 6,
+      "meses_historia": 126,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "C2026_PARCIAL",
+      "uso": "contraste",
+      "origen": "2025-12",
+      "primer_objetivo": "2026-01",
+      "ultimo_objetivo": "2026-05",
+      "horizonte": 5,
+      "meses_historia": 132,
+      "objetivos_disponibles": true
+    },
+    {
+      "codigo": "DEMO2026",
+      "uso": "demostracion",
+      "origen": "2026-05",
+      "primer_objetivo": "2026-06",
+      "ultimo_objetivo": "2026-11",
+      "horizonte": 6,
+      "meses_historia": 137,
+      "objetivos_disponibles": false
+    }
+  ]
+}

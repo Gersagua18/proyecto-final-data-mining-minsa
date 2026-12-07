@@ -1,0 +1,56 @@
+{
+  "fecha_utc": "2026-11-30T14:12:42.666103+00:00",
+  "firma": "e1e20db9ed4559fb432d0d6630eea81bbab41d6953576061490eb187da7d2adc",
+  "insumos": [
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S1/departamental/historia.csv",
+      "sha256": "a10a06b053d69b65adeb97b811969ebdf28393dc1a22f9df04e0a77bd65262db"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S1/departamental/entradas.csv",
+      "sha256": "998b92659ee26947fc08cc16f8e3674f4bd08446826d481707fb985f553f5702"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S1/departamental/objetivos.csv",
+      "sha256": "e4953bb6088fde7a3f7312ce63ca85ab72cfcbe6887eb21795f83bf4214f5374"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S2/departamental/historia.csv",
+      "sha256": "48186bde011846cdc348533d7930ade259432bf93f38a9566f80eb793459acdc"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S2/departamental/entradas.csv",
+      "sha256": "8c00a04b79dbfbcfe389635fc0dce68e5fed2d33062380d0b9fbe341ced7bfe2"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S2/departamental/objetivos.csv",
+      "sha256": "2beebb12e75a3c511559249da9c0c962f4b156bcfdcb446e036badea512b1a82"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S1/nacional/historia.csv",
+      "sha256": "935472e41ba39a001af88f48c8d1435a3ead36c2e8aa57c4e1e750b495878314"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S1/nacional/entradas.csv",
+      "sha256": "8febf9e2e5bf1ef8f0935c68ee39560dd95f1ad64aa7fb6b170d23b6d178dc4d"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S1/nacional/objetivos.csv",
+      "sha256": "1b6c466481e2e32559c43f8597edc847841554a1f8529c27d39d3cf087ec7725"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S2/nacional/historia.csv",
+      "sha256": "c287316a1a2a57aeb47c43e0a369a4126670d1fe1b8696aec766d61c2b4d340a"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S2/nacional/entradas.csv",
+      "sha256": "0a8cdff6036e01972afc0b7fa6c972214ebdb85c15417d7d6d70fbda269ea7e8"
+    },
+    {
+      "archivo": "datos_preparados/ventanas/V2024_S2/nacional/objetivos.csv",
+      "sha256": "50268640444be584019564b9af0163b6d88a821250eb54b5193ece2b0e6b1d3c"
+    }
+  ],
+  "protocolo_sha256": "c0293507aa09ea58f71947e65092fb8d68117fe55159d847add7ff2810d7a494",
+  "objetivos_prueba_permitidos": false
+}

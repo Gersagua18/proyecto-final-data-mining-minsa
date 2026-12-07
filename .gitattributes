@@ -1,0 +1,2 @@
+* -text
+Datos/Originales/DATOS_ABIERTOS_CNV_31052026.CSV filter=lfs diff=lfs merge=lfs -text
