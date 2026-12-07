@@ -1,0 +1,13 @@
+﻿nivel,periodo,estrategia,n,rmse
+departamental,PRUEBA_2025,seleccion,300,79.44415482260744
+departamental,PRUEBA_2025,referencia,300,135.1604601945406
+departamental,T2025_S1,seleccion,150,88.66831343457872
+departamental,T2025_S1,referencia,150,144.15362176049086
+departamental,T2025_S2,seleccion,150,68.9976641896242
+departamental,T2025_S2,referencia,150,125.52463237681015
+nacional,PRUEBA_2025,seleccion,12,473.7955747614793
+nacional,PRUEBA_2025,referencia,12,1281.8080654554592
+nacional,T2025_S1,seleccion,6,555.5225533793268
+nacional,T2025_S1,referencia,6,1523.1779278862991
+nacional,T2025_S2,seleccion,6,374.6454137101294
+nacional,T2025_S2,referencia,6,982.8493441689491

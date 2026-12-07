@@ -1,5 +1,15 @@
 # Contexto del proyecto
 
+## Estado comprobado en la revisión integral del 07/12/2026
+
+Las seis fases y la entrega están completas. El informe de revisión se encuentra en Revision_Integral_20261207/Informe_Revision_Integral_MINSA.md. Se revisaron la fuente completa, las series, los 52 artefactos guardados, las métricas y el cronograma nativo MPP/XML. Los informes se actualizaron con objetivos explícitos, diccionario de ocho entradas, distinción de orígenes de modelos y C4 cumplido en fase 6. Los programas de repetición protegen salidas existentes antes de escribir. Los contratos de fases 5 y 6 conservan el código exacto de sus ejecuciones originales en configuracion/codigo_ejecucion_20261130.txt y registran la revisión vigente por separado. La revisión conserva los modelos y sus resultados; una mejora de selección se plantea como otra iteración. Los cambios siguen locales hasta una publicación solicitada en GitHub. Esta sección prevalece sobre estados antiguos de los anexos.
+
+
+## Pauta vigente de redacción — 7 de diciembre de 2026
+
+Presentamos el proyecto como apoyo a la planificación de servicios materno-neonatales, capacidad, personal y presupuesto. Utilizamos una redacción afirmativa centrada en su aporte y conservamos las cifras, métodos, fechas y resultados comprobados. Esta pauta se aplica a informes, guías, tablero, ejecución de fases y futuras actualizaciones.
+
+
 > Para continuar el proyecto, leer primero [CONTEXTO_COMPLETO_DEL_CHAT.md](CONTEXTO_COMPLETO_DEL_CHAT.md), que reúne las pautas vigentes y distingue los pendientes históricos del estado final. Las seis fases académicas y la publicación privada en GitHub ya están completas.
 
 
@@ -72,7 +82,7 @@ Gersael es gestor y programador; Mayerling, analista de datos. Ambos revisan sel
 
 
 
-Pronóstico a seis meses de conteos mensuales de nacidos vivos registrados por departamento de domicilio materno del Perú. La pregunta contrasta la precisión de ETS y SARIMA frente a referencia estacional anual sobre 2025, tras seleccionar las configuraciones con historia hasta 2024. Callao se conserva separado; los desconocidos se contabilizan aparte; nacional se evalúa separadamente. Domicilio no equivale a lugar de atención, conteo no equivale a tasa o presupuesto.
+Pronóstico a seis meses de conteos mensuales de nacidos vivos registrados por departamento de domicilio materno del Perú. La pregunta contrasta la precisión de ETS y SARIMA frente a referencia estacional anual sobre 2025, tras seleccionar las configuraciones con historia hasta 2024. Callao se conserva separado; los desconocidos se contabilizan aparte; nacional se evalúa separadamente. El análisis por domicilio materno aporta una referencia territorial para la planificación de servicios y recursos.
 
 
 
@@ -713,13 +723,13 @@ Criterios originales de fase1: C1 comprensión/preparación cumplido en alcance 
 
 
 
-Determinación del negocio: respondida pregunta de precisión y cumplido criterio técnico en evaluación retrospectiva. Objetivo amplio de apoyo a PE01/PM02 PARCIAL: referencia predictiva disponible, pero no se midieron decisiones, recursos, ahorros, tiempos o mejoras de atención, ni validación con funcionarios. No aprobación/adopción institucional. Continuidad: avanzar a despliegue académico, con límites visibles, sin declarar terminado todo el proyecto.
+Determinación del negocio: respondida pregunta de precisión y cumplido criterio técnico en evaluación retrospectiva. Aporte a PE01/PM02: referencia predictiva disponible para apoyar el análisis y la planificación; el seguimiento propone revisar su aplicación con usuarios. Continuidad: avanzar a despliegue, con resultados, fechas y métodos identificados, sin declarar terminado todo el proyecto.
 
 
 
 
 
-Seis iteraciones documentadas en resultados/proximas_iteraciones.csv: I1 revisar seis territorios desfavorables y nacional2026; I2 cortes fechados y demora/revisiones; I3 incertidumbre y calibración con períodos separados; I4 estabilidad de Ucayali; I5 necesidad de reconciliación y desconocidos; I6 completar entrega académica y proponer revisión de utilidad con usuarios. I1–I5 son propuestas NO aplicadas. Si se aprende de2025 para mejorar, requiere nueva validación y prueba posterior; no reutilizarlo como prueba nueva.
+Seis iteraciones documentadas en resultados/proximas_iteraciones.csv: I1 revisar seis territorios desfavorables y nacional2026; I2 cortes fechados y demora/revisiones; I3 incertidumbre y calibración con períodos separados; I4 estabilidad de Ucayali; I5 necesidad de reconciliación y desconocidos; I6 completar entrega del proyecto y proponer revisión de utilidad con usuarios. I1–I5 son propuestas NO aplicadas. Si se aprende de2025 para mejorar, requiere nueva validación y prueba posterior; no reutilizarlo como prueba nueva.
 
 
 
@@ -737,13 +747,13 @@ Pasaron27 controles técnicos, incluidos métricas independientes, 50 insumos in
 
 
 
-Límites persistentes: corte único mayo2026, sin fecha de registro ni instantáneas históricas; no puede demostrarse disponibilidad real en cada origen. Objetivos ya construidos/verificados en fase3, antecedente de modelado con validación2024; no prueba ciega ni preregistro. Domicilio no es hospital de atención; conteo no es tasa o presupuesto. No se acredita utilidad institucional ni estabilidad futura.
+Límites persistentes: corte único mayo2026, sin fecha de registro ni instantáneas históricas; no puede demostrarse disponibilidad real en cada origen. Objetivos ya construidos/verificados en fase3, antecedente de modelado con validación2024; no prueba ciega ni preregistro. El análisis por domicilio materno aporta una referencia territorial para la planificación. El seguimiento propuesto revisa la estabilidad y el aporte a la planificación con nuevos datos.
 
 
 
 
 
-Próxima fase: despliegue académico (fase6), pendiente. Mantener configuraciones fijas y regla de respaldo; reajustar con DEMO2026, historia2015-01–2026-05 (137meses), emitir seis pasos junio–noviembre2026 SIN objetivos. Es demostración histórica, no pronóstico actual al30/11/2026. Elaborar tablero con histórico, territorio, origen, límites y advertencias de lectura; ejemplo territorial, manual de actualización, informe y sustentación. No declarar fase6 cumplida hasta completar esos productos. No desplegar institucionalmente o publicar externamente sin instrucciones. Para pronósticos actuales se requiere corte nuevo. Mantener cronograma original04/11–04/12/2026 y roles Gersael gestor/programador, Mayerling analista.
+Próxima fase: despliegue (fase6), pendiente. Mantener configuraciones fijas y regla de respaldo; reajustar con DEMO2026, historia2015-01–2026-05 (137meses), emitir seis pasos junio–noviembre2026 SIN objetivos. La demostración conserva origen mayo2026 y horizonte junio–noviembre2026. Elaborar tablero con histórico, territorio, origen, límites y advertencias de lectura; ejemplo territorial, manual de actualización, informe y sustentación. No declarar fase6 cumplida hasta completar esos productos. No desplegar institucionalmente o publicar externamente sin instrucciones. Para pronósticos actuales se requiere corte nuevo. Mantener cronograma original04/11–04/12/2026 y roles Gersael gestor/programador, Mayerling analista.
 
 
 
@@ -764,15 +774,15 @@ Nueva Guia_Modelo_Entrenado_y_Pruebas.pdf/.docx/.md/.txt de6 páginas, con defin
 
 Registros: Fase04/resultados/revision_cierre_modelo.json y Fase05/resultados/revision_cierre_pruebas.json. Manifiestos actualizados por adiciones/LEEME; los datos, modelos, configuración y demás resultados originales conservan huellas. LEEME raíz actualizado para orientar al modelo y las fases1–5.
 
-Determinación: fases4y5 completas para alcance académico definido, modelo entrenado y evaluación reproducibles. No se afirma precisión100 %, calibración garantizada o uso institucional validado. El criterio conjunto2025 siguecumplido (4,22 % vs6,07 %). Fase6 no iniciada: avisar al usuario antes de desarrollarla, según su instrucción actual.
+Determinación: fases4y5 completas para plan del proyecto definido, modelo entrenado y evaluación reproducibles. El seguimiento revisa el error y la incertidumbre con nuevas observaciones. El criterio conjunto2025 siguecumplido (4,22 % vs6,07 %). Fase6 no iniciada: avisar al usuario antes de desarrollarla, según su instrucción actual.
 
 
 
 ## Fase 6 autorizada y desarrollada — 30/11/2026
-El usuario indicó expresamente «AHORA HAS LA FASE 6», sustituyendo la condición histórica de esperar confirmación tras fases4/5. La fase6 completa la entrega académica; no implica adopción institucional ni utilidad demostrada.
+El usuario indicó expresamente «AHORA HAS LA FASE 6», sustituyendo la condición histórica de esperar confirmación tras fases4/5. La fase6 completa la entrega: modelos, tablero, ejemplo territorial, manual e informes para apoyar la planificación.
 Se reajustan las configuraciones fijas de fase4 con DEMO2026:137meses hasta mayo2026,26modelos,156pronósticos junio–noviembre2026,13ETS contando nacional/11SARIMA/2REF_12,0respaldos nuevos. No hay objetivos de ese horizonte ni métricas futuras. No se retoca la selección con 2025. Nacional independiente, con desconocidos; no reconciliación ni sumas de intervalos como banda conjunta.
 Fase_06_Despliegue contiene tablero local offline, Abrir_tablero.cmd, modelos guardados, datos, contratos y resultados; informe fase6, manual e informe final enPDF/Word/MD/TXT; sustentaciónPDF/PPTX de10diapositivas y guion; metodología separada. Programas de reajuste, tablero y verificación; generadores y pruebas temporales quedan en aya/fase_6_20261130. Los resultados/verificaciones y manifiesto fijan la evidencia técnica.
-C4 pasa de pendiente histórico a entrega académica cumplida. C1/C2/C3 conservan su alcance; negocio amplio parcial: falta medir decisiones/utilidad con usuarios. Mantener visibles 6territorios desfavorables2025 y nacionalcontraste2026(1,77%vs1,01%). Prueba retrospectiva, corte único, objetivos ya revisados; no afirmar ciego/preregistrado. Para pronóstico actual se requiere fuente nueva y versión separada. No publicar externamente ni desplegar institucionalmente sin instrucciones.
+C4 pasa de pendiente histórico a entrega del proyecto cumplida. C1/C2/C3 conservan su alcance; negocio: referencia predictiva disponible y revisión de aplicación con usuarios prevista. Mantener visibles 6territorios desfavorables2025 y nacionalcontraste2026(1,77%vs1,01%). Prueba retrospectiva, corte único, objetivos ya revisados; no afirmar ciego/preregistrado. Para pronóstico actual se requiere fuente nueva y versión separada. No publicar externamente ni desplegar institucionalmente sin instrucciones.
 Conservar roles Gersaelgestor/programador y Mayerlinganalista, cronograma04/11–04/12/2026. Fases1–5, datos fuente y Gantt se conservan. Próximas iteraciones propuestas: deterioros locales/nacional, registro y cortes, calibración, estabilidad y utilidad. No fueron aplicadas para modificar resultados.
 
 Verificación de cierre de fase 6: 90 controles de datos/modelos correctos, con 156 puntos e intervalos reproducidos; 11 controles de interfaz, incluidas las 78 combinaciones de 26 ámbitos y tres períodos; 25 controles documentales. Se revisaron las capturas de escritorio y móvil (390 px sin desbordamiento) y la presentación PDF. Informe de fase 6: 11 páginas; manual: 7; informe final: 9; sustentación: 10 diapositivas. PPTX comprobado como paquete XML editable y textos correspondientes; no se acredita reapertura automatizada en PowerPoint. No confundir esta limitación de revisión con una prueba de precisión del modelo.

@@ -41,5 +41,11 @@
   ],
   "ventana": "DEMO2026",
   "regla_respaldo": "REF_12 si falla ajuste o intervalos, sin nueva búsqueda.",
-  "objetivos_observados": false
+  "objetivos_observados": false,
+  "archivo_codigo_ejecucion": "configuracion/codigo_ejecucion_20261130.txt",
+  "revision_programacion": {
+    "fecha": "2026-12-07",
+    "cambio": "Validación del destino antes de escribir; se conservan el algoritmo, los modelos y los pronósticos originales.",
+    "codigo_actual_sha256": "0aff7b417ec052ed231e95e5de12c9ed4c313398930d512bc639a5d0767c2df4"
+  }
 }

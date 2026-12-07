@@ -1,6 +1,6 @@
 METODOLOGÍAS Y PROGRAMACIÓN — FASE 6
 
-1. CRISP-DM, despliegue. Organizamos entrega, seguimiento y mantenimiento, informe final y revisión del proyecto. Se aplica a una demostración académica local; no se declara adopción institucional.
+1. CRISP-DM, despliegue. Organizamos entrega, seguimiento y mantenimiento, informe final y revisión del proyecto. La aplicación local presenta los pronósticos y sus evaluaciones para facilitar la consulta territorial.
 
 2. Reestimación con origen móvil y configuración fija. Conservamos los modelos elegidos con 2024 y reestimamos sus parámetros usando 137 meses hasta mayo de 2026. No buscamos candidatos con 2025 ni con objetivos futuros. La ventana DEMO2026 no tiene objetivos. Aplicación: programacion/generar_demostracion.py, API modelos_pronostico.py de fase 4 y datos_temporales.py de fase 3.
 
@@ -16,8 +16,10 @@ METODOLOGÍAS Y PROGRAMACIÓN — FASE 6
 
 8. Verificación reproducible. programacion/verificar_despliegue.py reproduce 156 puntos e intervalos desde 26 artefactos, comprueba historia, referencia y hashes y conserva resultados/verificacion_despliegue.json. Sus volúmenes esperados fijan esta versión histórica; una fuente nueva requiere revisar esos controles. Las comprobaciones de navegador y de documentos se registran en resultados; sus utilidades temporales y generadores quedan fuera de la entrega.
 
-9. Mantenimiento propuesto por versiones. Con fuente nueva repetimos fases 2 y 3, documentamos el corte y ventana, reajustamos en salida nueva y revisamos calidad, estabilidad, error e incertidumbre. No es un proceso institucional ya implementado. Si se cambia la selección por lo aprendido en 2025, se requiere una prueba posterior. No inventamos un umbral operativo acordado que no existe.
+9. Mantenimiento propuesto por versiones. Con fuente nueva repetimos fases 2 y 3, documentamos el corte y ventana, reajustamos en salida nueva y revisamos calidad, estabilidad, error e incertidumbre. La actualización se organiza por cortes y versiones identificadas. Si se cambia la selección por lo aprendido en 2025, se requiere una prueba posterior. No inventamos un umbral operativo acordado que no existe.
 
 10. Archivos de consulta. Informe_Fase_06_Despliegue_MINSA, Manual_Uso_y_Actualizacion_MINSA e Informe_Final_Proyecto_MINSA en PDF, Word, Markdown y TXT; Sustentacion_Proyecto_MINSA.pdf/.pptx; Guion_Sustentacion.md/.txt. Los documentos explican las decisiones; las tablas CSV y contratos permiten contrastarlas.
 
 Referencia: IBM, CRISP-DM, capítulo de despliegue. https://public.dhe.ibm.com/software/analytics/spss/documentation/modeler/14.2/es/CRISP-DM.pdf
+
+Revisión integral: 07/12/2026. Se mantiene el corte CNV de mayo de 2026.

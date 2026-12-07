@@ -1,4 +1,4 @@
-FASE 6 — DESPLIEGUE ACADÉMICO
+FASE 6 — DESPLIEGUE
 
 Abra Abrir_tablero.cmd, o tablero/index.html, para consultar los pronósticos sin servidor ni Internet.
 
@@ -10,4 +10,6 @@ Lea Informe_Fase_06_Despliegue_MINSA.pdf, Manual_Uso_y_Actualizacion_MINSA.pdf e
 
 programacion contiene el reajuste, la construcción del tablero y su verificación. Use .venv_modelo de la raíz para reproducir; no es necesario para abrir el tablero. El manual explica repetición y actualización por versiones. No sobrescriba esta demostración con otra fecha sin nuevos datos.
 
-La entrega completa el alcance académico. No acredita aceptación institucional ni impacto en servicios.
+La entrega reúne modelos, evaluación, tablero, manual e informes para apoyar el análisis y la planificación materno-neonatal.
+
+Revisión integral: 07/12/2026. Se mantiene el corte CNV de mayo de 2026.

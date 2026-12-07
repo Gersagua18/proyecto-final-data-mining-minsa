@@ -4,32 +4,56 @@ Proyecto académico de Data Mining desarrollado mediante las seis fases de CRISP
 
 **Integrantes:** Gersael Rojas Quijano (gestor y programador) y Mayerling Dayana Pancca Ccalla (analista). Universidad Nacional de Moquegua, Ingeniería de Sistemas e Informática, curso Data Mining, VII ciclo. Docente: Wildon Rojas Paucar.
 
+## Revisión integral — 7 de diciembre de 2026
+
+Revisamos la fuente completa, las series preparadas, los modelos, las métricas, el tablero, el cronograma y los documentos. Los hallazgos, correcciones y comprobaciones están en [Informe de revisión integral](Revision_Integral_20261207/Informe_Revision_Integral_MINSA.md). Los nueve informes y guías PDF/Word/MD/TXT corresponden a esta revisión.
+
 ## Continuar el proyecto con todo el contexto
 
 Lee **[CONTEXTO_COMPLETO_DEL_CHAT.md](CONTEXTO_COMPLETO_DEL_CHAT.md)**: reúne las pautas del usuario, decisiones vigentes, solicitudes históricas, estado de las seis fases, resultados, límites y anexos del chat aportado. [CONTEXTO_PROYECTO.md](CONTEXTO_PROYECTO.md) conserva el registro técnico anterior.
 
 ## Ejecutar la demostración fase por fase
 
-En Windows, abre **`Ejecutar_fases.cmd`**, elige un territorio (Enter para Moquegua) y pulsa Enter para avanzar entre fases. Usa el entorno Python indicado en [Reproducir los modelos](#reproducir-los-modelos).
+En Windows, abre **Ejecutar_fases.cmd**, elige un territorio (Enter para Moquegua) y pulsa Enter para avanzar. Requiere el entorno Python de [Reproducir los modelos](#reproducir-los-modelos).
 
-Desde la terminal de VS Code, en la raíz del proyecto:
+El recorrido presenta tablas técnicas y genera una carpeta con los resultados de la consulta.
 
-```powershell
-./Ejecutar_fases.cmd --territorio Moquegua --pausa
-./Ejecutar_fases.cmd --territorio PE
-./Ejecutar_fases.cmd --listar
-```
-
-| Fase | Qué verás en pantalla |
+| Fase | Tablas y comprobaciones |
 | --- | --- |
-| 1. Comprensión del negocio | Objetivo, territorio y referencia anual de comparación. |
-| 2. Comprensión de los datos | Volumen, cobertura temporal y calidad según el perfil entregado. |
-| 3. Preparación de los datos | Muestra de la serie agregada y ventanas de validación, prueba, contraste y demostración. |
-| 4. Modelado | Comparación de los 15 candidatos en 2024 y ejecución del ajuste seleccionado para enero–junio de 2025. |
-| 5. Evaluación | Observados y errores del primer semestre de 2025, más WAPE, MAE y cobertura recalculados para todo 2025 y enero–mayo de 2026. |
-| 6. Despliegue | Ejecución del modelo reajustado a mayo de 2026 y seis pronósticos con intervalos nominales del 95 %. |
+| 1. Comprensión del negocio | Unidad, horizonte, particiones, criterio de éxito y responsables. |
+| 2. Comprensión de los datos | Volumen y cobertura, calidad de las 22 variables, mini diccionario original, estadísticos, alertas IQR, evolución anual y patrón mensual de entrenamiento. |
+| 3. Preparación de los datos | Reglas de limpieza y afectados, balance de registros, volumen antes y después, selección de columnas, conciliación recalculada de 137 meses, controles de la serie, diccionarios del panel de 6 columnas y de las entradas de 8 columnas. |
+| 4. Modelado | Los 15 candidatos ordenados por desempeño, ejecuciones válidas y fallidas, selección y respaldo, componentes ETS/SARIMA, parámetros, residuos y reproducción de enero-junio de 2025. |
+| 5. Evaluación | Los 12 errores mensuales de 2025, WAPE, MAE, RMSE, sesgo, cobertura y amplitud recalculados; comparación con REF_12, modelo aplicado por origen y criterios de éxito. |
+| 6. Despliegue | Ficha del ajuste de mayo de 2026, seis pronósticos reproducidos, intervalos y referencia, resumen puntual, parámetros finales y entrega comprobada. |
 
-La demostración utiliza el perfil y los agregados entregados en las fases 2 y 3 y ejecuta los ajustes guardados en las fases 4 y 6. Para repetir el perfilado y la preparación desde los registros se requiere el CSV original. El horizonte de demostración no tiene observados en la fuente.
+Desde PowerShell, en la raíz:
+
+    .\Ejecutar_fases.cmd --territorio Moquegua --pausa
+    .\Ejecutar_fases.cmd --territorio PE
+    .\Ejecutar_fases.cmd --listar
+
+Cada consulta genera una subcarpeta nueva en **Repeticiones/Recorridos/**:
+
+- **informe.html**: todas las tablas, con navegación por fase y enlaces a CSV.
+- **f01_*.csv ... f06_*.csv**: tablas completas para Excel; la consola muestra una vista abreviada de las extensas.
+- **f03_serie_preparada.csv**: las 137 filas del ámbito elegido.
+- **f03_entradas_demostracion.csv**: las seis entradas futuras con origen, horizonte y rezago anual.
+- **resumen.txt**: lectura completa de las tablas.
+- **ejecucion.json**: ámbito, métodos, fuentes y huellas de los insumos consultados.
+- **manifiesto_salida.json**: huellas de los archivos generados.
+
+Para escoger otra carpeta nueva o mostrar solo la consola:
+
+    .\Ejecutar_fases.cmd --territorio Moquegua --salida .\Repeticiones\Recorridos\mi_revision
+    .\Ejecutar_fases.cmd --territorio Moquegua --sin-exportar
+
+La carpeta de salida debe ser nueva. Dentro del proyecto se usa una subcarpeta de Repeticiones, excluida de Git.
+
+Las cifras de calidad y limpieza proceden de las evidencias entregadas de fases 2 y 3. El recorrido recalcula controles de los agregados y métricas de evaluación, y reproduce los modelos guardados de fases 4 y 6. Repetir el perfilado y la preparación desde los registros requiere el CSV original.
+
+**Interpretación de los conteos:** las 402 reconstrucciones estructurales son interpretaciones de lectura; los 9.181 domicilios desconocidos se conservan. Los espacios detectados en campos excluidos del panel no equivalen a celdas limpiadas. Los intervalos de junio-noviembre de 2026 son nominales y el horizonte no tiene observados en esta fuente.
+
 
 ## Abrir la aplicación
 
@@ -41,7 +65,7 @@ El corte es **mayo de 2026**. Los seis meses de junio–noviembre de 2026 consti
 
 | Carpeta | Contenido |
 | --- | --- |
-| Fase_01_Comprension_Negocio | Problema, objetivos, criterios, responsables y cronograma XML/PDF para Project. |
+| Fase_01_Comprension_Negocio | Problema, objetivos, criterios, responsables y cronograma MPP/XML/PDF para Project. |
 | Fase_02_Comprension_Datos | Diccionario, descripción, exploración, calidad y volumen. |
 | Fase_03_Preparacion_Datos | Selección, limpieza, construcción, integración y formato; panel y ventanas temporales. |
 | Fase_04_Modelado | Técnicas, diseño de pruebas, modelos, selección fija y evaluación técnica. |
@@ -54,23 +78,23 @@ El corte es **mayo de 2026**. Los seis meses de junio–noviembre de 2026 consti
 - [Manual de uso y actualización](Fase_06_Despliegue/Manual_Uso_y_Actualizacion_MINSA.pdf)
 - [Sustentación PDF](Fase_06_Despliegue/Sustentacion_Proyecto_MINSA.pdf) y [PowerPoint editable](Fase_06_Despliegue/Sustentacion_Proyecto_MINSA.pptx)
 
-Los informes también están en Word, Markdown y TXT. Los contratos y manifiestos conservan las huellas de los productos. `CONTEXTO_PROYECTO.md` reúne decisiones y antecedentes para continuar el trabajo.
+Los informes también están en Word, Markdown y TXT. Los contratos conservan las huellas de la ejecución original y distinguen las revisiones posteriores del código. Los manifiestos identifican los productos vigentes. `CONTEXTO_PROYECTO.md` reúne decisiones y antecedentes para continuar el trabajo.
 
-## Datos y alcance
+## Datos del proyecto
 
 La fuente CNV contiene 5 065 065 registros y 22 campos, de enero de 2015 a mayo de 2026. Se conservan 137 meses por serie, 25 ámbitos territoriales y una serie nacional independiente. Los 9 181 domicilios desconocidos se incluyen en el nacional y se contabilizan aparte del panel territorial conocido.
 
-El repositorio incluye datos agregados, modelos, resultados e informes. El CSV original de 857 244 174 bytes se conserva localmente y **no se versiona** aquí. Su procedencia, enlace y huella están en [Datos/Originales/README.md](Datos/Originales/README.md) y [Procedencia_CNV.json](Datos/Documentacion/Procedencia_CNV.json). El original es necesario para repetir desde la fuente las fases 2 y 3; no hace falta para abrir el tablero ni para verificar los modelos guardados. Tampoco se sube el entorno virtual de esta computadora.
+El repositorio incluye datos agregados, modelos, resultados e informes. El CSV original de 857 244 174 bytes se conserva localmente y **no se versiona** aquí. Su procedencia, enlace y huella están en [Datos/Originales/README.md](Datos/Originales/README.md) y [Procedencia_CNV.json](Datos/Documentacion/Procedencia_CNV.json). El original es necesario para repetir desde la fuente las fases 2 y 3, usando --salida con una carpeta nueva; no hace falta para abrir el tablero ni para verificar los modelos guardados. Tampoco se sube el entorno virtual de esta computadora.
 
-Domicilio materno no identifica el hospital de atención. Los conteos no equivalen a tasas, camas, personal o presupuesto. Los pronósticos nacionales y territoriales no se reconcilian ni deben sumarse entre niveles.
+La distribución por domicilio materno permite estudiar la evolución territorial de los nacimientos registrados. Los pronósticos aportan una base cuantitativa para orientar la planificación de servicios materno-neonatales, capacidad, personal y presupuesto. Los resultados nacionales y territoriales se interpretan por separado.
 
 ## Resultados principales
 
 En la prueba de 2025, el WAPE territorial conjunto es 4,22 % frente a 6,07 % de la referencia anual. Mejoran 17 ámbitos, seis empeoran y dos igualan. El contraste nacional de enero–mayo de 2026 es desfavorable: 1,77 % frente a 1,01 %. La cobertura territorial de 2025 es 98,67 %, con amplitud media de 423,80 nacimientos; el nivel nominal no garantiza calibración futura.
 
-La demostración dispone de 26 modelos reajustados con 137 meses y 156 pronósticos. Se conservan selección y resultados anteriores por separado. La entrega pasó 90 controles de datos/modelos, 11 de interfaz (78 combinaciones de ámbito/período) y 25 documentales. Los registros están en `Fase_06_Despliegue/resultados/`.
+La demostración dispone de 26 modelos reajustados con 137 meses y 156 pronósticos. Se conservan selección y resultados anteriores por separado. Las verificaciones reproducen los modelos y sus intervalos, recorren las 78 combinaciones del tablero y contrastan los nueve documentos. Los registros de la revisión están en `Revision_Integral_20261207/` y las verificaciones de despliegue, en `Fase_06_Despliegue/resultados/`.
 
-La evaluación es retrospectiva con un único corte, sin fechas de inscripción ni instantáneas históricas; no se afirma prueba ciega o preregistro. Se completa el alcance académico, mientras que la utilidad institucional queda pendiente de evaluación con usuarios.
+La evaluación es retrospectiva con un único corte, sin fechas de inscripción ni instantáneas históricas; no se afirma prueba ciega o preregistro. La entrega reúne modelos, informes y una aplicación de consulta como base para analizar necesidades y apoyar la planificación de servicios materno-neonatales.
 
 ## Reproducir los modelos
 

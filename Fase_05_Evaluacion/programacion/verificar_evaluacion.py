@@ -1,5 +1,6 @@
 """Verifica predicciones, métricas y conservación de la selección de fase 4."""
 from pathlib import Path
+from datetime import datetime,timezone,timedelta
 import os
 for key in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'):os.environ[key]='1'
 import argparse,csv,gzip,hashlib,importlib.util,json,math,pickle,sys
@@ -24,7 +25,7 @@ def main():
  checks['contraste_2026_125_territoriales_y_5_nacionales']=sum(r['uso']=='contraste' and r['estrategia']=='seleccion' and r['nivel']=='departamental' for r in pred)==125 and sum(r['uso']=='contraste' and r['estrategia']=='seleccion' and r['nivel']=='nacional' for r in pred)==5
  checks['seleccion_fija_intacta']=summary['seleccion_sha256_antes']==summary['seleccion_sha256_despues']==sha(f4/'configuracion/seleccion_congelada.json') and all(r['candidato_fijo']==mapping[(r['nivel'],r['id_serie'])]['candidato'] for r in pred)
  checks['50_insumos_previos_conservados']=len(contract['insumos'])==50 and all(sha((f4 if r['fase']=='4' else f3)/r['archivo'])==r['sha256'] for r in contract['insumos'])
- checks['contrato_programa_y_protocolo_integros']=contract['programa_sha256']==sha(BASE/'programacion/evaluar.py') and contract['protocolo_sha256']==sha(BASE/'configuracion/protocolo_evaluacion.json')
+ checks['contrato_programa_y_protocolo_integros']=contract['programa_sha256']==sha(BASE/contract.get('archivo_codigo_ejecucion','programacion/evaluar.py')) and (not contract.get('revision_programacion') or contract['revision_programacion']['codigo_actual_sha256']==sha(BASE/'programacion/evaluar.py')) and contract['protocolo_sha256']==sha(BASE/'configuracion/protocolo_evaluacion.json')
  checks['lecturas_de_fase3_acotadas']=len(summary['lecturas_fase3'])==19 and not any('v2024' in p or 'demo2026' in p for p in summary['lecturas_fase3'])
  targets={};histories={};origins={'T2025_S1':('2024-12',120,6),'T2025_S2':('2025-06',126,6),'C2026_PARCIAL':('2025-12',132,5)}
  for code,(origin,n,h) in origins.items():
@@ -76,10 +77,12 @@ def main():
  checks['442_pronosticos_y_bandas_reproducidos']=all(reproduced);checks['fallo_y_respaldo_reproducidos']=all(fallback_reproduced)
  selectedtest=[r for r in pred if r['uso']=='prueba' and r['nivel']=='departamental' and r['estrategia']=='seleccion'];reftest=[r for r in pred if r['uso']=='prueba' and r['nivel']=='departamental' and r['estrategia']=='referencia']
  checks['criterio_principal_sin_2026']=summary['criterio_precision_cumplido']==(calc(selectedtest)['wape']<calc(reftest)['wape']) and calc(selectedtest)['volumen_real']==375921
- checks['criterios_originales_y_entrega_pendiente']=len(criteria)==4 and next(r for r in criteria if r['codigo']=='C2')['estado']=='Cumplido' and next(r for r in criteria if r['codigo']=='C4')['estado']=='Pendiente de fase 6'
+ from revisar_criterios import entrega_completa
+ estado_entrega='Cumplido en fase 6' if entrega_completa(BASE) else 'Pendiente de fase 6'
+ checks['criterios_originales_y_estado_entrega_coherente']=len(criteria)==4 and next(r for r in criteria if r['codigo']=='C2')['estado']=='Cumplido' and next(r for r in criteria if r['codigo']=='C4')['estado']==estado_entrega
  checks['seis_iteraciones_sin_retocar_seleccion']=len(read(BASE/'resultados/proximas_iteraciones.csv'))==6 and summary['busqueda_nueva']==False
  outside={(r['departamento'],r['fecha_mes']) for r in selectedtest if r['dentro_intervalo_95']=='False'}
  checks['cuatro_casos_fuera_de_banda_identificados']=outside=={('Áncash','2025-01-01'),('Ica','2025-01-01'),('Ica','2025-03-01'),('Tacna','2025-01-01')}
- result=dict(fecha='2026-11-30',correcto=all(checks.values()),controles=len(checks),comprobaciones=checks)
+ result=dict(fecha='2026-11-30',fecha_revision=datetime.now(timezone(timedelta(hours=-5))).date().isoformat(),correcto=all(checks.values()),controles=len(checks),comprobaciones=checks)
  (BASE/'resultados/verificacion_evaluacion.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(result,ensure_ascii=False,indent=2));assert result['correcto']
 if __name__=='__main__':main()

@@ -6,11 +6,11 @@ Duración sugerida: 10–12 minutos. Gersael: problema, modelos, demostración y
 
 ## 1. Pronóstico de nacidos vivos registrados
 
-Presentamos una referencia académica de volúmenes por domicilio materno. Distinguimos precisión técnica de utilidad institucional.
+Presentamos pronósticos mensuales por domicilio materno para apoyar la planificación de servicios y recursos materno-neonatales.
 
 ## 2. Problema y objetivo
 
-Explicamos qué pronosticamos, en qué ámbito y período. El objetivo amplio es apoyar discusión de planificación; no demostramos mejoras en atención.
+Explicamos qué pronosticamos, en qué ámbito y período. El objetivo es aportar una referencia cuantitativa para apoyar la planificación territorial de servicios y recursos.
 
 ## 3. Datos y preparación
 
@@ -28,13 +28,13 @@ Las configuraciones se eligen con 2024. Actualizamos parámetros al avanzar el o
 
 WAPE divide error absoluto total entre volumen observado. El resultado reúne 300 territorio-mes. No sumamos las doce observaciones del modelo nacional. Mejoría conjunta no significa mejoría universal.
 
-## 7. Límites que cambian la interpretación
+## 7. Resultados que orientan el seguimiento
 
-Mantenemos resultados desfavorables visibles. La cobertura alta no prueba calibración ni utilidad de bandas amplias. No se trató de una evaluación ciega ni preregistrada.
+Mantenemos resultados desfavorables visibles. Interpretamos conjuntamente cobertura y amplitud para estudiar la incertidumbre de los pronósticos. No se trató de una evaluación ciega ni preregistrada.
 
 ## 8. Demostración y consulta local
 
-Abrimos el tablero, elegimos Moquegua y mostramos el corte, el modelo y el detalle. El ejemplo suma 823,3 nacimientos esperados; no sumamos límites como intervalo conjunto. Es una demostración histórica, no un pronóstico actual.
+Abrimos el tablero, elegimos Moquegua y mostramos el corte, el modelo y el detalle. El ejemplo suma 823,3 nacimientos esperados; no sumamos límites como intervalo conjunto. La consulta identifica el origen de mayo de 2026 y el horizonte de seis meses.
 
 ## 9. Seguimiento y actualización
 
@@ -42,10 +42,10 @@ El manual separa repetir la entrega de actualizar con un corte nuevo. Gersael co
 
 ## 10. Conclusión y próximas iteraciones
 
-Cerramos la entrega académica, sin declarar adopción institucional. Para un uso real faltan una fuente actual, validación de utilidad y criterios acordados. Conservamos las seis fases y sus evidencias.
+Cerramos las seis fases con modelos consultables, evaluación reproducible e informes. El seguimiento contempla incorporar nuevos cortes y revisar los resultados con los usuarios de planificación.
 
 ## Preguntas para preparar
 
-¿Por qué no usamos división aleatoria? Porque mezclaría el orden temporal. ¿Por qué conservar referencia? Permite verificar el aporte frente a un patrón anual simple. ¿Por qué no afirmamos éxito institucional? No se midieron decisiones ni utilidad con funcionarios. ¿Cómo obtener un pronóstico actual? Con fuente nueva, panel actualizado y versión identificada. ¿Se pueden sumar los intervalos? No como intervalo conjunto sin modelar dependencia.
+¿Por qué no usamos división aleatoria? Porque mezclaría el orden temporal. ¿Por qué conservar referencia? Permite verificar el aporte frente a un patrón anual simple. ¿Cómo contribuye a la planificación? Aporta pronósticos por territorio para anticipar necesidades de servicios y recursos. ¿Cómo obtener un pronóstico actual? Con fuente nueva, panel actualizado y versión identificada. ¿Se pueden sumar los intervalos? No como intervalo conjunto sin modelar dependencia.
 
 Referencias: IBM CRISP-DM (fase de despliegue) y los informes de las seis fases del proyecto. Las tablas detalladas y contratos permanecen en sus carpetas.

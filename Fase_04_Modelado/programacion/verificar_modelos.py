@@ -1,5 +1,6 @@
 """Contrastes técnicos independientes de métricas, selección, artefactos y tiempo."""
 from pathlib import Path
+from datetime import datetime,timezone,timedelta
 import os
 for var in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'):os.environ[var]='1'
 import argparse,csv,gzip,hashlib,json,math,pickle
@@ -108,7 +109,7 @@ def main():
  c['rechaza_duplicados']=rejects(sample+[dict(sample[-1])])
  c['rechaza_conteos_negativos_o_no_finitos']=rejects(changed(0,nacidos_vivos=-1)) and rejects(changed(0,nacidos_vivos=float('nan')))
  c['identificadores_conservan_ceros']=next(r for r in selection if r['departamento']=='Amazonas')['id_serie']=='01'
- result=dict(fecha='2026-11-30',correcto=all(c.values()),controles=len(c),comprobaciones=c)
+ result=dict(fecha='2026-11-30',fecha_revision=datetime.now(timezone(timedelta(hours=-5))).date().isoformat(),correcto=all(c.values()),controles=len(c),comprobaciones=c)
  (BASE/'resultados/verificacion_tecnica.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps(result,ensure_ascii=False,indent=2),flush=True)
  assert result['correcto']

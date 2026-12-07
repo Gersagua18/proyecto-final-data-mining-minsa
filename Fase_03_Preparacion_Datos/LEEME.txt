@@ -26,8 +26,8 @@ resumen_preparacion.json: resultados de la preparación.
 manifiesto_datos.json: SHA-256 de los 40 productos preparados.
 
 Reproducción desde la carpeta principal del proyecto:
-python Fase_03_Preparacion_Datos/programacion/preparar_datos.py
-python Fase_03_Preparacion_Datos/programacion/graficar_preparacion.py
+python Fase_03_Preparacion_Datos/programacion/preparar_datos.py --salida Repeticiones/Fase03_revision
+python Fase_03_Preparacion_Datos/programacion/graficar_preparacion.py --fase Repeticiones/Fase03_revision
 
 La fuente original y el perfil de fase 2 se leen sin modificarlos.
 La preparación usa Python estándar; los gráficos requieren Matplotlib.
@@ -43,3 +43,6 @@ Validación: V2024_S1 y V2024_S2.
 Prueba: T2025_S1 y T2025_S2.
 Contraste parcial: C2026_PARCIAL.
 Demostración histórica: DEMO2026, junio–noviembre, origen mayo de 2026.
+
+ACTUALIZACIÓN DE LA REVISIÓN INTEGRAL — 07/12/2026
+El diccionario de las ocho columnas de entradas se encuentra en tablas/diccionario_entradas_pronostico.csv y en el informe. Para repetir la preparación, utiliza --salida con una carpeta nueva; el programa comprueba el destino antes de escribir.

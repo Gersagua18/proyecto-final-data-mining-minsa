@@ -1,0 +1,18 @@
+{
+  "correcto": true,
+  "fecha_revision": "2026-12-07",
+  "informe_revision_paginas": 5,
+  "enlaces_locales_validos": 36,
+  "manifiestos": {
+    "Fase_03_Preparacion_Datos": 40,
+    "Fase_04_Modelado": 98,
+    "Fase_05_Evaluacion": 34,
+    "Fase_06_Despliegue": 71
+  },
+  "archivos_base": 311,
+  "archivos_corregidos": 83,
+  "archivos_nuevos": 19,
+  "archivos_sin_cambios": 228,
+  "modelos_preservados": 52,
+  "entrega_original_sin_modificar": true
+}

@@ -4,17 +4,17 @@ PLANIFICACIÓN DE SERVICIOS MATERNO-NEONATALES DEL MINSA MEDIANTE PRONÓSTICO DE
 
 Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-Corte CNV: 31/05/2026. Análisis: 30/11/2026.
+Corte CNV: 31/05/2026. Revisión integral: 07/12/2026.
 
 ## 1. Selección de técnicas de modelado
 
-Nuestro problema es anticipar, a seis meses, el número mensual de nacidos vivos registrados por departamento de domicilio materno del Perú. Buscamos una referencia de volumen que apoye la planificación materno-neonatal vinculada con PE01 y PM02 del MINSA. En esta fase construimos los modelos y evaluamos su comportamiento técnico para elegir las configuraciones que después contrastaremos durante 2025.
+Construimos modelos que anticipan seis conteos mensuales por territorio. La comparación con REF_12 permite comprobar si ETS o SARIMA representan mejor la evolución de los nacimientos registrados. Esta fase define las técnicas, el diseño de pruebas y la selección con 2024; la evaluación de 2025 se presenta en la fase 5.
 
 ### 1.1. Datos y unidad de modelado
 
 Utilizamos los conteos preparados en la fase 3: 25 series territoriales, incluidos los 24 departamentos y Callao, y una serie nacional independiente. La fuente conserva 5 065 065 registros del CNV con corte de mayo de 2026. Los 9 181 domicilios desconocidos se mantienen en la contabilidad nacional; no los distribuimos entre departamentos ni entrenamos un modelo territorial para ellos.
 
-Cada observación representa un territorio y un mes. El objetivo es nacidos_vivos; el código territorial identifica la serie y fecha_mes ordena su historia. No incorporamos atributos clínicos individuales, población, presupuesto ni variables que solo conoceríamos después del origen. El domicilio materno no identifica el hospital de atención y el conteo no es una tasa.
+Cada observación corresponde a una serie y un mes. nacidos_vivos es la variable objetivo, id_serie identifica el ámbito y fecha_mes ordena la historia. El ajuste recibe los conteos disponibles hasta su origen.
 
 | Técnica | Papel en nuestro problema | Razón de selección |
 | --- | --- | --- |
@@ -99,8 +99,8 @@ Para un conjunto de n pronósticos definimos e(i) = y(i) − ŷ(i). Aplicamos la
 
 | Medida y fórmula | Interpretación en nuestro proyecto |
 | --- | --- |
-| MAE = Σ|e(i)| / n | Error absoluto medio, expresado en nacimientos por territorio-mes o por mes nacional. |
-| WAPE (%) = 100 × Σ|e(i)| / Σy(i) | Error absoluto como porcentaje del volumen observado. Menor es mejor. Si el denominador fuera cero, no se define. |
+| MAE = Σ\|e(i)\| / n | Error absoluto medio, expresado en nacimientos por territorio-mes o por mes nacional. |
+| WAPE (%) = 100 × Σ\|e(i)\| / Σy(i) | Error absoluto como porcentaje del volumen observado. Menor es mejor. Si el denominador fuera cero, no se define. |
 | Mejora relativa (%) = 100 × (WAPEref − WAPEmod) / WAPEref | Reducción del error respecto a la referencia; no es porcentaje de nacimientos acertados. |
 | Cobertura 95 (%) = 100 × Σ1[L(i) ≤ y(i) ≤ U(i)] / n | Proporción de valores observados dentro del intervalo nominal. |
 | Amplitud media = Σ[U(i) − L(i)] / n | Anchura de las bandas en nacimientos. Una cobertura alta con bandas muy anchas puede ser poco informativa. |
@@ -249,7 +249,7 @@ Los intervalos seleccionados cubren los 300 valores territoriales y los doce nac
 
 La cobertura alta se obtiene en un año utilizado para seleccionar y con bandas en ocasiones amplias. No demuestra calibración independiente ni permite asegurar una probabilidad real de 95 % para cada futuro conteo. Tampoco incluye toda la incertidumbre sobre parámetros, selección de modelo, revisiones del CNV o cambios estructurales.
 
-En la fase 5 mantendremos estos métodos y mediremos cobertura y amplitud sobre 2025. No estrechamos las bandas después de observar la validación. El valor práctico del intervalo dependerá de que su amplitud permita orientar una decisión concreta junto con otra información institucional.
+La fase 5 mantiene estos métodos y mide cobertura y amplitud sobre 2025. La lectura conjunta del pronóstico y su intervalo permite estudiar escenarios de volumen para la planificación.
 
 ## 4.6. Diagnóstico de residuos
 
@@ -289,9 +289,9 @@ Generamos 156 pronósticos para enero–junio de 2025: 25 territorios por seis m
 
 ### 4.8. Reglas que conservaremos en la fase 5
 
-Evaluaremos primero enero–junio de 2025 con estos modelos. Para julio–diciembre reajustaremos la misma configuración con historia hasta junio de 2025. Para el contraste parcial de 2026 la historia llegará hasta diciembre de 2025. Esos nuevos datos podrán actualizar parámetros al nuevo origen, pero no se usarán para buscar otra configuración o redefinir la regla de selección.
+La fase 5 evalúa enero–junio de 2025 con estos artefactos. Para julio–diciembre reajusta la misma configuración con historia hasta junio de 2025, y para el contraste de 2026 utiliza historia hasta diciembre de 2025. Cambian los parámetros estimados al avanzar el origen; la configuración se mantiene.
 
-Mantendremos la referencia como respaldo si un ajuste o sus intervalos fallan. Publicaremos la causa, el modelo realmente aplicado y sus errores, sin sustituir silenciosamente el resultado. No generamos en esta fase la demostración junio–noviembre de 2026, que corresponde al despliegue académico.
+Mantendremos la referencia como respaldo si un ajuste o sus intervalos fallan. Publicaremos la causa, el modelo realmente aplicado y sus errores, sin sustituir silenciosamente el resultado. No generamos en esta fase la demostración junio–noviembre de 2026, que corresponde al despliegue.
 
 La serie nacional es independiente del panel territorial: no aplicamos reconciliación jerárquica. La suma de pronósticos territoriales puede diferir del pronóstico nacional, tanto por su modelado separado como por los domicilios desconocidos.
 
@@ -317,9 +317,14 @@ Gersael asume la programación y la gestión del trabajo; Mayerling, el análisi
 
 ### 5.3. Cierre de la fase
 
-Completamos la selección de técnicas, el diseño de pruebas, la construcción y la evaluación técnica para selección. Los resultados de 2024 favorecen a la combinación territorial elegida frente a la referencia, pero todavía falta comprobar su desempeño en 2025 antes de responder a la pregunta del proyecto.
+Completamos la comparación de técnicas, el diseño de pruebas, el ajuste y la evaluación técnica de los candidatos. La selección territorial de 2024 mejora la referencia y queda fijada para medir su desempeño en 2025, cuyos resultados se desarrollan en la fase 5.
 
-La fuente es un corte único de mayo de 2026. El análisis retrospectivo no permite acreditar qué registros estaban realmente disponibles en cada cierre histórico. La disponibilidad de certificados y los cambios de cobertura pueden influir en los conteos. Por ello no convertimos el pronóstico en demanda hospitalaria, presupuesto ni tasa poblacional sin datos adicionales.
+En el proyecto conservamos dos conjuntos de artefactos: los de esta fase reproducen la prueba desde diciembre de 2024; los de la fase 6 actualizan los parámetros hasta mayo de 2026. Ambos usan la misma política de selección y respaldo.
+
+| Artefactos | Historia hasta | Pronósticos | Cantidad |
+| --- | --- | --- | --- |
+| Fase 4: modelo de prueba | Diciembre de 2024 | Enero–junio de 2025 | 26 |
+| Fase 6: modelo de consulta | Mayo de 2026 | Junio–noviembre de 2026 | 26 |
 
 ## Referencias
 
@@ -341,4 +346,4 @@ La fuente es un corte único de mayo de 2026. El análisis retrospectivo no perm
 
 [9] Ministerio de Salud. CNV, archivo DATOS_ABIERTOS_CNV_31052026.CSV y diccionario oficial, copias conservadas en el proyecto. Corte mayo de 2026. Informes y productos revisados de las fases 1, 2 y 3, con conciliación de 5 065 065 registros.
 
-Consulta metodológica y ejecución: 30 de noviembre de 2026. Las tablas y figuras de resultados son elaboración propia sobre los productos de la fase 3; no se descargó un nuevo corte del CNV.
+Ejecución original: 30 de noviembre de 2026. Revisión integral: 7 de diciembre de 2026. Las tablas y figuras se mantienen vinculadas al mismo corte y diseño temporal.

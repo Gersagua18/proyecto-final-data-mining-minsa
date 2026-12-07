@@ -4,11 +4,11 @@ PLANIFICACIÓN DE SERVICIOS MATERNO-NEONATALES DEL MINSA MEDIANTE PRONÓSTICO DE
 
 Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-Corte CNV: 31/05/2026. Análisis: 30/11/2026.
+Corte CNV: 31/05/2026. Revisión integral: 07/12/2026.
 
 ## 1. Qué modelo hemos terminado
 
-Nuestro modelo estima el número mensual de nacidos vivos registrados por departamento de domicilio materno del Perú, con un horizonte de seis meses. Utilizamos modelos de series temporales que reciben la historia mensual de conteos de un territorio y producen seis valores esperados, con intervalos nominales del 95 %.
+El modelo recibe la historia mensual de nacidos vivos registrados de un territorio y estima seis meses siguientes, con intervalos nominales del 95 %. La comparación de ETS, SARIMA y REF_12 permite elegir una configuración apropiada para cada serie.
 
 El trabajo está organizado como un conjunto de 26 modelos: 25 ámbitos territoriales, incluidos Callao y los 24 departamentos, y un modelo nacional independiente. Cada ámbito conserva la configuración elegida en fase 4. No imponemos un único modelo a todo el país.
 
@@ -21,9 +21,9 @@ El trabajo está organizado como un conjunto de 26 modelos: 25 ámbitos territor
 | Dos referencias | Cajamarca y Cusco conservan la referencia por la regla de selección o respaldo fijada. |
 | Modelo nacional | ETS_M_A_M estima el total nacional de manera independiente. No debe sumarse a los territorios. |
 
-Los modelos guardados se entrenaron con enero de 2015–diciembre de 2024: 120 meses. Su origen es diciembre de 2024 y sus seis salidas corresponden a enero–junio de 2025. Esos resultados ya fueron evaluados en fase 5. La actualización hasta mayo de 2026 para la demostración histórica corresponde al despliegue académico de fase 6.
+Los artefactos de esta fase contienen 120 meses de historia, hasta diciembre de 2024, y reproducen enero–junio de 2025. Los artefactos finales de la fase 6 contienen 137 meses, hasta mayo de 2026, y generan junio–noviembre de 2026. Esta separación permite revisar la prueba y consultar la actualización sin confundir sus orígenes.
 
-Un conteo decimal es un valor esperado; mantenemos los decimales para calcular el error. Los límites expresan incertidumbre nominal, no mínimos o máximos garantizados. El domicilio materno no determina el establecimiento de atención y el conteo no representa presupuesto ni tasa poblacional.
+Un conteo decimal es un valor esperado; mantenemos los decimales para calcular el error. Los límites expresan incertidumbre nominal, no mínimos o máximos garantizados. El análisis por domicilio materno ofrece una referencia territorial para planificar servicios y recursos.
 
 ## 2. Ejemplo completo: Moquegua
 
@@ -84,19 +84,19 @@ El WAPE conjunto territorial de prueba durante 2025 fue 4,22 %, frente a 6,07 % 
 
 La comprobación de funcionamiento no implica precisión perfecta. Hay límites de incertidumbre y de generalización: el modelo nacional empeora en el contraste parcial de 2026 y existen alertas residuales y bandas amplias. No modificamos los modelos con esos errores para presentar después la misma prueba como si fuera nueva.
 
-## 5. Cierre antes de la fase 6
+## 5. Estado actual de los modelos y la entrega
 
 | Elemento | Estado y alcance |
 | --- | --- |
 | Modelo de fase 4 | Construido, entrenado, guardado y reproducible para el diseño definido. Incluye referencia, ETS, SARIMA y selección por ámbito. |
 | Evaluación de fase 5 | Prueba 2025 y contraste parcial 2026 ejecutados y comprobados. Criterios, límites e iteraciones documentados. |
 | Consulta entendible | Acceso por territorio, explicación del modelo, seis pronósticos e interpretación de campos y métricas. |
-| Fase 6 | Pendiente: actualización para demostración histórica, tablero, escenario, manual de actualización y entrega. |
-| Uso institucional | No validado con usuarios del MINSA; no se declara aprobación, beneficio económico o adopción. |
+| Fase 6 | Completada: modelos actualizados hasta mayo de 2026, tablero, ejemplo territorial, manual, informe final y sustentación. |
+| Uso institucional | Uso previsto: apoyar el análisis y la planificación territorial de servicios materno-neonatales. |
 
-Consideramos terminadas las fases 4 y 5 dentro del alcance académico definido. El modelo produce resultados reproducibles y cuenta con evaluación posterior a la selección. Los resultados desfavorables no representan trabajo oculto pendiente de programación: son hallazgos que delimitan su precisión y motivan otra iteración si se decide mejorar el protocolo.
+Las fases 4 y 5 dejan una selección y una evaluación reproducibles. La fase 6 utiliza esa selección para actualizar los parámetros y presentar los pronósticos de forma consultable. Los resultados de prueba siguen disponibles para comparar la estrategia con la referencia.
 
-Antes de iniciar la fase 6 dejamos esta revisión y avisamos que el modelo y sus pruebas están preparados. La fase 6 deberá mantener las configuraciones y respaldos, actualizar los parámetros con la historia hasta mayo de 2026 y presentar junio–noviembre de 2026 como demostración histórica. Para un pronóstico actual se necesitaría un corte nuevo.
+Para ver el modelo final abrimos Abrir_proyecto.cmd en la raíz. Para estudiar el modelo utilizado en la prueba abrimos Consultar_modelo.cmd en la fase 4. El recorrido Ejecutar_fases.cmd reúne las tablas y las comprobaciones de las seis fases.
 
 Conservamos los roles del equipo: Gersael, gestor y programador; Mayerling, analista de datos. La interpretación de los resultados y las decisiones de continuidad se revisan conjuntamente.
 

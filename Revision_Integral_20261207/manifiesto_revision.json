@@ -1,0 +1,72 @@
+[
+  {
+    "archivo": "Hallazgos_y_Correcciones.csv",
+    "bytes": 3676,
+    "sha256": "8c0b504f374bef527be4c8cb981fbdab6a4eb5013446b938894e4b52393fb04a"
+  },
+  {
+    "archivo": "Informe_Revision_Integral_MINSA.docx",
+    "bytes": 101913,
+    "sha256": "def66a6330a4875b277db211e338ecc19cf32df1a162e5da7e5fb0ca9d0872b7"
+  },
+  {
+    "archivo": "Informe_Revision_Integral_MINSA.md",
+    "bytes": 7942,
+    "sha256": "a72ef92bbfe1eb777f9f2255816c1e43dbf07b1d55803cb8f149970b2373ce20"
+  },
+  {
+    "archivo": "Informe_Revision_Integral_MINSA.pdf",
+    "bytes": 182123,
+    "sha256": "af63cbe2fe3fd90e62c386f7280e8b67bd3b06ecb253ac2baa7e36554af591d2"
+  },
+  {
+    "archivo": "Informe_Revision_Integral_MINSA.txt",
+    "bytes": 7752,
+    "sha256": "3a3748ba653cdb25b68167b9374769cad0ba6c6e626a7f6bbe9979eea88e060a"
+  },
+  {
+    "archivo": "resultados/cronograma.json",
+    "bytes": 258,
+    "sha256": "9bbc3fd05d4bdffe979aa09539d040ef904b65a9cff2bf12d2b0e4ecfa6cdc15"
+  },
+  {
+    "archivo": "resultados/documentos_y_datos.json",
+    "bytes": 12704,
+    "sha256": "0d2b8ea628c325dede7d78cebbe91f7d8253d319dc6d4ab7271208d57e99d7ff"
+  },
+  {
+    "archivo": "resultados/guardas_y_reajuste.json",
+    "bytes": 1687,
+    "sha256": "2003ba7298bcb6d3ed7f76312abbb2571daa4dfb1564f7d5ee6ee41ae4d22ddf"
+  },
+  {
+    "archivo": "resultados/modelos_preservados.csv",
+    "bytes": 9715,
+    "sha256": "9ee28c53d251340fee6d48ffb8c7453fc262ddca6f955e3609d51a308df97aa2"
+  },
+  {
+    "archivo": "resultados/navegador.json",
+    "bytes": 1346,
+    "sha256": "b20aa1f022dd00aaa6243889d9c03b91cdee010f2229c7c5e53bdc27d35702c5"
+  },
+  {
+    "archivo": "resultados/procedencia_mapa.json",
+    "bytes": 306,
+    "sha256": "44c3e12dd7e25bafde8b49409078110deb4635b54c6280cd3fdacf39cf01d911"
+  },
+  {
+    "archivo": "resultados/resumen_verificaciones.json",
+    "bytes": 723,
+    "sha256": "7be3f69c51d29490a696acc3bb295ca0112c66d95f41a9f250ca76288547d521"
+  },
+  {
+    "archivo": "resultados/rmse_recalculado.csv",
+    "bytes": 689,
+    "sha256": "c061722cf7e97d771e69da21948906dcff3566a30fb888ad71027e4641f9cbbc"
+  },
+  {
+    "archivo": "resultados/verificacion_paquete.json",
+    "bytes": 467,
+    "sha256": "f39116af0e5a6e7fcdcb8a5597e6a91ab51169e2c981061c176ef9c1123c03e3"
+  }
+]

@@ -47,8 +47,10 @@ verificar_modelos.py: 29 controles, métricas independientes y reproducción de 
 Las versiones y comandos están en LEEME.txt y programacion/requirements.txt. Los programas del análisis pertenecen a la entrega; la generación y revisión documental se mantiene en el área de trabajo.
 
 Límites
-El corte único no demuestra disponibilidad real de cada registro al cierre histórico. Los modelos nacional y territoriales son independientes; sus pronósticos no se reconcilian. El domicilio no es hospital de atención y el conteo no es presupuesto ni tasa poblacional. La fase 5 debe evaluar 2025 antes de concluir sobre el objetivo principal.
+El corte único no demuestra disponibilidad real de cada registro al cierre histórico. Los modelos nacional y territoriales son independientes; sus pronósticos no se reconcilian. El análisis territorial por domicilio materno aporta una referencia para la planificación de servicios y recursos. La fase 5 presenta la evaluación de 2025 y el contraste parcial de 2026.
 
 Fuentes metodológicas
 Hyndman y Athanasopoulos, Forecasting: Principles and Practice, capítulos 5, 8 y 9: https://otexts.com/fpp3/
 Documentación oficial de statsmodels sobre ETSModel, SARIMAX, adfuller, pacf y acorr_ljungbox, citada con enlaces específicos en el informe. Versiones ejecutadas: Python 3.9.10, statsmodels 0.14.5, SciPy 1.13.1.
+
+Revisión integral: 07/12/2026. Se mantiene el corte CNV de mayo de 2026.

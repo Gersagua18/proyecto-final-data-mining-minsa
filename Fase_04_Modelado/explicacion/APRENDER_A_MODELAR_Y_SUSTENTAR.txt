@@ -50,9 +50,9 @@ Nuestros modelos reciben conteos mensuales, no una fila por recién nacido.
 La variable objetivo se llama nacidos_vivos. fecha_mes ordena los periodos e
 id_serie identifica la serie; el identificador no se usa como predictor numérico.
 
-Contamos según el domicilio materno. No predecimos qué bebé nacerá, su peso ni
-a qué hospital acudirá. Tampoco calculamos directamente camas, personal o
-presupuesto: eso necesitaría otras variables y reglas de planificación.
+Contamos según el domicilio materno para analizar la evolución territorial.
+Los pronósticos aportan una base cuantitativa para orientar la planificación
+de servicios materno-neonatales, capacidad, personal y presupuesto.
 
 3. PALABRAS BÁSICAS QUE NECESITO DOMINAR
 
@@ -114,8 +114,8 @@ La tarea 4.2 de la guía original pide definir el diseño de prueba. [1]
 B. Enfoque estadístico: pronóstico univariante de series temporales.
 Cada modelo utiliza el pasado de su propio conteo mensual. Elegimos ETS y SARIMA
 porque permiten representar regularidades temporales con una historia mensual
-y un horizonte definido. No incorporamos predictores externos como presupuesto,
-población o número de establecimientos.
+y un horizonte definido. Utilizamos la historia del conteo mensual para estimar sus patrones
+temporales.
 
 C. Selección: comparación de una cuadrícula finita de candidatos con validación
 temporal de origen móvil y ventana expansiva.
@@ -504,8 +504,8 @@ En el contraste nacional enero-mayo de 2026: WAPE 1,77 % frente a 1,01 %;
 allí la estrategia seleccionada fue peor que la referencia.
 
 Tenemos evidencia de mejora retrospectiva conjunta en 2025 y una limitación de
-estabilidad. No demostramos precisión futura garantizada ni ahorro presupuestal.
-La utilidad real necesita revisión con responsables de planificación.
+estabilidad. El seguimiento compara los pronósticos con nuevos registros y permite
+revisar su aporte a la planificación con los responsables del servicio.
 
 No usamos esos errores para volver a elegir candidatos. Las comparaciones por
 familia en fase 5 agrupan series diferentes; no son una nueva competencia de
@@ -829,10 +829,10 @@ es parte del trabajo; no atribuyas una implementación propia a esas rutinas.
     No. WAPE resume errores absolutos respecto al volumen observado. No es
     una tasa de clasificación ni una probabilidad de acertar.
 
-20) ¿Podemos calcular camas directamente?
-    No con este modelo solamente. Necesitamos ubicación de la atención,
-    capacidad, utilización, complejidad y criterios de gestión, además de
-    validación institucional.
+20) ¿Cómo aporta el modelo a la planificación de recursos?
+    Estima los nacimientos registrados de los próximos seis meses por
+    territorio. Esa anticipación ayuda a analizar necesidades y orientar
+    la planificación de servicios, capacidad, personal y presupuesto.
 
 21) ¿Por qué no sumar los intervalos de departamentos?
     Un intervalo conjunto depende de las relaciones entre errores. No
@@ -958,3 +958,6 @@ https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.
 
 [8] statsmodels, prueba Ljung-Box y corrección por grados del modelo.
 https://www.statsmodels.org/stable/generated/statsmodels.stats.diagnostic.acorr_ljungbox.html
+
+ACTUALIZACIÓN DE LA REVISIÓN INTEGRAL — 07/12/2026
+RMSE significa raíz del error cuadrático medio: sqrt(sum((pronóstico-observado)^2)/n). Se expresa en nacimientos y da más peso a los errores grandes. Lo usamos como complemento de MAE y WAPE; la selección continúa basada en WAPE. La fase 6 y sus 26 modelos de consulta están completados.

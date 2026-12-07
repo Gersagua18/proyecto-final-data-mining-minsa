@@ -26,6 +26,8 @@ def seed(nivel,sid,j):return int(hashlib.sha256((nivel+sid).encode()).hexdigest(
 
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--fase3',type=Path,default=BASE.parent/'Fase_03_Preparacion_Datos');ap.add_argument('--fase4',type=Path,default=BASE.parent/'Fase_04_Modelado');args=ap.parse_args();f3=args.fase3.resolve();f4=args.fase4.resolve()
+ contract=BASE/'configuracion/contrato_evaluacion.json'
+ if contract.exists():raise RuntimeError('Existe una evaluación; repetir en otra carpeta para preservar resultados.')
  for folder in ('configuracion','resultados','predicciones','graficos'):(BASE/folder).mkdir(exist_ok=True)
  sys.path.insert(0,str(f4/'programacion'));import modelos_pronostico as api
  import numpy as np,scipy,statsmodels
@@ -42,8 +44,6 @@ def main():
  source=[dict(fase='4' if p.is_relative_to(f4) else '3',archivo=p.relative_to(f4 if p.is_relative_to(f4) else f3).as_posix(),sha256=sha(p)) for p in files]
  evaluation_protocol=dict(fecha='2026-11-30',seleccion_sha256=sha(f4/'configuracion/seleccion_congelada.json'),ventanas=list(WINDOWS),prueba_principal='2025',contraste_secundario='2026-01 a 2026-05',horizontes=[6,6,5],busqueda_nueva=False,regla_respaldo='REF_12 ante fallo de ajuste o intervalos; no sustituir por un candidato elegido con errores de prueba.',reutilizar_primer_semestre='Predicciones inmutables de fase 4',semillas='Fase 4 j=2 para T2025_S1; j=3 para T2025_S2; j=4 para C2026_PARCIAL; SHA256(nivel+id) módulo 1000000 +42+j',exito_precision='WAPE conjunto territorial 2025 estrictamente menor que referencia; sin umbral adicional.',incertidumbre='Reportar método, cobertura y amplitud del 95 % nominal; no fijar umbral retrospectivo.',sesgo='pronóstico menos observado; valores positivos indican sobreestimación.',limite='Corte único retrospectivo; datos de prueba ya construidos y verificados en fase 3. No evaluación ciega ni preregistro.')
  dump(BASE/'configuracion/protocolo_evaluacion.json',evaluation_protocol)
- contract=BASE/'configuracion/contrato_evaluacion.json'
- if contract.exists():raise RuntimeError('Existe una evaluación; repetir en otra carpeta para preservar resultados.')
  dump(contract,dict(inicio_utc=datetime.now(timezone.utc).isoformat(),insumos=source,protocolo_sha256=sha(BASE/'configuracion/protocolo_evaluacion.json'),programa_sha256=sha(__file__),criterio_fijado_antes_de_metricas=True))
  reserved=read(f4/'predicciones/reservados_2025_S1_sin_objetivos.csv');assert len(reserved)==156 and all('real' not in r for r in reserved)
  predictions=[];logs=[];parameters=[];started=time.monotonic()

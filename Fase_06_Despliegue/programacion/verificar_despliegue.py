@@ -17,7 +17,7 @@ def main():
   if not ok:raise AssertionError(name)
  check('Contrato: demostración sin objetivos',contract['objetivos_observados'] is False)
  check('Ocho insumos conservan SHA-256',len(contract['insumos'])==8 and all(sha(root/x['archivo'])==x['sha256'] for x in contract['insumos']))
- check('Programa coincide con ejecución registrada',sha(f/'programacion/generar_demostracion.py')==contract['codigo_sha256'])
+ check('Programa coincide con ejecución registrada',sha(f/contract.get('archivo_codigo_ejecucion','programacion/generar_demostracion.py'))==contract['codigo_sha256'] and (not contract.get('revision_programacion') or sha(f/'programacion/generar_demostracion.py')==contract['revision_programacion']['codigo_actual_sha256']))
  check('26 modelos y 156 pronósticos únicos',len(meta['modelos'])==26 and len(pred)==156 and len({(r['nivel'],r['id_serie'],r['fecha_mes']) for r in pred})==156)
  check('Sin columna de objetivo futuro','real' not in pred[0] and 'observado' not in pred[0])
  check('137 meses por serie; 3562 filas',len(history)==3562 and all(sum((h['nivel'],h['id_serie'])==(m['nivel'],m['id_serie']) for h in history)==137 for m in meta['modelos']))

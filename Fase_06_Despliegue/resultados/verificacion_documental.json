@@ -1,128 +1,419 @@
 {
   "correcto": true,
-  "pruebas": 25,
+  "fecha_revision": "2026-12-07",
+  "pruebas": 97,
+  "alcance": "Revisión integral de nueve documentos y datos relacionados",
   "documentos": [
     {
       "documento": "Informe_Fase_06_Despliegue_MINSA",
+      "fase": "Fase_06_Despliegue",
       "paginas_pdf": 11,
       "paginas_planificadas": 11,
       "tablas": 9
     },
     {
-      "documento": "Manual_Uso_y_Actualizacion_MINSA",
-      "paginas_pdf": 7,
-      "paginas_planificadas": 7,
-      "tablas": 4
-    },
-    {
       "documento": "Informe_Final_Proyecto_MINSA",
+      "fase": "Fase_06_Despliegue",
       "paginas_pdf": 9,
       "paginas_planificadas": 9,
       "tablas": 7
+    },
+    {
+      "documento": "Manual_Uso_y_Actualizacion_MINSA",
+      "fase": "Fase_06_Despliegue",
+      "paginas_pdf": 7,
+      "paginas_planificadas": 7,
+      "tablas": 4
     }
   ],
-  "diapositivas": 10,
   "detalle": [
     {
-      "prueba": "Informe_Fase_06_Despliegue_MINSA contenido completo PDF/Word",
+      "prueba": "Guia_Modelo_Entrenado_y_Pruebas: Word íntegro",
       "correcto": true
     },
     {
-      "prueba": "Informe_Fase_06_Despliegue_MINSA dos logos en portada",
+      "prueba": "Guia_Modelo_Entrenado_y_Pruebas: contenido completo PDF/Word",
       "correcto": true
     },
     {
-      "prueba": "Informe_Fase_06_Despliegue_MINSA tablas Word",
+      "prueba": "Guia_Modelo_Entrenado_y_Pruebas: dos logos",
       "correcto": true
     },
     {
-      "prueba": "Informe_Fase_06_Despliegue_MINSA páginas sin desborde",
+      "prueba": "Guia_Modelo_Entrenado_y_Pruebas: texto dentro de página",
       "correcto": true
     },
     {
-      "prueba": "Informe_Fase_06_Despliegue_MINSA sin páginas casi vacías",
+      "prueba": "Guia_Modelo_Entrenado_y_Pruebas: páginas con contenido",
       "correcto": true
     },
     {
-      "prueba": "Informe_Fase_06_Despliegue_MINSA formatos MD/TXT",
+      "prueba": "Guia_Modelo_Entrenado_y_Pruebas: tablas Markdown válidas",
       "correcto": true
     },
     {
-      "prueba": "Manual_Uso_y_Actualizacion_MINSA contenido completo PDF/Word",
+      "prueba": "Guia_Modelo_Entrenado_y_Pruebas: revisión identificada",
       "correcto": true
     },
     {
-      "prueba": "Manual_Uso_y_Actualizacion_MINSA dos logos en portada",
+      "prueba": "Guia_Modelo_Entrenado_y_Pruebas: tablas Word completas",
       "correcto": true
     },
     {
-      "prueba": "Manual_Uso_y_Actualizacion_MINSA tablas Word",
+      "prueba": "Informe_Fase_01_Comprension_del_Negocio_MINSA: Word íntegro",
       "correcto": true
     },
     {
-      "prueba": "Manual_Uso_y_Actualizacion_MINSA páginas sin desborde",
+      "prueba": "Informe_Fase_01_Comprension_del_Negocio_MINSA: contenido completo PDF/Word",
       "correcto": true
     },
     {
-      "prueba": "Manual_Uso_y_Actualizacion_MINSA sin páginas casi vacías",
+      "prueba": "Informe_Fase_01_Comprension_del_Negocio_MINSA: dos logos",
       "correcto": true
     },
     {
-      "prueba": "Manual_Uso_y_Actualizacion_MINSA formatos MD/TXT",
+      "prueba": "Informe_Fase_01_Comprension_del_Negocio_MINSA: texto dentro de página",
       "correcto": true
     },
     {
-      "prueba": "Informe_Final_Proyecto_MINSA contenido completo PDF/Word",
+      "prueba": "Informe_Fase_01_Comprension_del_Negocio_MINSA: páginas con contenido",
       "correcto": true
     },
     {
-      "prueba": "Informe_Final_Proyecto_MINSA dos logos en portada",
+      "prueba": "Informe_Fase_01_Comprension_del_Negocio_MINSA: tablas Markdown válidas",
       "correcto": true
     },
     {
-      "prueba": "Informe_Final_Proyecto_MINSA tablas Word",
+      "prueba": "Informe_Fase_01_Comprension_del_Negocio_MINSA: revisión identificada",
       "correcto": true
     },
     {
-      "prueba": "Informe_Final_Proyecto_MINSA páginas sin desborde",
+      "prueba": "Informe_Fase_01_Comprension_del_Negocio_MINSA: tablas Word completas",
       "correcto": true
     },
     {
-      "prueba": "Informe_Final_Proyecto_MINSA sin páginas casi vacías",
+      "prueba": "Informe_Fase_02_Comprension_Datos_MINSA: Word íntegro",
       "correcto": true
     },
     {
-      "prueba": "Informe_Final_Proyecto_MINSA formatos MD/TXT",
+      "prueba": "Informe_Fase_02_Comprension_Datos_MINSA: contenido completo PDF/Word",
       "correcto": true
     },
     {
-      "prueba": "Sustentación PDF: diez diapositivas",
+      "prueba": "Informe_Fase_02_Comprension_Datos_MINSA: dos logos",
       "correcto": true
     },
     {
-      "prueba": "Sustentación PDF: texto dentro de página",
+      "prueba": "Informe_Fase_02_Comprension_Datos_MINSA: texto dentro de página",
       "correcto": true
     },
     {
-      "prueba": "PPTX: paquete íntegro",
+      "prueba": "Informe_Fase_02_Comprension_Datos_MINSA: páginas con contenido",
       "correcto": true
     },
     {
-      "prueba": "PPTX: diez diapositivas editables",
+      "prueba": "Informe_Fase_02_Comprension_Datos_MINSA: tablas Markdown válidas",
       "correcto": true
     },
     {
-      "prueba": "PPTX: relaciones internas válidas",
+      "prueba": "Informe_Fase_02_Comprension_Datos_MINSA: revisión identificada",
       "correcto": true
     },
     {
-      "prueba": "PPTX: todos los textos PDF presentes",
+      "prueba": "Informe_Fase_02_Comprension_Datos_MINSA: tablas Word completas",
       "correcto": true
     },
     {
-      "prueba": "Enlaces PDF locales válidos",
+      "prueba": "Informe_Fase_03_Preparacion_Datos_MINSA: Word íntegro",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_03_Preparacion_Datos_MINSA: contenido completo PDF/Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_03_Preparacion_Datos_MINSA: dos logos",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_03_Preparacion_Datos_MINSA: texto dentro de página",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_03_Preparacion_Datos_MINSA: páginas con contenido",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_03_Preparacion_Datos_MINSA: tablas Markdown válidas",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_03_Preparacion_Datos_MINSA: revisión identificada",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_03_Preparacion_Datos_MINSA: tablas Word completas",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_04_Modelado_MINSA: Word íntegro",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_04_Modelado_MINSA: contenido completo PDF/Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_04_Modelado_MINSA: dos logos",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_04_Modelado_MINSA: texto dentro de página",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_04_Modelado_MINSA: páginas con contenido",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_04_Modelado_MINSA: tablas Markdown válidas",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_04_Modelado_MINSA: revisión identificada",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_04_Modelado_MINSA: tablas Word completas",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_05_Evaluacion_MINSA: Word íntegro",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_05_Evaluacion_MINSA: contenido completo PDF/Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_05_Evaluacion_MINSA: dos logos",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_05_Evaluacion_MINSA: texto dentro de página",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_05_Evaluacion_MINSA: páginas con contenido",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_05_Evaluacion_MINSA: tablas Markdown válidas",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_05_Evaluacion_MINSA: revisión identificada",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_05_Evaluacion_MINSA: tablas Word completas",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA: Word íntegro",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA: contenido completo PDF/Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA: dos logos",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA: texto dentro de página",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA: páginas con contenido",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA: tablas Markdown válidas",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA: revisión identificada",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Fase_06_Despliegue_MINSA: tablas Word completas",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA: Word íntegro",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA: contenido completo PDF/Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA: dos logos",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA: texto dentro de página",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA: páginas con contenido",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA: tablas Markdown válidas",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA: revisión identificada",
+      "correcto": true
+    },
+    {
+      "prueba": "Informe_Final_Proyecto_MINSA: tablas Word completas",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA: Word íntegro",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA: contenido completo PDF/Word",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA: dos logos",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA: texto dentro de página",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA: páginas con contenido",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA: tablas Markdown válidas",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA: revisión identificada",
+      "correcto": true
+    },
+    {
+      "prueba": "Manual_Uso_y_Actualizacion_MINSA: tablas Word completas",
+      "correcto": true
+    },
+    {
+      "prueba": "Presentación: diez diapositivas",
+      "correcto": true
+    },
+    {
+      "prueba": "Presentación: límites de página",
+      "correcto": true
+    },
+    {
+      "prueba": "Presentación: PPTX íntegro",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 1: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 2: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 3: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 4: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 5: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 6: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 7: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 8: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 9: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Diapositiva 10: PDF/PPTX coherentes",
+      "correcto": true
+    },
+    {
+      "prueba": "Fase_02_Comprension_Datos: recálculo exacto de 9 tablas desde la fuente",
+      "correcto": true
+    },
+    {
+      "prueba": "Fase_03_Preparacion_Datos: recálculo exacto de 46 tablas desde la fuente",
+      "correcto": true
+    },
+    {
+      "prueba": "Diccionario de ocho entradas reproducido por la preparación",
+      "correcto": true
+    },
+    {
+      "prueba": "Los 52 artefactos originales conservan sus bytes",
+      "correcto": true
+    },
+    {
+      "prueba": "API y selección de modelos conservadas",
+      "correcto": true
+    },
+    {
+      "prueba": "Problema de investigación: veinte líneas",
+      "correcto": true
+    },
+    {
+      "prueba": "Todos los programas compilan",
+      "correcto": true
+    },
+    {
+      "prueba": "MPP/XML: 43 tareas y atributos iguales",
+      "correcto": true
+    },
+    {
+      "prueba": "MPP/XML: dependencias iguales",
+      "correcto": true
+    },
+    {
+      "prueba": "MPP/XML: 40 asignaciones efectivas iguales",
+      "correcto": true
+    },
+    {
+      "prueba": "MPP: nota interna actualizada",
+      "correcto": true
+    },
+    {
+      "prueba": "Los informes reflejan la entrega completada",
       "correcto": true
     }
-  ],
-  "limite_pptx": "Paquete XML y correspondencia de textos comprobados; sin reapertura automatizada en PowerPoint."
+  ]
 }

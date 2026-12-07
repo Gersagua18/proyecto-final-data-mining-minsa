@@ -3,7 +3,7 @@ Uso: python analizar_datos.py --fuente ruta.csv --salida carpeta_fase_2
 """
 from pathlib import Path
 from collections import Counter
-from datetime import date
+from datetime import date,datetime,timezone,timedelta
 import argparse,csv,hashlib,json,math,re,time
 
 BASE=Path(__file__).resolve().parent
@@ -46,7 +46,9 @@ def estadisticas(counter):
  porcentaje_alertas=pct(out,n),desviacion=math.sqrt(sum(c*(v-mean)**2 for v,c in pairs)/n))
 
 def analizar(source,out):
- begin=time.monotonic();out.mkdir(parents=True,exist_ok=True)
+ out=Path(out).resolve()
+ if out.exists():raise FileExistsError("La carpeta de salida ya existe. Indica --salida con una carpeta nueva para conservar la versión entregada.")
+ begin=time.monotonic();out.mkdir(parents=True,exist_ok=False)
  tables=out/"tablas";tables.mkdir(exist_ok=True)
  counts=Counter();monthly=Counter();territory=Counter();unknown=Counter()
  digest=hashlib.sha256();anomalies=[]
@@ -165,7 +167,7 @@ def analizar(source,out):
   "patron_solo_2015_2023":len(training)==108 and season[0]["n_anios"]==9,
   "sin_conteos_negativos":all(v>=0 for v in monthly.values())}
  assert all(checks.values()),checks
- result=dict(fecha_revision="2026-11-30",fuente=source.name,bytes=source.stat().st_size,sha256=digest.hexdigest(),
+ result=dict(fecha_revision=datetime.now(timezone(timedelta(hours=-5))).date().isoformat(),version_estudio="2026-11-30",fuente=source.name,bytes=source.stat().st_size,sha256=digest.hexdigest(),
   registros=n,variables=header,meses=len(periods),primer_mes=periods[0],ultimo_mes=periods[-1],
   anomalias_estructura=len(anomalies),lineas_vacias=counts["lineas_vacias"],fechas_invalidas=counts["fecha_invalida"],
   territorio_identificado=valid_geo,territorio_desconocido=sum(unknown.values()),

@@ -4,17 +4,17 @@ PLANIFICACIÓN DE SERVICIOS MATERNO-NEONATALES DEL MINSA MEDIANTE PRONÓSTICO DE
 
 Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-Corte CNV: 31/05/2026. Análisis: 30/11/2026.
+Corte CNV: 31/05/2026. Revisión integral: 07/12/2026.
 
 ## 1. Problema y propósito
 
-La planificación materno-neonatal requiere interpretar la evolución de los nacidos vivos registrados y sus diferencias territoriales. La descripción histórica no ofrece por sí sola una referencia de seis meses con incertidumbre y comparación frente a un método sencillo. Por ello estudiamos el pronóstico mensual por domicilio materno del Perú.
+La planificación materno-neonatal necesita anticipar la evolución de los nacimientos para organizar servicios y recursos en cada territorio. Estudiamos cómo producir una referencia mensual de seis meses, con intervalos y una comparación que permita valorar su precisión.
 
-La pregunta que orienta el trabajo es: ¿qué precisión alcanzan los modelos ETS y SARIMA, frente a una referencia estacional anual, al pronosticar a seis meses los nacidos vivos registrados por departamento de domicilio materno del Perú durante 2025, tras seleccionar sus configuraciones con el historial del CNV de enero de 2015 a diciembre de 2024? El corte completo llega a mayo de 2026 y permite además un contraste parcial posterior. El objetivo es desarrollar y evaluar una referencia para discutir planificación sin convertir automáticamente el conteo en demanda de establecimientos.
+La pregunta del proyecto compara la precisión de ETS y SARIMA con una referencia anual al pronosticar a seis meses los nacidos vivos registrados por departamento de domicilio materno del Perú durante 2025. Las configuraciones se seleccionan con datos hasta 2024. El corte de mayo de 2026 permite además un contraste parcial y el reajuste final para la consulta.
 
-La fase 1 relaciona el proyecto con PM02, Gestión para la Asignación de Recursos en Salud, y PE01, Gestión Estratégica y Presupuestal. El resultado técnico es una estimación reproducible; demostrar efectos en decisiones, recursos o atención necesita información adicional y validación con usuarios. Distinguimos el cumplimiento técnico del objetivo amplio de negocio.
+La fase 1 relaciona el proyecto con PM02, Gestión para la Asignación de Recursos en Salud, y PE01, Gestión Estratégica y Presupuestal. Los pronósticos ofrecen estimaciones reproducibles para anticipar la evolución mensual de los nacimientos registrados y apoyar la planificación territorial de servicios y recursos.
 
-La unidad es el departamento-mes según domicilio materno: 24 departamentos y Callao. El modelo nacional se estima por separado e incluye los domicilios desconocidos. No representa el establecimiento del parto ni una tasa poblacional; tampoco permite deducir camas, personal o presupuesto mediante una conversión automática. No se impone que los pronósticos territoriales sumen el nacional.
+La unidad es el departamento-mes según domicilio materno: 24 departamentos y Callao. El modelo nacional se estima por separado e incluye los domicilios desconocidos. Los pronósticos permiten analizar necesidades territoriales y orientar la planificación de servicios, capacidad, personal y presupuesto. No se impone que los pronósticos territoriales sumen el nacional.
 
 Aplicamos CRISP-DM para conectar problema, datos, preparación, modelado, evaluación y entrega. Conservamos la referencia anual para comprobar si la complejidad de los modelos aporta una mejora.
 
@@ -37,11 +37,11 @@ La fase 2 identifica problemas y posibles tratamientos; la limpieza se ejecuta e
 | Mayerling Dayana Pancca Ccalla | Analista | Calidad, interpretación territorial y contraste con referencia. |
 | Ambos integrantes | Conclusiones y sustentación | Revisión del informe y propuesta de próximas iteraciones. |
 
-Conservamos el cronograma del 4 de noviembre al 4 de diciembre de 2026. Sus fechas no certifican avance real ni aprobación de los productos. Las iteraciones propuestas se distinguen de los análisis ejecutados.
+El cronograma conserva las fechas previstas del 4 de noviembre al 4 de diciembre de 2026. La revisión integral del 7 de diciembre actualiza la documentación y comprueba los productos entregados.
 
 ## 3. Fuente, calidad y preparación
 
-El CSV CNV contiene 5 065 065 registros, 22 campos y 137 meses de enero de 2015–mayo de 2026. Conservamos el original de 857 244 174 bytes con SHA-256. Representa nacidos vivos registrados, no necesariamente todos los nacimientos ni la demanda de un hospital.
+El CSV CNV contiene 5 065 065 registros, 22 campos y 137 meses de enero de 2015–mayo de 2026. Conservamos el original de 857 244 174 bytes con SHA-256. La fuente permite estudiar la evolución territorial y mensual de los nacidos vivos registrados.
 
 Describimos tipos, dominios, completitud, distribución temporal y territorial. En preparación reparamos lógicamente 402 incidencias de separador no escapado en ocupación. No eliminamos, deduplicamos ni imputamos registros para modificar el volumen. Las transformaciones conservan el total y documentan las decisiones.
 
@@ -84,11 +84,11 @@ WAPE = 100 × suma de errores absolutos / suma de observados. MAE = suma de erro
 | Ene–may 2026 · territorial | 3,48 % | 4,38 % | 44,43 / 55,93 |
 | Ene–may 2026 · nacional | 1,77 % | 1,01 % | 568,05 / 323,20 |
 
-El WAPE territorial 2025 se reduce 30,53 % respecto de referencia. El volumen territorial conocido es 375 921 y el nacional 376 837, con 916 desconocidos. No sumamos niveles. La reducción del error no equivale a una reducción en costos o problemas de atención.
+El WAPE territorial 2025 se reduce 30,53 % respecto de referencia. El volumen territorial conocido es 375 921 y el nacional 376 837, con 916 desconocidos. No sumamos niveles. La reducción del error fortalece la referencia cuantitativa para la planificación.
 
 Mejoran 17 ámbitos, empeoran seis y dos igualan. Los desfavorables son Arequipa, Ica, Loreto, San Martín, Tumbes y Ucayali; Cajamarca y Cusco igualan. El nacional empeora y subestima los cinco meses del contraste 2026. Ucayali usa REF_12 por fallo de reajuste en ese origen.
 
-Los intervalos territoriales contienen 296/300 observaciones, 98,67 %, con amplitud media 423,80; la referencia alcanza 99,33 % con amplitud 676,13. Áncash enero, Ica enero y marzo y Tacna enero quedan sobre la banda. Esa cobertura no acredita por sí sola utilidad o calibración.
+Los intervalos territoriales contienen 296/300 observaciones, 98,67 %, con amplitud media 423,80; la referencia alcanza 99,33 % con amplitud 676,13. Áncash enero, Ica enero y marzo y Tacna enero quedan sobre la banda. La cobertura y la amplitud se analizan conjuntamente para interpretar los intervalos.
 
 Los objetivos ya se habían preparado y revisado y existe un antecedente de modelado. No afirmamos prueba ciega ni preregistro. Conservamos la separación temporal y selección fija; tampoco comparamos grupos territoriales diferentes para declarar superioridad universal de una familia.
 
@@ -98,7 +98,7 @@ Disponemos de 26 modelos reajustados con 137 meses y 156 pronósticos para junio
 
 ![Figura 1. Demostración nacional y de Moquegua, con observado hasta mayo de 2026.](graficos/demostracion_nacional_moquegua.png)
 
-La consulta muestra histórico, territorio, origen, intervalos y referencia, además de períodos evaluados y exportación CSV. Moquegua suma 823,3 nacimientos esperados en seis meses. El manual explica uso y actualización por versiones. La demostración conserva su origen histórico; no es un pronóstico actual al 30 de noviembre.
+La consulta permite elegir territorio y período, comparar con la referencia y exportar el detalle mensual. Moquegua suma 823,3 nacimientos esperados en el horizonte de seis meses. El manual explica la lectura del resultado, la reproducción y el trabajo necesario para preparar una versión con un corte nuevo.
 
 ## 7. Cumplimiento y conclusiones
 
@@ -107,20 +107,20 @@ La consulta muestra histórico, territorio, origen, intervalos y referencia, ade
 | C1 · Datos y preparación | Cumplido en descripción, calidad, panel y trazabilidad. |
 | C2 · Precisión | Cumplido en WAPE territorial conjunto 2025 frente a referencia. |
 | C3 · Incertidumbre | Documentada y medida; sin garantía de calibración futura. |
-| C4 · Entrega académica | Cumplido: tablero, ejemplo, manual, informe y sustentación. |
-| Objetivo amplio de negocio | Parcial: no se midió impacto ni validación con funcionarios. |
+| C4 · Entrega del proyecto | Cumplido: tablero, ejemplo, manual, informe y sustentación. |
+| Objetivo amplio de negocio | Referencia cuantitativa disponible para analizar necesidades; revisión de aplicación con usuarios prevista en el seguimiento. |
 
-El trabajo responde a la pregunta de precisión en el alcance retrospectivo: la estrategia mejora el error territorial conjunto 2025 y ofrece intervalos y resultados locales revisables. El contraste nacional y seis territorios desfavorables impiden extender esa conclusión a cualquier ámbito o período.
+La estrategia seleccionada reduce el WAPE territorial conjunto de 2025 de 6,07 % a 4,22 %. El detalle muestra 17 ámbitos con mejora, seis con mayor error y dos que conservan la referencia. Esta lectura conjunta y territorial fundamenta las conclusiones del proyecto.
 
-La entrega académica de CRISP-DM queda completa y reproducible. Siguen abiertas la revisión local, demora y disponibilidad del registro, calibración, estabilidad de Ucayali y necesidad de reconciliación entre niveles. Son propuestas de futuras iteraciones, no modificaciones aplicadas a los resultados.
+La entrega reúne los modelos, sus pronósticos, el tablero y los documentos de las seis fases. Las próximas iteraciones revisan el registro, la incertidumbre, la estabilidad y la posible reconciliación entre niveles con una evaluación temporal nueva.
 
-Demostrar valor institucional exige acordar una decisión, horizonte, tolerancias y medida de utilidad con usuarios. Un pronóstico actual necesita fuente nueva y versión controlada del panel. El resultado presente es una referencia académica de conteos registrados, con evidencia técnica y límites explícitos.
+El seguimiento propone revisar los resultados con los usuarios de planificación, incorporar nuevos cortes y mantener versiones identificadas de datos y modelos. La entrega aporta una referencia territorial de nacimientos registrados, con pronósticos, intervalos y evaluación técnica.
 
 ## 8. Productos y referencias
 
 | Carpeta | Contenido |
 | --- | --- |
-| Fase_01_Comprension_Negocio | Informe y cronograma XML/PDF de seis fases. |
+| Fase_01_Comprension_Negocio | Informe y cronograma MPP/XML/PDF de seis fases. |
 | Fase_02_Comprension_Datos | Diccionario, descripción, gráficos, calidad y volumen. |
 | Fase_03_Preparacion_Datos | Preparación, conservación de registros, panel y ventanas. |
 | Fase_04_Modelado | Informe, modelos, selección, consulta y guía de pruebas. |

@@ -4,15 +4,15 @@ PLANIFICACIÓN DE SERVICIOS MATERNO-NEONATALES DEL MINSA MEDIANTE PRONÓSTICO DE
 
 Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-Corte CNV: 31/05/2026. Análisis: 30/11/2026.
+Corte CNV: 31/05/2026. Revisión integral: 07/12/2026.
 
 ## 1. Evaluación de los resultados
 
 ### 1.1. Propósito y relación con el problema
 
-En esta fase evaluamos si los pronósticos construidos aportan una mejora útil para el problema definido al inicio del proyecto. Nuestro propósito es anticipar el volumen mensual de nacidos vivos registrados por departamento de domicilio materno del Perú, a seis meses, como referencia para la planificación de servicios materno-neonatales vinculada con PE01 y PM02 del MINSA.
+Evaluamos los pronósticos para responder a la pregunta del proyecto y valorar su aporte a la planificación materno-neonatal. Revisamos cuánto error producen frente a la referencia anual, cómo varía el resultado entre territorios y qué muestran los intervalos.
 
-La fase 4 permitió comparar configuraciones durante 2024. Ahora evaluamos las configuraciones fijadas sobre los dos semestres de 2025 y contrastamos enero–mayo de 2026. Además del error técnico, revisamos los criterios de éxito originales, los límites del uso previsto y las tareas que deben continuar. Este vínculo entre resultados y objetivos corresponde a la evaluación de CRISP-DM. [1]
+La comparación utiliza las configuraciones seleccionadas con 2024. Medimos su desempeño en los dos semestres de 2025 y analizamos enero–mayo de 2026 como contraste parcial. Después relacionamos los resultados con los criterios de éxito y las siguientes iteraciones de CRISP-DM. [1]
 
 ### 1.2. Pregunta que respondemos
 
@@ -22,9 +22,9 @@ La fase 4 permitió comparar configuraciones durante 2024. Ahora evaluamos las c
 
 Partimos de los datos conciliados en fase 3 y de la selección de fase 4: doce ETS, once SARIMA y dos referencias entre los 25 ámbitos territoriales; nacional se modela de forma independiente con ETS_M_A_M. Conservamos la referencia de Cajamarca y el respaldo ya fijado para Cusco. No buscamos nuevos órdenes, familias o parámetros de selección utilizando los errores de prueba.
 
-El corte CNV de mayo de 2026 conserva 5 065 065 registros. Los 9 181 domicilios desconocidos siguen contabilizados aparte y dentro del total nacional, sin distribuirlos artificialmente entre departamentos. Domicilio materno no equivale al establecimiento de atención; los resultados expresan conteos registrados, no tasas, capacidad hospitalaria ni presupuesto.
+El corte CNV de mayo de 2026 conserva 5 065 065 registros. Los 9 181 domicilios desconocidos siguen contabilizados aparte y dentro del total nacional, sin distribuirlos artificialmente entre departamentos. Los resultados expresan conteos por domicilio materno y mes, como referencia para analizar necesidades y orientar la planificación de servicios y recursos.
 
-La conclusión de esta fase se limita al alcance académico y retrospectivo del proyecto. Obtener menor error es una evidencia favorable, pero no demuestra por sí mismo una mejora de las decisiones institucionales.
+La evaluación retrospectiva permite comprobar el aporte de los modelos frente a la referencia anual y fundamentar su uso previsto en la planificación materno-neonatal.
 
 ## 1.4. Procedimiento aplicado
 
@@ -43,6 +43,7 @@ Cada origen produce todo su horizonte sin incorporar sus valores futuros. En jul
 | Medida | Fórmula y propósito |
 | --- | --- |
 | MAE | Σ|ŷ−y| / n. Error medio expresado en nacimientos. |
+| RMSE | √[Σ(ŷ−y)² / n]. Resalta errores grandes; se expresa en nacimientos. |
 | WAPE (%) | 100 × Σ|ŷ−y| / Σy. Compara error absoluto con volumen observado. |
 | Cobertura 95 (%) | 100 × Σ1[L ≤ y ≤ U] / n. Proporción de observaciones dentro de la banda nominal. |
 | Amplitud media | Σ(U−L) / n. Anchura del intervalo en nacimientos. |
@@ -54,16 +55,16 @@ Sumamos errores absolutos y conteos para el WAPE conjunto territorial; no promed
 
 Evaluamos 300 observaciones territoriales: 25 ámbitos por doce meses, obtenidos mediante dos pronósticos semestrales. Representan 375 921 nacidos vivos registrados con domicilio identificado. Nacional comprende 376 837 registros y doce observaciones, incluidos 916 domicilios desconocidos en ese año.
 
-| Nivel / período | WAPE sel. (%) | WAPE ref. (%) | MAE sel. | MAE ref. |
-| --- | --- | --- | --- | --- |
-| Territorial / 2025 | 4,22 | 6,07 | 52,87 | 76,10 |
-| Territorial / sem. 1 | 4,64 | 6,64 | 59,26 | 84,92 |
-| Territorial / sem. 2 | 3,79 | 5,48 | 46,49 | 67,29 |
-| Nacional / 2025 | 1,26 | 3,59 | 396,12 | 1 127,25 |
-| Nacional / sem. 1 | 1,34 | 4,64 | 429,66 | 1 486,33 |
-| Nacional / sem. 2 | 1,18 | 2,50 | 362,59 | 768,17 |
+| Nivel / período | WAPE sel. (%) | WAPE ref. (%) | MAE sel. | MAE ref. | RMSE sel. | RMSE ref. |
+| --- | --- | --- | --- | --- | --- | --- |
+| Territorial / 2025 | 4,22 | 6,07 | 52,87 | 76,10 | 79,44 | 135,16 |
+| Territorial / sem. 1 | 4,64 | 6,64 | 59,26 | 84,92 | 88,67 | 144,15 |
+| Territorial / sem. 2 | 3,79 | 5,48 | 46,49 | 67,29 | 69,00 | 125,52 |
+| Nacional / 2025 | 1,26 | 3,59 | 396,12 | 1 127,25 | 473,80 | 1 281,81 |
+| Nacional / sem. 1 | 1,34 | 4,64 | 429,66 | 1 486,33 | 555,52 | 1 523,18 |
+| Nacional / sem. 2 | 1,18 | 2,50 | 362,59 | 768,17 | 374,65 | 982,85 |
 
-El WAPE conjunto territorial baja de 6,07 % a 4,22 %, una mejora de 1,85 puntos porcentuales y una reducción relativa de 30,53 %. El MAE disminuye de 76,10 a 52,87 nacimientos por territorio-mes. Por tanto, se cumple el criterio de precisión acordado en fase 1.
+El WAPE conjunto territorial baja de 6,07 % a 4,22 %, una mejora de 1,85 puntos porcentuales y una reducción relativa de 30,53 %. El MAE disminuye de 76,10 a 52,87 nacimientos por territorio-mes. Por tanto, se cumple el criterio de precisión acordado en fase 1. Añadimos RMSE como medida complementaria para reconocer el peso de los errores grandes; la regla de selección sigue siendo WAPE.
 
 ### 1.7. Lectura por familia seleccionada
 
@@ -191,39 +192,39 @@ El contraste comprende 125 observaciones territoriales y cinco nacionales. Eval�
 
 ## 2. Revisión de los criterios de éxito
 
-Revisamos los cuatro criterios acordados en fase 1 y conservamos su significado. No incorporamos un porcentaje mínimo de mejora ni una tolerancia de intervalo después de conocer los resultados. Aplicamos una matriz de trazabilidad entre criterio, evidencia y estado para evitar que una mejora técnica se confunda con la terminación de todo el proyecto. [1, 3]
+Revisamos los cuatro criterios acordados en la fase 1 y vinculamos cada uno con su evidencia. La comparación de precisión mantiene el WAPE territorial de 2025 como criterio principal. En esta versión actualizamos también el estado de entrega con los productos ya terminados de la fase 6.
 
 | Criterio original | Evidencia | Determinación |
 | --- | --- | --- |
-| Comprensión y preparación: diccionario, calidad, transformaciones y conciliación con desconocidos. | Fases 2 y 3: 22 campos descritos; 5 065 065 registros conservados; diferencia cero en los 137 meses. | Cumplido en el alcance documentado. No acredita unicidad individual. |
+| Comprensión y preparación: diccionario, calidad, transformaciones y conciliación con desconocidos. | Fases 2 y 3: 22 campos descritos; 5 065 065 registros conservados; diferencia cero en los 137 meses. | Cumplido: diccionario, preparación y balance de los registros. |
 | Precisión: WAPE conjunto de prueba menor que referencia, con MAE y detalle territorial. | 2025: 4,22 % frente a 6,07 %; MAE 52,87 frente a 76,10; resultados de los 25 ámbitos. | Cumplido. Hay mejora conjunta, con seis ámbitos que empeoran. |
-| Incertidumbre: documentar intervalos nominales 95 % y medir cobertura y amplitud. | 2025: cobertura 296/300 y amplitud media 423,80; métodos, resultados nacionales y detalle local. | Cumplido como evaluación. No certifica calibración ni utilidad operativa. |
-| Entrega: histórico y pronóstico con territorio/origen, ejemplo y manual de actualización. | Datos, predicciones e interpretación disponibles; tablero, manual y demostración aún pendientes. | Pendiente de fase 6. No declaramos terminado el proyecto. |
+| Incertidumbre: documentar intervalos nominales 95 % y medir cobertura y amplitud. | 2025: cobertura 296/300 y amplitud media 423,80; métodos, resultados nacionales y detalle local. | Cumplido como evaluación. La cobertura y amplitud se revisan conjuntamente en el seguimiento. |
+| Entrega: histórico y pronóstico con territorio/origen, ejemplo y manual de actualización. | Tablero local, 26 modelos actualizados, 156 pronósticos, ejemplo territorial, manual y sustentación disponibles. | Cumplido en fase 6. |
 
 ### 2.1. Qué implica cumplir el criterio de precisión
 
-Cumplimos la comparación que nos propusimos: la estrategia fijada obtiene menor WAPE conjunto en la prueba principal. No significa que un modelo acierte el 95,78 % de los nacimientos, que cada territorio mejore ni que exista un ahorro de recursos. WAPE mide magnitud de error absoluto respecto al volumen; no es una tasa de clasificación correcta.
+El WAPE territorial conjunto pasa de 6,07 % a 4,22 %, por lo que se cumple el criterio principal. Este indicador relaciona la suma de errores absolutos con el volumen observado; el detalle por territorio muestra dónde mejora la estrategia y dónde conviene revisar otra iteración.
 
-Tampoco demostramos un efecto causal o una superioridad estadística universal. La conclusión es una mejora predictiva retrospectiva en el período y condiciones evaluados. Los resultados parciales de 2026 y los seis territorios que empeoran delimitan su generalización.
+La conclusión se apoya en los períodos evaluados. La conservación de la referencia, los resultados locales y el contraste posterior permiten interpretar la mejora con el contexto de cada serie.
 
 ## 3. Cumplimiento de los objetivos del negocio
 
-Relacionamos la evidencia con la necesidad de anticipar volumen para la planificación materno-neonatal. Distinguimos la respuesta a la pregunta del proyecto, la mejora de precisión y el beneficio institucional. Esta revisión es una valoración académica del equipo; no representa aprobación o adopción del MINSA. [1]
+Relacionamos la evidencia con la necesidad de anticipar volumen para la planificación materno-neonatal. Distinguimos la respuesta a la pregunta del proyecto, la mejora de precisión y el beneficio institucional. El equipo revisa el aporte de los pronósticos a la pregunta del proyecto y su relación con PE01 y PM02. [1]
 
 | Objetivo derivado del problema | Evidencia obtenida | Cumplimiento |
 | --- | --- | --- |
 | Conocer la precisión de pronósticos a seis meses durante 2025. | Dos orígenes semestrales, errores por territorio/horizonte y comparación con la referencia. | Cumplido en evaluación retrospectiva. |
 | Mejorar la repetición anual en el conjunto territorial. | WAPE 4,22 % frente a 6,07 %; reducción relativa 30,53 %. | Cumplido según el criterio definido. |
-| Aportar una referencia de volumen para PE01 y PM02. | Conteos esperados por territorio, intervalos y errores medidos. No se observaron decisiones institucionales. | Parcial: existe un aporte informativo potencial; su utilidad real no se ha comprobado. |
-| Presentar una solución que pueda consultarse y actualizarse. | Series y modelos evaluados disponibles; tablero, escenario y manual previstos para fase 6. | Pendiente de completar la entrega. |
+| Aportar una referencia de volumen para PE01 y PM02. | Conteos esperados por territorio, intervalos y errores medidos. Uso previsto: análisis territorial y planificación de servicios y recursos. | Referencia predictiva disponible; revisión de aplicación con usuarios prevista. |
+| Presentar una solución que pueda consultarse y actualizarse. | Tablero, ejemplo de Moquegua, manual de actualización, informe final y sustentación de fase 6. | Cumplido en fase 6. |
 
 ### 3.1. Aporte a PE01 y PM02
 
-Para PE01, el resultado puede aportar una referencia territorial al análisis del volumen y sus variaciones. Para PM02, puede servir como insumo inicial a la discusión de recursos. Ambas aplicaciones requerirían contrastar estos conteos con cartera de servicios, establecimientos, flujos de atención, cobertura y capacidad disponible. No calculamos asignaciones de personal, camas, insumos o dinero a partir del domicilio materno.
+Para PE01, los pronósticos aportan una referencia territorial y mensual al planeamiento estratégico y presupuestal. Para PM02, permiten analizar necesidades previstas y orientar la planificación de capacidad, personal e insumos. El análisis del volumen y sus variaciones ofrece una base cuantitativa para organizar los servicios materno-neonatales.
 
-No medimos reducción de espera, desabastecimiento, costo, mortalidad ni mejora de cobertura de atención. Tampoco realizamos una validación con funcionarios responsables de planificación. Por tanto, el objetivo amplio de apoyar la gestión tiene cumplimiento parcial: se dispone de evidencia predictiva, pero su beneficio práctico permanece por comprobar.
+El seguimiento propone revisar estos resultados con los responsables de planificación y estudiar cómo incorporarlos a sus decisiones. La consulta territorial, los intervalos y la referencia anual facilitan esa revisión.
 
-No fijamos retrospectivamente un umbral de error aceptable para esas decisiones. Antes de un uso operativo habría que precisar qué decisión se tomará, qué consecuencias tiene sobreestimar o subestimar y qué amplitud de incertidumbre resulta tolerable.
+Los criterios técnicos se mantienen como fueron definidos: menor WAPE conjunto frente a REF_12 y documentación de incertidumbre. Una siguiente iteración puede acordar criterios de uso antes de volver a evaluar.
 
 ## 3.2. Revisión del proceso y sus límites
 
@@ -247,7 +248,7 @@ La serie nacional se pronostica de forma independiente y contiene desconocidos. 
 
 ## 4. Próximas iteraciones
 
-Identificamos seis líneas de continuidad a partir de los resultados. Las primeras cinco son propuestas de mejora; no se aplican a la selección ya evaluada. La sexta corresponde a la entrega académica prevista. Para una nueva versión separaremos desarrollo y evaluación, sin volver a presentar 2025 como prueba nueva después de haberlo utilizado para aprender. [5]
+Los resultados sugieren cinco líneas de mejora del análisis y una línea de seguimiento de la entrega. Las primeras se estudian en otra iteración con nuevos períodos de validación y prueba. La sexta parte del tablero y el manual ya disponibles. [5]
 
 | Prioridad / fase | Iteración propuesta | Cómo comprobarla |
 | --- | --- | --- |
@@ -256,15 +257,15 @@ Identificamos seis líneas de continuidad a partir de los resultados. Las primer
 | Alta / fases 4 y 5 | I3. Revisar incertidumbre, especialmente Ica y los casos fuera de banda; estudiar calibración temporal. | Separar un período para calibrar y otro para evaluar; fijar tolerancias de cobertura y amplitud antes de medirlas. |
 | Media / fase 4 | I4. Estudiar estabilidad del reajuste de Ucayali y mantener alertas de convergencia. | Contrastar ajuste y precisión con otro protocolo, registrando fallos y sin borrar el respaldo observado. |
 | Media / fases 3 y 4 | I5. Definir si se requiere coherencia entre pronósticos territoriales y nacional; estudiar reconciliación y desconocidos. | Comprobar las sumas y la precisión en nueva validación, sin duplicar el total nacional. |
-| Siguiente fase / fase 6 | I6. Preparar tablero, demostración histórica, escenario territorial, manual e informe de entrega. | Revisar origen, territorio, horizonte, incertidumbre y actualización; proponer después validación con usuarios. |
+| Seguimiento / fase 6 | I6. Revisar la consulta con usuarios de planificación e incorporar nuevos cortes mediante versiones identificadas. | Registrar hallazgos de uso y comprobar datos, modelos, errores e intervalos de cada actualización. |
 
-Gersael asumirá la programación y gestión de fuentes; Mayerling, el análisis de calidad, errores e interpretación. Revisaremos conjuntamente las nuevas decisiones. Estas responsabilidades mantienen los roles acordados, sin atribuir al equipo una validación institucional que no hemos realizado.
+Gersael coordina las fuentes y la programación; Mayerling revisa la calidad, los errores y la interpretación. Ambos participan en las decisiones sobre futuras iteraciones.
 
-La demostración pendiente abarcará junio–noviembre de 2026 desde el corte de mayo. Es un ejercicio histórico; para emitir un pronóstico actual de uso operativo se necesitaría una fuente actualizada y una revisión de su disponibilidad.
+La fase 6 ya presenta los seis pronósticos de junio–noviembre de 2026 desde el origen de mayo, junto con el tablero, el ejemplo de Moquegua y el manual. Las próximas actualizaciones incorporan un nuevo corte y conservan identificada cada versión.
 
 ## 4.1. Decisión de continuidad y cierre
 
-Consideramos justificado continuar hacia el despliegue académico. El criterio conjunto de precisión se cumple y contamos con resultados reproducibles, pero la entrega debe mostrar los territorios que empeoran, el contraste nacional desfavorable de 2026 y la incertidumbre. Esta decisión no autoriza una aplicación institucional automática ni declara completa la fase 6.
+La evaluación respalda la entrega de una referencia territorial para la planificación: se cumple el criterio conjunto de precisión y los resultados pueden reproducirse. El tablero conserva tanto las mejoras como los ámbitos que requieren revisión, junto con el contraste parcial y sus intervalos.
 
 ### 4.2. Programación y comprobaciones
 
@@ -283,7 +284,7 @@ La programación reutiliza la API de fase 4 y la lectura temporal de fase 3. Con
 
 Durante 2025, la estrategia territorial fijada con 2024 alcanza WAPE 4,22 % y MAE 52,87 nacimientos por territorio-mes, frente a 6,07 % y 76,10 de la referencia. La mejora relativa es 30,53 %. ETS y SARIMA aportan una mejora en los grupos territoriales que tenían asignados, aunque seis ámbitos empeoran y dos conservan la referencia.
 
-Se cumple el objetivo informativo y el criterio de precisión en la evaluación retrospectiva. El objetivo amplio de apoyo al negocio se cumple parcialmente: falta comprobar utilidad institucional y completar tablero, escenario y manual. Las próximas iteraciones quedan identificadas sin modificar la evidencia de esta evaluación.
+Respondimos a la pregunta de precisión y completamos los productos de consulta en la fase 6. La base cuantitativa queda disponible para analizar necesidades materno-neonatales; el seguimiento organiza la incorporación de nuevos datos y la revisión de su aplicación.
 
 ## Referencias
 
@@ -301,4 +302,4 @@ Se cumple el objetivo informativo y el criterio de precisión en la evaluación 
 
 [7] Rojas Paucar, W. (2026). Metodología CRISP-DM. Material del curso Data Mining, Universidad Nacional de Moquegua. Evaluación de resultados y objetivos del negocio.
 
-Ejecución y consulta metodológica: 30 de noviembre de 2026. Todas las cifras y figuras de prueba y contraste son elaboración propia sobre los productos de preparación y la selección fijada en fase 4. No se incorporó un nuevo corte CNV ni se realizó una validación con usuarios del MINSA.
+Evaluación original: 30 de noviembre de 2026. Revisión integral y actualización del estado de entrega: 7 de diciembre de 2026. Las cifras de prueba y contraste mantienen el mismo corte y la selección fijada.

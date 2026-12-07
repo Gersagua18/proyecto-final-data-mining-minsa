@@ -254,5 +254,11 @@
   ],
   "protocolo_sha256": "a5a031f40143ed88045169a7ce2b554e079daab3da293e8eb8c45a05380edf18",
   "programa_sha256": "22b957c3d53db8e83f89dfc7f4d6fee9bf3770da6e52b10c4650f08f3f5a317d",
-  "criterio_fijado_antes_de_metricas": true
+  "criterio_fijado_antes_de_metricas": true,
+  "archivo_codigo_ejecucion": "configuracion/codigo_ejecucion_20261130.txt",
+  "revision_programacion": {
+    "fecha": "2026-12-07",
+    "cambio": "Validación del destino antes de escribir; se conservan el algoritmo, los modelos y los pronósticos originales.",
+    "codigo_actual_sha256": "a229d96c45b89e7027f4ff1a970f54f1e42a83979cd395f39a1c0d9df2857202"
+  }
 }

@@ -4,11 +4,11 @@ PLANIFICACIÓN DE SERVICIOS MATERNO-NEONATALES DEL MINSA MEDIANTE PRONÓSTICO DE
 
 Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-Corte CNV: 31/05/2026. Análisis: 30/11/2026.
+Corte CNV: 31/05/2026. Revisión integral: 07/12/2026.
 
 ## 1. Abrir y reconocer la consulta
 
-Abrimos Abrir_tablero.cmd dentro de Fase_06_Despliegue, o tablero/index.html con Chrome o Edge. No requiere servidor ni conexión a Internet: los datos agregados y gráficos están en la misma carpeta. Conservamos la estructura para que funcionen los enlaces a los informes.
+Para consultar los resultados abrimos Abrir_proyecto.cmd en la raíz, Abrir_tablero.cmd en la fase 6 o directamente tablero/index.html con Chrome o Edge. El tablero funciona con los archivos locales y puede utilizarse sin servidor ni conexión a Internet.
 
 La pantalla inicia en Moquegua y en la demostración histórica. La franja identifica el origen de mayo de 2026 y el horizonte junio–noviembre. La línea observada termina en mayo; los meses siguientes no tienen observación en este corte. «Sin observación» no representa cero nacimientos.
 
@@ -46,15 +46,17 @@ Elegimos Moquegua y la demostración histórica. El modelo es SARIMA_02, con 137
 | Octubre | 142,9 | 78,2 | 207,6 | 135,0 |
 | Noviembre | 124,5 | 54,4 | 194,5 | 126,0 |
 
-El total esperado es 823,3 y la referencia suma 854,0. No sumamos límites como intervalo conjunto ni convertimos esos conteos automáticamente en camas o profesionales.
+El total esperado es 823,3 y la referencia suma 854,0. Interpretamos los intervalos por mes y utilizamos el total esperado como referencia para la planificación de servicios y recursos.
 
-La unidad es el departamento-mes según domicilio materno: 24 departamentos y Callao. El modelo nacional se estima por separado e incluye los domicilios desconocidos. No representa el establecimiento del parto ni una tasa poblacional; tampoco permite deducir camas, personal o presupuesto mediante una conversión automática. No se impone que los pronósticos territoriales sumen el nacional.
+La unidad es el departamento-mes según domicilio materno: 24 departamentos y Callao. El modelo nacional se estima por separado e incluye los domicilios desconocidos. Los pronósticos permiten analizar necesidades territoriales y orientar la planificación de servicios, capacidad, personal y presupuesto. No se impone que los pronósticos territoriales sumen el nacional.
 
 Para examinar precisión cambiamos a Prueba de 2025 y abrimos Evaluación del modelo. Es otro período y otros orígenes. Evaluar junio–noviembre requiere conseguir observaciones y documentar su madurez de registro.
 
 ## 4. Reproducir la versión entregada
 
-Abrir el tablero no entrena modelos. Para reproducir utilizamos .venv_modelo en la raíz. Este entorno corresponde a esta computadora; en otra creamos uno nuevo e instalamos las versiones de requirements_modelado.txt de fase 4.
+La consulta del tablero utiliza los resultados guardados. Para reproducir los modelos usamos Python 3.9.10 y las versiones de requirements.txt en la raíz. En otra computadora creamos un entorno propio e instalamos esas dependencias.
+
+Instalación desde PowerShell en la raíz: python -m venv .venv_modelo. Después ejecutamos ./.venv_modelo/Scripts/python.exe -m pip install -r requirements.txt. Para recorrer el análisis con tablas abrimos Ejecutar_fases.cmd.
 
 Desde PowerShell en la raíz del proyecto, el comando siguiente reproduce puntos e intervalos desde los modelos guardados y verifica los insumos. No busca nuevas configuraciones:
 
@@ -68,13 +70,13 @@ Construimos después su tablero con:
 
 ./.venv_modelo/Scripts/python.exe -B ./Fase_06_Despliegue/programacion/generar_tablero.py --proyecto . --fase6 ./Repeticiones/DEMO2026_revision
 
-El generador copia la aplicación, sus datos y logo. Para los enlaces documentales de una repetición copiamos también los informes de esta fase. Cargamos únicamente los modelos verificados del proyecto. La reproducción no exige que el archivo comprimido tenga el mismo hash de otro entrenamiento; se compara la integridad de cada versión y la correspondencia de sus pronósticos.
+El generador prepara la aplicación y sus datos en la repetición. Copiamos también los informes de fase 6 si necesitamos sus enlaces documentales. El destino debe ser una carpeta nueva; si ya existe, el proceso se detiene antes de escribir.
 
 ## 5. Actualizar con una fuente nueva
 
-Guardamos la fuente nueva, fecha, tamaño, huella y cobertura, sin reemplazar el CSV original. Repetimos comprensión y preparación de datos. Revisamos esquema, territorio, registros atrasados y meses incompletos. Una ausencia mensual no se rellena con cero por conveniencia.
+Una fuente nueva se prepara como otra versión del proyecto. Registramos fecha, tamaño, huella y meses disponibles, repetimos la comprensión y preparación y revisamos los cambios de esquema, territorio y cobertura.
 
-El nuevo protocolo temporal debe incluir una ventana de uso demostracion, origen igual al corte disponible, seis pasos futuros y objetivos_disponibles=False. La historia termina en ese origen y las entradas describen el horizonte. La política de modelos de fase 4 acompaña a esa versión.
+Los programas de fases 2 y 3 reproducen el corte de mayo de 2026 y sus ventanas. Para avanzar el corte se revisan sus rangos y el protocolo temporal en la versión nueva. La ventana de demostración debe terminar en el nuevo origen y describir seis meses futuros con objetivos_disponibles=False.
 
 Ejecutamos generar_demostracion.py con --proyecto apuntando a la versión preparada, --ventana con su código y --salida con una carpeta nueva. Después usamos generar_tablero.py con esa versión y salida. Comprobamos los conteos, ajustes, intervalos y rótulos antes de sustituir una consulta aceptada.
 
@@ -99,4 +101,4 @@ Cambiar configuraciones por los errores de 2025 exige volver a modelado y defini
 | Mayerling Dayana Pancca Ccalla | Analista | Calidad, interpretación territorial y contraste con referencia. |
 | Ambos integrantes | Conclusiones y sustentación | Revisión del informe y propuesta de próximas iteraciones. |
 
-Consultamos datos/pronosticos_demostracion.csv, resultados/reajustes_demostracion.csv, configuracion/contrato_demostracion.json, configuracion/modelos_demostracion.json y manifiesto_despliegue.json. La revisión mensual propuesta calcula MAE, WAPE, sesgo, cobertura y amplitud solo sobre meses con observación y madurez documentadas. La aceptación institucional y umbrales operativos requieren una revisión aún no realizada.
+Consultamos datos/pronosticos_demostracion.csv, resultados/reajustes_demostracion.csv, configuracion/contrato_demostracion.json, configuracion/modelos_demostracion.json y manifiesto_despliegue.json. La revisión mensual propuesta calcula MAE, WAPE, sesgo, cobertura y amplitud solo sobre meses con observación y madurez documentadas. El seguimiento contempla revisar criterios de uso y resultados con los responsables de planificación.

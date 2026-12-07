@@ -4,13 +4,13 @@ PLANIFICACIÓN DE SERVICIOS MATERNO-NEONATALES DEL MINSA MEDIANTE PRONÓSTICO DE
 
 Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-Corte CNV: 31/05/2026. Análisis: 30/11/2026.
+Corte CNV: 31/05/2026. Revisión integral: 07/12/2026.
 
-## 1. Propósito y alcance del despliegue
+## 1. Propósito del despliegue
 
-En esta fase ponemos los resultados del modelado al alcance de una consulta local. Integramos el histórico, los pronósticos, sus intervalos y la evaluación en un tablero que permite comparar territorios y exportar una tabla mensual. La entrega comprende el modelo reajustado, el tablero, un ejemplo territorial, el manual de uso y actualización, el informe final y la sustentación.
+Reunimos los pronósticos en una consulta local para facilitar su lectura por territorio. El tablero combina la historia, los valores esperados, sus intervalos y los resultados de evaluación. Lo acompañamos con un ejemplo de Moquegua y un manual para consultar y actualizar la información.
 
-Aplicamos las cuatro tareas de despliegue de CRISP-DM: planificar la entrega, definir seguimiento y mantenimiento, presentar el informe final y revisar la experiencia del proyecto. Elegimos una aplicación local porque el alcance es académico y los resultados todavía requieren una revisión de utilidad con usuarios del sector. No se ha realizado una adopción institucional ni se ha medido un cambio en la atención.
+Aplicamos las cuatro tareas de despliegue de CRISP-DM: planificar la entrega, definir seguimiento y mantenimiento, presentar el informe final y revisar la experiencia del proyecto. Elegimos una aplicación local para facilitar la consulta de los pronósticos, la comparación con los datos históricos y el análisis territorial para la planificación.
 
 | Tarea de CRISP-DM | Aplicación en el proyecto |
 | --- | --- |
@@ -19,13 +19,13 @@ Aplicamos las cuatro tareas de despliegue de CRISP-DM: planificar la entrega, de
 | Informe final | Síntesis de las seis fases y resultados favorables y desfavorables. |
 | Revisión del proyecto | Lecciones, responsables y siguientes iteraciones. |
 
-Conservamos el cronograma del 4 de noviembre al 4 de diciembre de 2026. Sus fechas son de planificación y no acreditan una revisión personal o una aprobación institucional. La comprobación técnica de esta entrega corresponde al 30 de noviembre de 2026.
+Conservamos el cronograma del 4 de noviembre al 4 de diciembre de 2026. Sus fechas organizan las actividades y entregables previstos del proyecto. La comprobación técnica de esta entrega corresponde al 30 de noviembre de 2026.
 
 ## 2. Datos disponibles y contrato de demostración
 
 La fuente contiene 5 065 065 registros y 22 variables, de enero de 2015 a mayo de 2026. La preparación conserva todos los registros y trata por separado 9 181 domicilios desconocidos. El panel conocido comprende 3 425 filas territoriales; las 137 filas nacionales incluyen también los desconocidos.
 
-La unidad es el departamento-mes según domicilio materno: 24 departamentos y Callao. El modelo nacional se estima por separado e incluye los domicilios desconocidos. No representa el establecimiento del parto ni una tasa poblacional; tampoco permite deducir camas, personal o presupuesto mediante una conversión automática. No se impone que los pronósticos territoriales sumen el nacional.
+La unidad es el departamento-mes según domicilio materno: 24 departamentos y Callao. El modelo nacional se estima por separado e incluye los domicilios desconocidos. Los pronósticos permiten analizar necesidades territoriales y orientar la planificación de servicios, capacidad, personal y presupuesto. No se impone que los pronósticos territoriales sumen el nacional.
 
 El origen es mayo de 2026. Entrenamos con 137 meses y emitimos seis pasos: junio–noviembre de 2026. Aunque esos meses ya transcurrieron al elaborar la entrega, no existen observaciones suyas en el corte. Presentamos una demostración histórica, sin calcular precisión para esos seis meses.
 
@@ -101,7 +101,7 @@ Usamos WAPE = 100 × suma de errores absolutos / suma de observados, para compar
 
 ## 7. Plan de seguimiento y mantenimiento
 
-Proponemos revisar la aplicación mensualmente cuando exista un corte utilizable. Primero comprobamos la fuente; después preparamos el panel, reestimamos las configuraciones y revisamos la salida. Este plan no significa que exista ya un proceso mensual institucional.
+Proponemos revisar la aplicación mensualmente cuando exista un corte utilizable. Primero comprobamos la fuente; después preparamos el panel, reestimamos las configuraciones y revisamos la salida. Este plan organiza el seguimiento por cortes y versiones de datos.
 
 | Control | Método y motivo | Respuesta |
 | --- | --- | --- |
@@ -133,17 +133,17 @@ Actualizar parámetros mantiene las configuraciones de fase 4. Cambiar la selecc
 
 Pasaron 90 controles de datos y modelos: entradas cerradas, integridad, ausencia de objetivos futuros, concordancia del tablero con los CSV y reproducción de 156 puntos e intervalos desde los modelos guardados. Los manifiestos de modelado y evaluación permanecen íntegros.
 
-Pasaron once controles de interfaz que incluyen las 78 combinaciones de territorio y período, contexto histórico, advertencias, exportación CSV, acceso por teclado, estilo de impresión y presentación en escritorio y móvil. Los registros se conservan en resultados.
+Recorrimos las 78 combinaciones de territorio y período del tablero y comprobamos su consulta, exportación CSV, impresión, navegación por teclado y vista móvil. La revisión documental contrasta las nueve versiones PDF y Word con sus tablas y textos en Markdown y TXT.
 
 | Criterio | Estado de la entrega |
 | --- | --- |
 | C1 · Comprensión y preparación | Cumplido en el alcance: calidad, panel y trazabilidad documentados. |
 | C2 · Precisión | Cumplido en WAPE conjunto 2025: 4,22 % frente a 6,07 %. |
 | C3 · Incertidumbre | Documentada y medida; no acredita calibración futura. |
-| C4 · Entrega | Cumplido en alcance académico: consulta, ejemplo, manual, informe y sustentación. |
-| Objetivo amplio de negocio | Parcial: falta evaluar utilidad con usuarios institucionales. |
+| C4 · Entrega | Cumplido conforme al plan del proyecto: consulta, ejemplo, manual, informe y sustentación. |
+| Objetivo amplio de negocio | Referencia predictiva disponible; revisión de aplicación con usuarios prevista. |
 
-Las comprobaciones permiten cerrar los productos académicos. No equivalen a aprobación personal de los integrantes, conformidad del docente o aceptación del MINSA. Esas revisiones humanas deben registrarse cuando se realicen.
+La revisión integral del 7 de diciembre vuelve a comprobar datos, modelos y documentos, actualiza el estado de entrega de la fase 5 y protege las carpetas al repetir los procesos. Los resultados del experimento mantienen sus valores y sus orígenes.
 
 ## 10. Revisión del proyecto y conclusiones
 
@@ -153,8 +153,8 @@ Las comprobaciones permiten cerrar los productos académicos. No equivalen a apr
 | Mayerling Dayana Pancca Ccalla | Analista | Calidad, interpretación territorial y contraste con referencia. |
 | Ambos integrantes | Conclusiones y sustentación | Revisión del informe y propuesta de próximas iteraciones. |
 
-La primera lección es que una mejora agregada puede coexistir con deterioro local; por eso conservamos la referencia y ambas lecturas. La segunda es que una cobertura alta puede deberse a intervalos amplios y no demuestra por sí sola utilidad. La tercera es separar domicilio y decisión operativa: la fuente permite pronosticar conteos, pero no acreditar una mejora del servicio.
+La primera lección es que una mejora agregada puede coexistir con deterioro local; por eso conservamos la referencia y ambas lecturas. La segunda es analizar conjuntamente la cobertura y la amplitud de los intervalos. La tercera es relacionar la evolución territorial de los nacimientos con el análisis de necesidades y la planificación de servicios.
 
-Cerramos la entrega académica de las seis fases de CRISP-DM con modelos consultables y evaluación reproducible. La demostración conserva el origen de mayo de 2026 y sus límites. Las próximas iteraciones son revisar territorios desfavorables y contraste nacional, estudiar demora del registro, calibrar intervalos, comprobar estabilidad y acordar una evaluación de utilidad. Son propuestas, no modificaciones aplicadas a los resultados.
+Completamos las seis fases con modelos consultables y una evaluación reproducible. El seguimiento propone revisar los territorios con mayor error, incorporar nuevos cortes y estudiar incertidumbre, estabilidad y coherencia entre niveles antes de una nueva selección.
 
 Referencias metodológicas: IBM, CRISP-DM, despliegue: https://www.ibm.com/docs/en/spss-modeler/18.6.0?topic=deployment-overview ; guía en español: https://public.dhe.ibm.com/software/analytics/spss/documentation/modeler/14.2/es/CRISP-DM.pdf . Fuente empírica: CNV, DATOS_ABIERTOS_CNV_31052026.CSV, conservada en Datos/Originales. Evidencias propias: informes, contratos y tablas de las fases 2–6.

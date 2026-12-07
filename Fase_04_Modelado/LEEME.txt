@@ -10,7 +10,7 @@ Consultar_modelo.cmd --territorio Moquegua
 Consultar_modelo.cmd --territorio Perú --json
 Consultar_modelo.cmd --listar
 
-La consulta es un acceso al modelo de fase4 ya evaluado, sin nuevo entrenamiento o despliegue de fase6. Los modelos siguen con origen diciembre2024 para conservar la prueba. La demostración desde corte mayo2026 y el tablero corresponden a la fase6, pendiente.
+La consulta es un acceso al modelo de fase4 ya evaluado, sin nuevo entrenamiento o despliegue de fase6. Los modelos siguen con origen diciembre2024 para conservar la prueba. La demostración desde corte mayo2026 y el tablero ya están disponibles en la fase6.
 
 FASE 4. MODELADO
 
@@ -58,3 +58,5 @@ USAR LOS MODELOS EN FASE 5
 Añadir programacion/ al sys.path de Python, importar modelos_pronostico, abrir cada .pkl.gz con gzip/pickle y usar pronosticar(bundle,6,...). La semilla de los pronósticos ya emitidos se conserva en predicciones/reservados_2025_S1_sin_objetivos.csv. Para un nuevo origen, obtener su historia desde fase 3, usar la configuración fija de seleccion_congelada.json y llamar ajustar(historia,configuracion,origen). Si falla ajuste o intervalos, usar REF_12 y registrar la causa. No ampliar la búsqueda con los errores de prueba.
 
 El manifiesto registra las huellas de los productos entregados. Ejecutar de nuevo un programa puede actualizar productos y exigir un nuevo manifiesto. No se incluyen generadores de documentos o revisiones temporales en esta carpeta.
+
+Revisión integral: 07/12/2026. Se mantiene el corte CNV de mayo de 2026.

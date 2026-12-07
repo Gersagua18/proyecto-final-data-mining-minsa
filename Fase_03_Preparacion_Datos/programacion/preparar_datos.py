@@ -1,9 +1,9 @@
 """Preparación del CNV para pronóstico mensual. Conserva la fuente original.
-Ejecutar desde el proyecto: python Fase_03_Preparacion_Datos/programacion/preparar_datos.py
+Ejecutar desde el proyecto: python Fase_03_Preparacion_Datos/programacion/preparar_datos.py --salida Repeticiones/Fase03_revision
 """
 from pathlib import Path
 from collections import Counter
-from datetime import date
+from datetime import date,datetime,timezone,timedelta
 import argparse,csv,hashlib,json,re,time
 
 BASE=Path(__file__).resolve().parent
@@ -31,7 +31,9 @@ def sha(path):
   for block in iter(lambda:f.read(1024*1024),b""):h.update(block)
  return h.hexdigest()
 def preparar(project,out):
- begin=time.monotonic();out.mkdir(parents=True,exist_ok=True)
+ out=Path(out).resolve()
+ if out.exists():raise FileExistsError("La carpeta de salida ya existe. Indica --salida con una carpeta nueva para conservar la versión entregada.")
+ begin=time.monotonic();out.mkdir(parents=True,exist_ok=False)
  tables=out/"tablas";tables.mkdir(exist_ok=True);data=out/"datos_preparados";data.mkdir(exist_ok=True)
  ref=json.loads((project/"Fase_02_Comprension_Datos/perfil_datos.json").read_text(encoding="utf-8"))
  source=project/"Datos/Originales/DATOS_ABIERTOS_CNV_31052026.CSV"
@@ -128,6 +130,8 @@ def preparar(project,out):
  ["mes","Entero 1–12","FecNac_Mes","Representa el mes del calendario."],
  ["nacidos_vivos","Entero no negativo","Conteo de registros por clave","Variable objetivo del pronóstico; no es una tasa."]]
  csv_salida(tables/"diccionario_datos_preparados.csv",[dict(zip(["campo","tipo","procedencia","significado"],r)) for r in lineage],["campo","tipo","procedencia","significado"])
+ diccionario_entradas=[{'campo': 'id_serie', 'tipo': 'Texto', 'significado': 'Código territorial de dos caracteres o PE para la serie nacional.'}, {'campo': 'departamento', 'tipo': 'Texto', 'significado': 'Nombre que permite interpretar el código de la serie.'}, {'campo': 'origen', 'tipo': 'YYYY-MM', 'significado': 'Último mes de la historia que puede recibir el ajuste.'}, {'campo': 'fecha_mes', 'tipo': 'YYYY-MM-01', 'significado': 'Mes para el que se emite el pronóstico.'}, {'campo': 'anio', 'tipo': 'Entero', 'significado': 'Año del mes que se pronostica.'}, {'campo': 'mes', 'tipo': 'Entero 1–12', 'significado': 'Mes del calendario del horizonte.'}, {'campo': 'horizonte', 'tipo': 'Entero', 'significado': 'Paso desde el origen: 1–6; en el contraste parcial, 1–5.'}, {'campo': 'rezago_12', 'tipo': 'Entero no negativo', 'significado': 'Conteo del mismo mes del año anterior, obtenido de la historia del propio origen.'}]
+ csv_salida(tables/"diccionario_entradas_pronostico.csv",diccionario_entradas,["campo","tipo","significado"])
  summary_windows=[]
  for code,purpose,origin,h in VENTANAS:
   targets=[desplazar(origin,k) for k in range(1,h+1)]
@@ -165,7 +169,7 @@ def preparar(project,out):
  "catalogo_y_calendario_sin_claves_duplicadas":len(catalog)==25 and len({r["fecha_mes"] for r in calendar})==137,
  "valores_enteros_no_negativos":all(isinstance(r["nacidos_vivos"],int) and r["nacidos_vivos"]>=0 for r in panel+national+nd)}
  assert all(checks.values()),checks
- result=dict(fecha="2026-11-30",fuente=source.name,sha256=digest,registros=stats["leidos"],campos_originales=22,
+ result=dict(fecha=datetime.now(timezone(timedelta(hours=-5))).date().isoformat(),version_estudio="2026-11-30",fuente=source.name,sha256=digest,registros=stats["leidos"],campos_originales=22,
   campos_seleccionados=3,reglas_limpieza=rules,estructura_reconstruida=stats["estructura_reconstruida"],
   espacios_campos_seleccionados=stats["celdas_espacios_seleccionados"],registros_excluidos=0,imputaciones=0,deduplicaciones=0,
   conocidos=stats["domicilio_identificado"],desconocidos=stats["domicilio_desconocido"],

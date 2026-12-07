@@ -1,0 +1,66 @@
+{
+  "correcto": true,
+  "pruebas": 15,
+  "detalle": [
+    {
+      "prueba": "Perfilado rechaza un destino existente antes de abrir la fuente",
+      "correcto": true
+    },
+    {
+      "prueba": "Preparación conserva la versión existente antes de leer o escribir",
+      "correcto": true
+    },
+    {
+      "prueba": "Evaluación rechaza repetir antes de tocar su protocolo",
+      "correcto": true
+    },
+    {
+      "prueba": "Reajuste protege Fase_06_Despliegue",
+      "correcto": true
+    },
+    {
+      "prueba": "Reajuste protege Fase_04_Modelado",
+      "correcto": true
+    },
+    {
+      "prueba": "Reajuste protege Fase_04_Modelado/no_crear",
+      "correcto": true
+    },
+    {
+      "prueba": "No se creó una carpeta dentro de otra fase",
+      "correcto": true
+    },
+    {
+      "prueba": "Ningún archivo fue alterado por las ejecuciones rechazadas",
+      "correcto": true
+    },
+    {
+      "prueba": "C4 reconoce la entrega completa del proyecto",
+      "correcto": true
+    },
+    {
+      "prueba": "C4 detecta una entrega con un modelo ausente",
+      "correcto": true
+    },
+    {
+      "prueba": "Reajuste completo en carpeta nueva",
+      "correcto": true
+    },
+    {
+      "prueba": "Se reproducen los 156 puntos, intervalos y referencias",
+      "correcto": true
+    },
+    {
+      "prueba": "La repetición conserva el código exacto de su ejecución",
+      "correcto": true
+    },
+    {
+      "prueba": "La repetición registra su hora efectiva de ejecución",
+      "correcto": true
+    },
+    {
+      "prueba": "Los 52 modelos entregados se conservan",
+      "correcto": true
+    }
+  ]
+}

@@ -13,7 +13,7 @@ resultados/metricas_por_territorio.csv y metricas_por_horizonte.csv: detalle de 
 resultados/comparacion_con_referencia.csv: mejora, empeoramiento o igualdad por ámbito.
 resultados/metricas_por_familia_fija_2025.csv: grupos de territorios ya asignados a ETS/SARIMA/referencia; no comparación de familias sobre las mismas series.
 resultados/criterios_de_exito.csv, objetivos_del_negocio.csv y proximas_iteraciones.csv: evidencia y determinación.
-resultados/decision_continuidad.json: recomendación académica, sin declarar uso institucional ni fase 6 terminada.
+resultados/decision_continuidad.json: estado de entrega actualizado y seguimiento propuesto.
 resultados/verificacion_evaluacion.json: 27 controles de reproducción y coherencia.
 graficos/: cuatro figuras.
 
@@ -38,7 +38,9 @@ Se buscan fase 3 y fase 4 como carpetas hermanas. evaluar.py y verificar_evaluac
 REPETIR LA EVALUACIÓN
 El ejecutor rechaza sobrescribir contrato_evaluacion.json. Para repetir conservar esta versión, copiar programacion/ a otra carpeta y ejecutar allí evaluar.py con --fase3 y --fase4. El programa crea las subcarpetas de salida. Después ejecutar revisar_criterios.py, verificar_evaluacion.py y graficar_evaluacion.py. Las fechas de ejecución y tiempos pueden cambiar; los pronósticos deben coincidir con el entorno fijado.
 
-PRÓXIMA FASE
-Preparar despliegue académico, demostración histórica junio-noviembre 2026, tablero, ejemplo territorial y manual. Conservar resultados y límites. No retocar la selección a partir de los seis territorios desfavorables: una mejora del modelo requiere otro protocolo y una prueba futura. La utilidad institucional se evaluará con usuarios cuando exista esa revisión.
+ENTREGA Y SEGUIMIENTO
+La fase 6 está completada: 26 modelos actualizados, 156 pronósticos, tablero, ejemplo territorial, manual e informe final. Las siguientes iteraciones revisan los datos y resultados con nuevos períodos de evaluación y contemplan la aplicación con usuarios de planificación.
 
 El manifiesto corresponde a los productos entregados; ejecutar de nuevo un programa puede actualizar sus huellas. Los generadores documentales y revisiones temporales permanecen fuera del proyecto.
+
+Revisión integral: 07/12/2026. Se mantiene el corte CNV de mayo de 2026.

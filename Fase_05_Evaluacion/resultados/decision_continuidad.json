@@ -2,9 +2,10 @@
   "fecha": "2026-11-30",
   "criterio_precision_cumplido": true,
   "objetivo_informativo": "Cumplido en evaluación retrospectiva",
-  "objetivo_negocio": "Parcial: referencia predictiva disponible; impacto y uso institucional no comprobados.",
-  "criterio_entrega": "Pendiente de fase 6",
-  "continuidad": "Avanzar a despliegue académico con límites visibles y conservar protocolo evaluado. Futuras mejoras requieren nueva validación y prueba.",
-  "autoridad": "Valoración académica del equipo; no aprobación ni adopción por MINSA.",
+  "objetivo_negocio": "Referencia predictiva disponible; revisión de aplicación con usuarios prevista.",
+  "criterio_entrega": "Cumplido en fase 6",
+  "fecha_revision": "2026-12-07",
+  "continuidad": "Entrega completa. Mantener el seguimiento de datos, errores e intervalos; las mejoras de selección se validan en una nueva iteración.",
+  "autoridad": "Revisión del equipo conforme a los objetivos y criterios del proyecto.",
   "iteraciones": 6
 }

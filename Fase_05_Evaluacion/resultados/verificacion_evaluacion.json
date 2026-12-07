@@ -1,5 +1,6 @@
 {
   "fecha": "2026-11-30",
+  "fecha_revision": "2026-12-07",
   "correcto": true,
   "controles": 27,
   "comprobaciones": {
@@ -27,7 +28,7 @@
     "442_pronosticos_y_bandas_reproducidos": true,
     "fallo_y_respaldo_reproducidos": true,
     "criterio_principal_sin_2026": true,
-    "criterios_originales_y_entrega_pendiente": true,
+    "criterios_originales_y_estado_entrega_coherente": true,
     "seis_iteraciones_sin_retocar_seleccion": true,
     "cuatro_casos_fuera_de_banda_identificados": true
   }

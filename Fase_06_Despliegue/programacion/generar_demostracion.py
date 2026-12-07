@@ -3,6 +3,7 @@ from pathlib import Path
 import os
 for name in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'):os.environ[name]='1'
 import argparse,csv,gzip,hashlib,importlib.util,json,pickle,sys,time
+from datetime import datetime,timezone
 from collections import defaultdict,Counter
 BASE=Path(__file__).resolve().parent.parent
 
@@ -19,16 +20,21 @@ def seed(level,sid):return int(hashlib.sha256((level+sid).encode()).hexdigest()[
 def main():
  global BASE
  ap=argparse.ArgumentParser();ap.add_argument('--proyecto',type=Path,default=BASE.parent);ap.add_argument('--ventana',default='DEMO2026');ap.add_argument('--salida',type=Path,default=BASE);args=ap.parse_args();BASE=args.salida.resolve();root=args.proyecto.resolve();f3=root/'Fase_03_Preparacion_Datos';f4=root/'Fase_04_Modelado';f5=root/'Fase_05_Evaluacion'
+ if BASE.exists():raise FileExistsError('La salida ya existe. Usa --salida con una carpeta nueva.')
+ if BASE.is_relative_to(root) and not BASE.is_relative_to(root/'Repeticiones'):
+  raise ValueError('Dentro del proyecto, crea la repetición en una subcarpeta nueva de Repeticiones.')
  sys.path.insert(0,str(f4/'programacion'));import modelos_pronostico as api
  spec=importlib.util.spec_from_file_location('datos_temporales',f3/'programacion/datos_temporales.py');dt=importlib.util.module_from_spec(spec);spec.loader.exec_module(dt)
  tc=json.loads((f3/'datos_preparados/protocolo_temporal.json').read_text(encoding='utf-8'));window=next(w for w in tc['ventanas'] if w['codigo']==args.ventana);origin=window['origen'];horizon=window['horizonte'];n_history=window['meses_historia'];assert window['uso']=='demostracion' and not window['objetivos_disponibles'] and origin==tc['corte'] and horizon==6
  selection_path=f4/'configuracion/seleccion_congelada.json';selection=json.loads(selection_path.read_text(encoding='utf-8'))['seleccion'];reference=json.loads((f4/'configuracion/protocolo_modelado.json').read_text(encoding='utf-8'))['candidatos'][0]
  for name in ('modelos','datos','resultados','configuracion','graficos','tablero/assets'):(BASE/name).mkdir(parents=True,exist_ok=True)
  if (BASE/'configuracion/contrato_demostracion.json').exists():raise RuntimeError('Existe demostración fijada. Repetir en una carpeta nueva para conservar esta versión.')
+ code_snapshot=BASE/'configuracion/codigo_ejecucion.txt'
+ code_snapshot.write_bytes(Path(__file__).read_bytes())
  inputs=[selection_path,f4/'programacion/modelos_pronostico.py',f3/'programacion/datos_temporales.py',f3/'datos_preparados/protocolo_temporal.json']
  for level in ('departamental','nacional'):
   for name in ('historia','entradas'):inputs.append(f3/'datos_preparados/ventanas'/args.ventana/level/(name+'.csv'))
- dump(BASE/'configuracion/contrato_demostracion.json',dict(fecha='2026-11-30',origen=origin,horizonte=horizon,uso='Demostración histórica académica',seleccion_sha256=sha(selection_path),codigo_sha256=sha(__file__),insumos=[dict(archivo=p.relative_to(root).as_posix(),sha256=sha(p)) for p in inputs],ventana=args.ventana,regla_respaldo='REF_12 si falla ajuste o intervalos, sin nueva búsqueda.',objetivos_observados=False))
+ dump(BASE/'configuracion/contrato_demostracion.json',dict(fecha='2026-11-30',ejecutado_utc=datetime.now(timezone.utc).isoformat(),origen=origin,horizonte=horizon,uso='Demostración histórica académica',seleccion_sha256=sha(selection_path),codigo_sha256=sha(__file__),archivo_codigo_ejecucion='configuracion/codigo_ejecucion.txt',insumos=[dict(archivo=p.relative_to(root).as_posix(),sha256=sha(p)) for p in inputs],ventana=args.ventana,regla_respaldo='REF_12 si falla ajuste o intervalos, sin nueva búsqueda.',objetivos_observados=False))
  predictions=[];logs=[];params=[];totals=[];history_export=[];start=time.monotonic()
  # La lista cerrada impide consultar otras ventanas u objetivos durante el reajuste.
  allowed={str(p.resolve()).lower() for p in inputs if p.is_relative_to(f3)};reads=set()

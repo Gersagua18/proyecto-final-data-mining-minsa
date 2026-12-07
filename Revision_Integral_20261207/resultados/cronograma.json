@@ -1,0 +1,12 @@
+{
+  "correcto": true,
+  "tareas": 43,
+  "asignaciones_efectivas": 40,
+  "carga_maxima_por_integrante_pct": {
+    "1": 100.0,
+    "2": 100.0
+  },
+  "solapamientos_excesivos": [],
+  "predecesoras_revisadas": 46,
+  "incumplimientos_precedencia": []
+}

@@ -4,11 +4,11 @@ PLANIFICACIÓN DE SERVICIOS MATERNO-NEONATALES DEL MINSA MEDIANTE PRONÓSTICO DE
 
 Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-Corte CNV: 31/05/2026. Análisis: 30/11/2026.
+Corte CNV: 31/05/2026. Revisión integral: 07/12/2026.
 
 ## 1. Recolección de los datos iniciales
 
-Para estudiar los nacidos vivos registrados utilizamos el corte del Certificado de Nacido Vivo (CNV) correspondiente al 31 de mayo de 2026, publicado por el Ministerio de Salud en la Plataforma Nacional de Datos Abiertos. Trabajamos con la copia disponible de ese corte y la contrastamos con el diccionario oficial. Así mantenemos la misma fuente y delimitación temporal definidas en la comprensión del negocio. [1, 2]
+Antes de construir los modelos revisamos qué información contenía el CNV y cómo estaba registrada. Utilizamos el archivo con corte al 31 de mayo de 2026 y lo contrastamos con su diccionario oficial. Esta revisión nos permitió reconocer la estructura, el volumen y los problemas que debíamos atender durante la preparación. [1, 2]
 
 | Elemento | Descripción |
 | --- | --- |
@@ -21,7 +21,7 @@ Para estudiar los nacidos vivos registrados utilizamos el corte del Certificado 
 
 ### Cómo realizamos la revisión
 
-Aplicamos un perfilado completo de datos (data profiling): recorrimos todos los registros, contamos los valores de cada variable y resumimos su estructura, cobertura y calidad. Elegimos una lectura secuencial porque permite revisar más de cinco millones de filas sin cargar toda la tabla individual en memoria. Utilizamos Python y contadores de frecuencias; no trabajamos con una muestra.
+Realizamos un perfilado completo de datos (data profiling): leímos las 5 065 065 filas, contamos valores y resumimos cada variable. La lectura secuencial con Python y contadores de frecuencias permitió analizar la fuente completa sin cargar toda la tabla individual en memoria.
 
 | Tarea de la fase | Método que aplicamos | Resultado |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Aplicamos un perfilado completo de datos (data profiling): recorrimos todos los 
 | Explorar | Análisis exploratorio de datos (EDA), gráficos y estadística descriptiva. | Patrones temporales, distribución territorial y alertas. |
 | Verificar calidad | Perfilado basado en reglas explícitas de completitud, formato, estructura y cobertura. | Indicadores por variable y diagnóstico de incidencias. |
 
-La fase se concentra en conocer y evaluar la fuente. Los conteos que utilizamos en los gráficos son resúmenes exploratorios. No exportamos un conjunto individual depurado ni ajustamos modelos predictivos. [3]
+En esta fase describimos la fuente y diagnosticamos su calidad. Los gráficos utilizan resúmenes exploratorios; las reglas de limpieza y la construcción de las series para el modelo se desarrollan en la fase 3. [3]
 
 ## 2. Descripción de los datos y determinación del volumen
 
@@ -73,28 +73,17 @@ Elaboramos el diccionario mediante documentación semántica: cotejamos cada nom
 
 | Variable | Tipo y unidad | Significado | Valores y observaciones |
 | --- | --- | --- | --- |
-| FecNac_Año | Origen: VARCHAR(4).
-Análisis: año. | Año del nacimiento. | Año de cuatro dígitos; observado 2015–2026. |
-| FecNac_Mes | Origen: VARCHAR(2).
-Análisis: mes. | Mes del nacimiento. | Dos dígitos: 01–12. |
-| PESO_NACIDO | Origen: INT(4).
-Análisis: entero, g. | Peso al nacimiento, en gramos. | -1 sin información; valores numéricos observados. |
-| TALLA_NACIDO | Origen: INT(4).
-Análisis: decimal, cm. | Talla al nacimiento, en centímetros. | -1 sin información; se observan decimales. |
-| DUR_EMB_PARTO | Origen: INT(2).
-Análisis: entero, semanas. | Duración del embarazo al parto, en semanas. | Valor numérico; rango observado 3–99, sujeto a revisión. |
-| Condicion_Parto | Origen: VARCHAR(50).
-Análisis: texto/categoría. | Condición o modalidad del parto. | Eutócico, instrumentado, cesárea e IGNORADO. |
-| sexo_nacido | Origen: VARCHAR(20).
-Análisis: texto/categoría. | Sexo registrado del nacido vivo. | Masculino, femenino e IGNORADO observado. |
-| Tipo_Parto | Origen: VARCHAR(20).
-Análisis: ordinal. | Cantidad de nacidos del parto. | Único, doble, triple, más de tres e IGNORADO. |
-| Edad_Madre | Origen: INT(2).
-Análisis: entero, años. | Edad materna al nacimiento, en años. | Rango observado 0–61; cero requiere verificación. |
-| Estado_Civil | Origen: VARCHAR(20).
-Análisis: texto/categoría. | Estado civil de la madre. | Casada, conviviente, divorciada, separada, soltera, viuda e IGNORADO. |
-| Nivel_Intrucción_Madre | Origen: VARCHAR(50).
-Análisis: ordinal. | Nivel educativo materno. | Once categorías, desde ningún nivel hasta superior; incluye IGNORADO. |
+| FecNac_Año | Origen: VARCHAR(4).; Análisis: año. | Año del nacimiento. | Año de cuatro dígitos; observado 2015–2026. |
+| FecNac_Mes | Origen: VARCHAR(2).; Análisis: mes. | Mes del nacimiento. | Dos dígitos: 01–12. |
+| PESO_NACIDO | Origen: INT(4).; Análisis: entero, g. | Peso al nacimiento, en gramos. | -1 sin información; valores numéricos observados. |
+| TALLA_NACIDO | Origen: INT(4).; Análisis: decimal, cm. | Talla al nacimiento, en centímetros. | -1 sin información; se observan decimales. |
+| DUR_EMB_PARTO | Origen: INT(2).; Análisis: entero, semanas. | Duración del embarazo al parto, en semanas. | Valor numérico; rango observado 3–99, sujeto a revisión. |
+| Condicion_Parto | Origen: VARCHAR(50).; Análisis: texto/categoría. | Condición o modalidad del parto. | Eutócico, instrumentado, cesárea e IGNORADO. |
+| sexo_nacido | Origen: VARCHAR(20).; Análisis: texto/categoría. | Sexo registrado del nacido vivo. | Masculino, femenino e IGNORADO observado. |
+| Tipo_Parto | Origen: VARCHAR(20).; Análisis: ordinal. | Cantidad de nacidos del parto. | Único, doble, triple, más de tres e IGNORADO. |
+| Edad_Madre | Origen: INT(2).; Análisis: entero, años. | Edad materna al nacimiento, en años. | Rango observado 0–61; cero requiere verificación. |
+| Estado_Civil | Origen: VARCHAR(20).; Análisis: texto/categoría. | Estado civil de la madre. | Casada, conviviente, divorciada, separada, soltera, viuda e IGNORADO. |
+| Nivel_Intrucción_Madre | Origen: VARCHAR(50).; Análisis: ordinal. | Nivel educativo materno. | Once categorías, desde ningún nivel hasta superior; incluye IGNORADO. |
 
 En TALLA_NACIDO, el diccionario declara INT, pero su definición admite un decimal. Por ello distinguimos el tipo de origen de la representación analítica necesaria para describir lo observado.
 
@@ -102,32 +91,21 @@ En TALLA_NACIDO, el diccionario declara INT, pero su definición admite un decim
 
 | Variable | Tipo y unidad | Significado | Valores y observaciones |
 | --- | --- | --- | --- |
-| DESC_OCUPACION | Origen: VARCHAR(80).
-Análisis: texto/categoría. | Ocupación declarada por la madre. | Texto libre; puede contener punto y coma. IGNORADO sin información. |
-| Num_embar_madre | Origen: VARCHAR(5).
-Análisis: ordinal. | Número de embarazos previos según el diccionario. | -1 (ignorado), 1, 2, 3, 4 y >=5. |
-| Hijos_vivo_madre | Origen: VARCHAR(5).
-Análisis: ordinal. | Número de hijos vivos de la madre. | -1 (ignorado), 1, 2, 3, 4 y >=5. |
-| Hijos_fallec_madre | Origen: VARCHAR(5).
-Análisis: ordinal. | Número de hijos fallecidos de la madre. | -1 (ignorado), 1, 2, 3, 4 y >=5; -1 no equivale a cero. |
-| nacmuer_abort_madre | Origen: VARCHAR(10).
-Análisis: ordinal. | Antecedentes de abortos o nonatos. | NINGUNO, IGNORADO, 1–10 y «11 a más». |
-| Pais_Madre | Origen: VARCHAR(80).
-Análisis: texto/categoría. | País de origen de la madre. | Texto; 127 valores distintos tras interpretar espacios laterales. |
-| IdUbigeoInei | Origen: VARCHAR(6).
-Análisis: código. | Código INEI del domicilio materno. | Seis dígitos o -1. Conservamos su interpretación como código. |
-| Ipress | Origen: INT(6).
-Análisis: código. | Código del establecimiento que registró el certificado. | Código de hasta seis dígitos o -1. |
-| Lugar_Nacido | Origen: VARCHAR(50).
-Análisis: texto/categoría. | Tipo de lugar del nacimiento. | Establecimiento, domicilio, centro de trabajo, vía pública, otro e IGNORADO. |
-| Atiende_Parto | Origen: VARCHAR(50).
-Análisis: texto/categoría. | Personal o persona que atendió el parto. | Trece categorías; incluye personal sanitario, familiar, partera e IGNORADO. |
-| Financiador_Parto | Origen: VARCHAR(50).
-Análisis: texto/categoría. | Financiamiento declarado de la atención. | Nueve categorías: SIS, EsSalud, particular, privados, sanidades e IGNORADO. |
+| DESC_OCUPACION | Origen: VARCHAR(80).; Análisis: texto/categoría. | Ocupación declarada por la madre. | Texto libre; puede contener punto y coma. IGNORADO sin información. |
+| Num_embar_madre | Origen: VARCHAR(5).; Análisis: ordinal. | Número de embarazos previos según el diccionario. | -1 (ignorado), 1, 2, 3, 4 y >=5. |
+| Hijos_vivo_madre | Origen: VARCHAR(5).; Análisis: ordinal. | Número de hijos vivos de la madre. | -1 (ignorado), 1, 2, 3, 4 y >=5. |
+| Hijos_fallec_madre | Origen: VARCHAR(5).; Análisis: ordinal. | Número de hijos fallecidos de la madre. | -1 (ignorado), 1, 2, 3, 4 y >=5; -1 no equivale a cero. |
+| nacmuer_abort_madre | Origen: VARCHAR(10).; Análisis: ordinal. | Antecedentes de abortos o nonatos. | NINGUNO, IGNORADO, 1–10 y «11 a más». |
+| Pais_Madre | Origen: VARCHAR(80).; Análisis: texto/categoría. | País de origen de la madre. | Texto; 127 valores distintos tras interpretar espacios laterales. |
+| IdUbigeoInei | Origen: VARCHAR(6).; Análisis: código. | Código INEI del domicilio materno. | Seis dígitos o -1. Conservamos su interpretación como código. |
+| Ipress | Origen: INT(6).; Análisis: código. | Código del establecimiento que registró el certificado. | Código de hasta seis dígitos o -1. |
+| Lugar_Nacido | Origen: VARCHAR(50).; Análisis: texto/categoría. | Tipo de lugar del nacimiento. | Establecimiento, domicilio, centro de trabajo, vía pública, otro e IGNORADO. |
+| Atiende_Parto | Origen: VARCHAR(50).; Análisis: texto/categoría. | Personal o persona que atendió el parto. | Trece categorías; incluye personal sanitario, familiar, partera e IGNORADO. |
+| Financiador_Parto | Origen: VARCHAR(50).; Análisis: texto/categoría. | Financiamiento declarado de la atención. | Nueve categorías: SIS, EsSalud, particular, privados, sanidades e IGNORADO. |
 
 Los valores agrupados como >=5 son categorías abiertas, no cantidades exactas. Tampoco podemos interpretar un -1 como ausencia del antecedente.
 
-La descripción del domicilio no permite atribuir todos los nacimientos a un hospital. Tampoco podemos verificar la unicidad de una persona solo por coincidencia entre estos atributos.
+El domicilio materno organiza el análisis territorial de los nacimientos. La unicidad de personas se comprueba mediante identificadores individuales.
 
 ## 4. Reporte de exploración gráfica
 
@@ -259,11 +237,11 @@ El máximo de talla de 5 334 cm y las edades de cero requieren verificación. La
 
 ## 6. Conclusiones de la comprensión de datos
 
-La revisión confirma que contamos con información mensual continua desde enero de 2015 hasta mayo de 2026 y con registros en los 25 ámbitos territoriales. Esto permite plantear series por domicilio materno, manteniendo separados los 9 181 casos sin identificación territorial.
+La fuente ofrece 137 meses consecutivos, de enero de 2015 a mayo de 2026, y registros para los 25 ámbitos territoriales. Identificamos 9 181 casos con domicilio desconocido que requieren un tratamiento separado al construir el panel.
 
-El diccionario aclara diferencias importantes: Tipo_Parto se refiere a la cantidad de nacidos; Condicion_Parto, a su modalidad; el ubigeo corresponde al domicilio y la IPRESS al registro del certificado. También distinguimos códigos desconocidos, categorías abiertas y campos que requieren conservar decimales.
+El diccionario permite distinguir campos que podrían confundirse: Tipo_Parto indica la cantidad de nacidos y Condicion_Parto la modalidad; el ubigeo identifica el domicilio materno y la IPRESS el registro del certificado. Estas diferencias orientan la selección de variables y evitan interpretar categorías abiertas o códigos desconocidos como cantidades exactas.
 
-La exploración del entrenamiento muestra cambios en el volumen y diferencias mensuales y territoriales. Estas observaciones orientan la comparación de ETS y SARIMA, pero la elección dependerá de la validación. Las incidencias de estructura, representación y valores extremos quedan identificadas para decidir su tratamiento durante la preparación.
+La exploración muestra cambios de volumen y diferencias mensuales y territoriales que justifican comparar modelos de series temporales. El diagnóstico deja identificadas las 402 incidencias estructurales, los espacios laterales y las alertas IQR. Su tratamiento depende del objetivo del panel y se documenta en la preparación.
 
 ## Referencias
 
@@ -277,4 +255,4 @@ La exploración del entrenamiento muestra cambios en el volumen y diferencias me
 
 [5] NIST/SEMATECH. e-Handbook of Statistical Methods, 1.3.3.7, Box Plot. https://www.itl.nist.gov/div898/handbook/eda/section3/boxplot.htm
 
-Revisión y análisis: 30 de noviembre de 2026. Fuente conservada: corte CNV de mayo de 2026.
+Análisis original: 30 de noviembre de 2026. Revisión integral y recálculo completo de la fuente: 7 de diciembre de 2026. Corte CNV: mayo de 2026.

@@ -15,10 +15,13 @@ perfil_datos.json: resultados completos del perfilado.
 programacion/: programas del análisis y los gráficos.
 
 Reproducción desde la carpeta principal del proyecto:
-python Fase_02_Comprension_Datos/programacion/analizar_datos.py
-python Fase_02_Comprension_Datos/programacion/graficar_datos.py
+python Fase_02_Comprension_Datos/programacion/analizar_datos.py --salida Repeticiones/Fase02_revision
+python Fase_02_Comprension_Datos/programacion/graficar_datos.py --fase Repeticiones/Fase02_revision
 
 La fuente se encuentra en Datos/Originales. El análisis no la sobrescribe ni
 exporta registros individuales limpios. Los valores sin información se omiten
 solo de los estadísticos correspondientes, sin retirar nacimientos del volumen.
-La limpieza aplicada y la conciliación antes/después se desarrollarán en fase 3.
+La limpieza aplicada y la conciliación antes/después se presentan en la fase 3.
+
+REVISIÓN INTEGRAL — 07/12/2026
+Se recorrió nuevamente la fuente completa y se confirmaron los conteos y las tablas. Una repetición utiliza --salida con una carpeta nueva; una salida existente se conserva.

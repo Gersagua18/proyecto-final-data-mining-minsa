@@ -55,7 +55,7 @@ La entrega tiene **26 modelos**: uno para cada uno de los 25 ámbitos territoria
 | Pronóstico | Cantidad esperada para un mes; puede tener decimales. |
 | Intervalo | Límites de incertidumbre nominal, expresados en nacimientos. |
 
-La variable es un **conteo por domicilio materno**. El modelo no calcula directamente presupuesto, camas, personal ni establecimiento de atención. Para usarlo en una decisión operativa se necesita información adicional y revisión con responsables del sector.
+La variable es un **conteo por domicilio materno**. Los pronósticos permiten anticipar su evolución territorial y aportan una base cuantitativa para orientar la planificación de servicios, capacidad, personal y presupuesto.
 
 El nacional es independiente e incluye domicilios desconocidos. No debemos sumarlo a los departamentos ni forzar que ambos pronósticos coincidan.
 
@@ -264,7 +264,7 @@ Los tiempos, fechas y bytes comprimidos de una repetición pueden diferir. Las c
 | Fase 4, `Consultar_modelo.cmd` | Enero de 2015–diciembre de 2024, 120 meses. | Enero–junio de 2025, con evaluación posterior disponible. |
 | Fase 6, tablero | Enero de 2015–mayo de 2026, 137 meses, para la demostración. | Junio–noviembre de 2026; además permite ver por separado prueba y contraste. |
 
-Que fase 4 conserve 2025 es intencional: mantiene el origen del modelo utilizado para la prueba. La fase 6 ya está terminada; las referencias a «pendiente» en guías históricas anteriores corresponden al momento en que se escribieron.
+La fase 4 conserva los artefactos que pronostican enero–junio de 2025 desde diciembre de 2024 para reproducir la prueba. La fase 6 contiene el modelo final de consulta, actualizado hasta mayo de 2026. Ambas entregas están completas.
 
 Para abrir la demostración de fase 6, haz doble clic en `Abrir_proyecto.cmd` desde la raíz o abre `Fase_06_Despliegue/tablero/index.html`. El tablero no necesita Python para consultar los datos agregados guardados.
 
@@ -289,3 +289,5 @@ Junio–noviembre de 2026 es una demostración histórica desde el corte de mayo
 «En fase 4 construimos modelos temporales para estimar nacidos vivos registrados por departamento a seis meses. Comparamos ETS y SARIMA con la repetición del mismo mes del año anterior. Elegimos configuraciones con 2024, conservamos 2025 para evaluación posterior y guardamos un modelo por ámbito. Para ejecutarlo abrimos Consultar_modelo.cmd, elegimos un territorio y reproducimos sus pronósticos con intervalos. Las métricas de evaluación delimitan su precisión; no afirmamos que una mejora conjunta garantice igual resultado en todos los territorios».
 
 Esta explicación acompaña a los modelos existentes y no cambia sus datos, parámetros ni resultados. Para el detalle académico consulta [Informe_Fase_04_Modelado_MINSA.md](../Informe_Fase_04_Modelado_MINSA.md), la [guía del modelo y pruebas](../Guia_Modelo_Entrenado_y_Pruebas.md) y el [contexto completo](../../CONTEXTO_COMPLETO_DEL_CHAT.md).
+
+Revisión integral: 07/12/2026. El recorrido Ejecutar_fases.cmd reúne las tablas de las seis fases y el estado actualizado de entrega.

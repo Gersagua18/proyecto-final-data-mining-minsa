@@ -41,58 +41,58 @@
   },
   {
     "archivo": "Guia_Modelo_Entrenado_y_Pruebas.docx",
-    "bytes": 102863,
-    "sha256": "638b998e6f43d09286600ceab49fe957f6258abf117273ff5e6ea75e936fd4c1"
+    "bytes": 102737,
+    "sha256": "287dae9ff983fb88892d9af9ce1657007c4f30345c626242fab89358c89c0675"
   },
   {
     "archivo": "Guia_Modelo_Entrenado_y_Pruebas.md",
-    "bytes": 9858,
-    "sha256": "e541f9964671dc8eac44768cb1a210d13b6f198f3a66e5894cbfb80d1c97826c"
+    "bytes": 9604,
+    "sha256": "17b1c1e9dae48eca214e92b5510eb9eb498398f58922456466f61b8b18b03511"
   },
   {
     "archivo": "Guia_Modelo_Entrenado_y_Pruebas.pdf",
-    "bytes": 184853,
-    "sha256": "e617ccfb3ba742c6d4bafe12deee9128772e418f9a7d91637a5b5ebf2789a8f9"
+    "bytes": 184650,
+    "sha256": "7d8e781caff8bd2a5662b8e844dd1c6acc51b8e4c171a55316076bed5cb61a86"
   },
   {
     "archivo": "Guia_Modelo_Entrenado_y_Pruebas.txt",
-    "bytes": 9858,
-    "sha256": "e541f9964671dc8eac44768cb1a210d13b6f198f3a66e5894cbfb80d1c97826c"
+    "bytes": 9604,
+    "sha256": "17b1c1e9dae48eca214e92b5510eb9eb498398f58922456466f61b8b18b03511"
   },
   {
     "archivo": "Informe_Fase_04_Modelado_MINSA.docx",
-    "bytes": 776373,
-    "sha256": "e7d5ac51334ae979919061b6d4c27c513384c18088d6c04d3746dd883711d5bb"
+    "bytes": 776237,
+    "sha256": "75121af15e5c4a747bb1661cef1440dedde7d0080d5cd0fd67917eb8b091f760"
   },
   {
     "archivo": "Informe_Fase_04_Modelado_MINSA.md",
-    "bytes": 32466,
-    "sha256": "ab3817411694e8dd70ac7d6846eccd94393d9fa948642e99e44e40193a0f7e50"
+    "bytes": 32071,
+    "sha256": "fb7e6fa55347aa8502a18b7d7f63dcc161fc929913f6af5a7e780b8839b2c84f"
   },
   {
     "archivo": "Informe_Fase_04_Modelado_MINSA.pdf",
-    "bytes": 1003259,
-    "sha256": "778d19e0b4318c5bc06323fe8bb63ab327db17019e4c88ea938c0af8adb63e99"
+    "bytes": 1003086,
+    "sha256": "02044e78d0300b32738b3daab3f2394ae5ed32c7ee0def62beee684d1e17e73d"
   },
   {
     "archivo": "Informe_Fase_04_Modelado_MINSA.txt",
-    "bytes": 32466,
-    "sha256": "ab3817411694e8dd70ac7d6846eccd94393d9fa948642e99e44e40193a0f7e50"
+    "bytes": 32067,
+    "sha256": "6cbd5a8205f8b54d95f887e413e4340d0d22c930388e5beeba75b8ecd964fe79"
   },
   {
     "archivo": "LEEME.txt",
-    "bytes": 5287,
-    "sha256": "b1b470d771773b222b5222bbc058365045e8342ec21a7e71a2fa362d02b2e36f"
+    "bytes": 5363,
+    "sha256": "f9673d3b3f23623bcbb459a4f97415d70050931b5c73d3246d2a4aab5f70f6c9"
   },
   {
     "archivo": "Metodologias_y_programacion_Fase_04.md",
-    "bytes": 6414,
-    "sha256": "5daf2fc8d60170ee2fea02c44cc022bb62719750897f90b083b4f9b154c99b56"
+    "bytes": 6515,
+    "sha256": "2922f478320b5a666e9f821c9c7248e54bdb0f4968d3c75908eee0071ff9e1a7"
   },
   {
     "archivo": "Metodologias_y_programacion_Fase_04.txt",
-    "bytes": 6414,
-    "sha256": "5daf2fc8d60170ee2fea02c44cc022bb62719750897f90b083b4f9b154c99b56"
+    "bytes": 6515,
+    "sha256": "2922f478320b5a666e9f821c9c7248e54bdb0f4968d3c75908eee0071ff9e1a7"
   },
   {
     "archivo": "modelos/departamental_01.pkl.gz",
@@ -276,8 +276,8 @@
   },
   {
     "archivo": "programacion/verificar_modelos.py",
-    "bytes": 10855,
-    "sha256": "3823c5e53815e42ea59378e5648b2c519e73a64485a2f5b375cb983304c3ba32"
+    "bytes": 10981,
+    "sha256": "4f0d4377174a04678fe3588ce190e0a5ea70f7c2bcb2079870f77deaf949bd46"
   },
   {
     "archivo": "resultados/ajustes_validacion.csv",
@@ -471,22 +471,22 @@
   },
   {
     "archivo": "resultados/verificacion_tecnica.json",
-    "bytes": 1452,
-    "sha256": "8ee56d90d7dcfa88bd1e0b81da45b8b107dbd6e32fe0b6fbb1d16c63db9d090d"
+    "bytes": 1487,
+    "sha256": "d4705fb2992ee60e3079f484a7feb724b6688e342067b422b12bdc4b12495bf8"
   },
   {
     "archivo": "explicacion/EXPLICACION_FASE_4.txt",
-    "bytes": 21208,
-    "sha256": "19040cb098efc9570e5c7c166540eca5a8c45244cf64ce9a844896c64ed11024"
+    "bytes": 21308,
+    "sha256": "30926f8bcea49bfa7c9a8d68f54f7819231303dc5199f24103136b500b764498"
   },
   {
     "archivo": "explicacion/README.md",
-    "bytes": 21208,
-    "sha256": "19040cb098efc9570e5c7c166540eca5a8c45244cf64ce9a844896c64ed11024"
+    "bytes": 21308,
+    "sha256": "30926f8bcea49bfa7c9a8d68f54f7819231303dc5199f24103136b500b764498"
   },
   {
     "archivo": "explicacion/APRENDER_A_MODELAR_Y_SUSTENTAR.txt",
-    "bytes": 48931,
-    "sha256": "c2a2370eefeb240fa4927f10302a727b5d6eeda7dc8e2f6763618210c2f93fda"
+    "bytes": 49313,
+    "sha256": "7d92a40810103a6990da991adba563847fe6a26a03e802b8afc7c2053a187d5b"
   }
 ]

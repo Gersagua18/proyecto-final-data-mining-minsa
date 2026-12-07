@@ -6,8 +6,8 @@
   },
   {
     "archivo": "configuracion/contrato_demostracion.json",
-    "bytes": 2001,
-    "sha256": "f28f085454ea45f063da5bfb28b4c500056bdac8f97043547238fe67bddee282"
+    "bytes": 2319,
+    "sha256": "1daaee6df0eb8be59f5170feb812ed8f1a6ca7242161e12fb7dbde8f62babb09"
   },
   {
     "archivo": "configuracion/modelos_demostracion.json",
@@ -36,98 +36,98 @@
   },
   {
     "archivo": "graficos/tablero_escritorio.png",
-    "bytes": 107793,
-    "sha256": "1654f3a03fac5aedcdb73a51b7255ed086a431fb4af701936218a090a24fe325"
+    "bytes": 107599,
+    "sha256": "3f8c082a50e7f45d6c9fbdd9656d2f6c4d84fb0a93f24952cdd10a2b3d8bb254"
   },
   {
     "archivo": "graficos/tablero_movil.png",
-    "bytes": 42356,
-    "sha256": "967ca8191424ab7ed5b4969a884ba12867854e2a0a1a1707c10ef55ac8176e8f"
+    "bytes": 41864,
+    "sha256": "6a350c1c4c3401bc1e46908fea5d54fbd803edc6326ef6fd2aad575be225ae10"
   },
   {
     "archivo": "Guion_Sustentacion.md",
-    "bytes": 3283,
-    "sha256": "2bd16b1cb357a66183952ccdd7550cdb104c39033efdaebf7aa113d8c9339c89"
+    "bytes": 3367,
+    "sha256": "85db343e9a610e0ba44ccac7b2579f1c2d4cbd20c8e580f8608a73a0225ebcfc"
   },
   {
     "archivo": "Guion_Sustentacion.txt",
-    "bytes": 3283,
-    "sha256": "2bd16b1cb357a66183952ccdd7550cdb104c39033efdaebf7aa113d8c9339c89"
+    "bytes": 3367,
+    "sha256": "85db343e9a610e0ba44ccac7b2579f1c2d4cbd20c8e580f8608a73a0225ebcfc"
   },
   {
     "archivo": "Informe_Fase_06_Despliegue_MINSA.docx",
-    "bytes": 207577,
-    "sha256": "b6d468344d07b87393537445031848b46f363d49926af3deaefacc84cc92c2ab"
+    "bytes": 207188,
+    "sha256": "7b24ed978c5b7e81f565e4bab034be4b32b6b0b26d8540191a97904ccab7ff29"
   },
   {
     "archivo": "Informe_Fase_06_Despliegue_MINSA.md",
-    "bytes": 14825,
-    "sha256": "f15a7fce42dce287926ca87c2cb06c29d5b8e9237e7e415e8b62b83e5e585c0e"
+    "bytes": 14460,
+    "sha256": "f6867e5bc43335ef37409dba259c5b7a990faaf3a012047f5c161410976da09b"
   },
   {
     "archivo": "Informe_Fase_06_Despliegue_MINSA.pdf",
-    "bytes": 321324,
-    "sha256": "7429195ff04882c827f06b534dfd62cd664ad1c066e467ab663411a0b96d2e16"
+    "bytes": 320886,
+    "sha256": "9bdbfccf8752a23ef6bfaa8008f8a646707efea066e4ee9d2b8b4ed6c5655792"
   },
   {
     "archivo": "Informe_Fase_06_Despliegue_MINSA.txt",
-    "bytes": 14825,
-    "sha256": "f15a7fce42dce287926ca87c2cb06c29d5b8e9237e7e415e8b62b83e5e585c0e"
+    "bytes": 14460,
+    "sha256": "f6867e5bc43335ef37409dba259c5b7a990faaf3a012047f5c161410976da09b"
   },
   {
     "archivo": "Informe_Final_Proyecto_MINSA.docx",
-    "bytes": 227521,
-    "sha256": "12b10d1ec1dd2d09622f7057d98b8afaf958b4d9add44fc7294f5c60ab65ed05"
+    "bytes": 227224,
+    "sha256": "35b6e3e178b5b6842bdbde53beb6f812e7c44a7ac69736e83c9bf9913e2d93a8"
   },
   {
     "archivo": "Informe_Final_Proyecto_MINSA.md",
-    "bytes": 12171,
-    "sha256": "484c56500b187d9108fabf1942eb5c182f3c3c79fe6b7e5b82b2a83216da6a4c"
+    "bytes": 11716,
+    "sha256": "d53b7fcc07052e1c143f94a0b7945804c84d3184825962ee1f00b7e05b08d78f"
   },
   {
     "archivo": "Informe_Final_Proyecto_MINSA.pdf",
-    "bytes": 344615,
-    "sha256": "5d6442d63b4eed173fd8ee0b3621f53e8d0aa58028d054a92207ae6abfc942e1"
+    "bytes": 344116,
+    "sha256": "97651cb9bc9879454581aa71cd01aac329189129429c7e75d9734a47317597bf"
   },
   {
     "archivo": "Informe_Final_Proyecto_MINSA.txt",
-    "bytes": 12171,
-    "sha256": "484c56500b187d9108fabf1942eb5c182f3c3c79fe6b7e5b82b2a83216da6a4c"
+    "bytes": 11716,
+    "sha256": "d53b7fcc07052e1c143f94a0b7945804c84d3184825962ee1f00b7e05b08d78f"
   },
   {
     "archivo": "LEEME.txt",
-    "bytes": 1221,
-    "sha256": "4ba74ac03d6e154705b13a1cc0981bc29c7d65f206813e54f2fa2dd5d214ca46"
+    "bytes": 1311,
+    "sha256": "03891c281d3b48ae25a16f7aab9a8004804c6966afeff66abd9a4ddad9bd2ff5"
   },
   {
     "archivo": "Manual_Uso_y_Actualizacion_MINSA.docx",
-    "bytes": 204430,
-    "sha256": "74ce7d0ca937d8ba3e2ab905b885ce0ffef8d7531275aca86044d972a9923500"
+    "bytes": 204098,
+    "sha256": "d3629e4ae1307f2d13db46abad6f21de36fc774bb3bf668bc46f524145bf2696"
   },
   {
     "archivo": "Manual_Uso_y_Actualizacion_MINSA.md",
-    "bytes": 8361,
-    "sha256": "5b9c2654b8ee38631a6c3ca3eadb7b6acead23d718bc18f83ccea46e317f8134"
+    "bytes": 8397,
+    "sha256": "0356458929b74a4d374cc274cf131df9228e0e3ab77957690c8fc38563e8fcd6"
   },
   {
     "archivo": "Manual_Uso_y_Actualizacion_MINSA.pdf",
-    "bytes": 312849,
-    "sha256": "638373031f32300e4e36b9d389118713ee663c0dfd69b3bf485fb1cf93be327a"
+    "bytes": 312563,
+    "sha256": "609cae80c7422f5bca02f9fc6eca39efda1cdeece44cb56751dedca1b4318407"
   },
   {
     "archivo": "Manual_Uso_y_Actualizacion_MINSA.txt",
-    "bytes": 8361,
-    "sha256": "5b9c2654b8ee38631a6c3ca3eadb7b6acead23d718bc18f83ccea46e317f8134"
+    "bytes": 8397,
+    "sha256": "0356458929b74a4d374cc274cf131df9228e0e3ab77957690c8fc38563e8fcd6"
   },
   {
     "archivo": "Metodologias_y_programacion_Fase_06.md",
-    "bytes": 3844,
-    "sha256": "1da53431c9a9f020bdf8d5ab44b4fb9f922f803eaf74557a1ae50a05cb6f6b6d"
+    "bytes": 3960,
+    "sha256": "98ee6e0e936380185c9625673fe3ea9ce2004216370866fdc565d8670ccf1f5e"
   },
   {
     "archivo": "Metodologias_y_programacion_Fase_06.txt",
-    "bytes": 3844,
-    "sha256": "1da53431c9a9f020bdf8d5ab44b4fb9f922f803eaf74557a1ae50a05cb6f6b6d"
+    "bytes": 3960,
+    "sha256": "98ee6e0e936380185c9625673fe3ea9ce2004216370866fdc565d8670ccf1f5e"
   },
   {
     "archivo": "modelos/departamental_01.pkl.gz",
@@ -261,8 +261,8 @@
   },
   {
     "archivo": "programacion/generar_demostracion.py",
-    "bytes": 7940,
-    "sha256": "0efcd8e372ab03534b5d494f4aa02fb10374c73b9c463276b46d85d219f04b77"
+    "bytes": 8497,
+    "sha256": "0aff7b417ec052ed231e95e5de12c9ed4c313398930d512bc639a5d0767c2df4"
   },
   {
     "archivo": "programacion/generar_tablero.py",
@@ -271,8 +271,8 @@
   },
   {
     "archivo": "programacion/verificar_despliegue.py",
-    "bytes": 4940,
-    "sha256": "fec261614f0cf12a0fef764e3d44c0b70b9df6d754bf90fc10f814bce10a0981"
+    "bytes": 5137,
+    "sha256": "ae454422f7ec841ad44a4fa3a8ea902049a14b856a77d9ab526ebdf16fcef5c0"
   },
   {
     "archivo": "resultados/parametros_demostracion.csv",
@@ -286,8 +286,8 @@
   },
   {
     "archivo": "resultados/resumen_cierre_fase_6.json",
-    "bytes": 990,
-    "sha256": "ed9593869eb4ffd6886245fff9f1df9c713d245605a1b33e910fe9ad1c0a2c29"
+    "bytes": 1189,
+    "sha256": "0b7ac175dd1bc0ec20311f92107978c0f4c70a3646e80b00d3e7a957771b4232"
   },
   {
     "archivo": "resultados/resumen_demostracion.json",
@@ -306,28 +306,28 @@
   },
   {
     "archivo": "resultados/verificacion_documental.json",
-    "bytes": 3330,
-    "sha256": "a38572da6833cd8ca4d489c1815753c218d710e9b634166e51df3679e40d66a7"
+    "bytes": 11610,
+    "sha256": "9213009c12a5b618b67861e569cbb692fa656eb88ebea2b339306a7c92061238"
   },
   {
     "archivo": "resultados/verificacion_navegador.json",
-    "bytes": 1244,
-    "sha256": "9703b390baade3a0fb34b1fccb7b330ff7ec596959c8db31889c4269291cc09a"
+    "bytes": 1346,
+    "sha256": "b20aa1f022dd00aaa6243889d9c03b91cdee010f2229c7c5e53bdc27d35702c5"
   },
   {
     "archivo": "Sustentacion_Proyecto_MINSA.pdf",
-    "bytes": 70992,
-    "sha256": "e87dac55b1f4576ac146942c9e98c7b81f2a0b9a20cad8003633b7792b6f883d"
+    "bytes": 70729,
+    "sha256": "befcec80f2a48a4e8bf1f4fda3f35083063258654512fb488c870f12f7ebdd59"
   },
   {
     "archivo": "Sustentacion_Proyecto_MINSA.pptx",
-    "bytes": 17943,
-    "sha256": "d56cb82ee943ea1d52c3975ef88230ba6fdee9030a631321f9371ab002d8bfac"
+    "bytes": 17771,
+    "sha256": "479d8fc54977f5fc266b4a8b5c41a349ffc747e91f572ff36e708f01285a7b38"
   },
   {
     "archivo": "tablero/app.js",
-    "bytes": 11157,
-    "sha256": "d3b43d514817c3749da6c36e69f35d6b3d4e3342fe5952f17b0c2552c345cefa"
+    "bytes": 11173,
+    "sha256": "102bc2e342950ba0d91a1593538c03b2a8220fdfe6d331e1f65545bf70fb58b1"
   },
   {
     "archivo": "tablero/assets/logo_unam.jpg",
@@ -346,7 +346,12 @@
   },
   {
     "archivo": "tablero/index.html",
-    "bytes": 8270,
-    "sha256": "7a1b96f20ceb4f70203cd335afefab73fe091502ab393e8f9db7b7534d435bdc"
+    "bytes": 8271,
+    "sha256": "bcfe4962fc72593c985bdc134d53c0615f6a9c6c3b245889a9c43f77dae68329"
+  },
+  {
+    "archivo": "configuracion/codigo_ejecucion_20261130.txt",
+    "sha256": "0efcd8e372ab03534b5d494f4aa02fb10374c73b9c463276b46d85d219f04b77",
+    "bytes": 7940
   }
 ]

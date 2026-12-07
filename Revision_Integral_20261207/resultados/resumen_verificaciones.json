@@ -1,0 +1,32 @@
+{
+  "correcto": true,
+  "fecha_revision": "2026-12-07",
+  "fases": [
+    {
+      "fase": "Fase_04_Modelado",
+      "correcto": true,
+      "controles": 29,
+      "segundos": 4.09
+    },
+    {
+      "fase": "Fase_05_Evaluacion",
+      "correcto": true,
+      "controles": 27,
+      "segundos": 11.58
+    },
+    {
+      "fase": "Fase_06_Despliegue",
+      "correcto": true,
+      "controles": 90,
+      "segundos": 3.94
+    }
+  ],
+  "controles_modelado_evaluacion_despliegue": 146,
+  "documentos_y_datos": 97,
+  "guardas_y_reajuste": 15,
+  "interfaz": 12,
+  "total_controles": 270,
+  "recorrido_moquegua_correcto": true,
+  "criterio_entrega": "Cumplido en fase 6",
+  "modelos_preservados": 52
+}

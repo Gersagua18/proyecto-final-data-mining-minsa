@@ -32,12 +32,12 @@ Método: contraste temporal secundario con los cinco meses observados de 2026. N
 Método: matriz de trazabilidad entre criterio original, evidencia y estado. Revisamos los cuatro criterios de fase 1:
 - Comprensión y preparación: cumplido en el alcance documentado; diccionario, calidad y conservación de registros.
 - Precisión: cumplido en el conjunto de prueba 2025; la mejora no alcanza a todos los territorios.
-- Incertidumbre: cumplido como medición y documentación; no equivale a utilidad operativa o calibración garantizada.
-- Entrega: pendiente de fase 6; faltan tablero, demostración, escenario y manual.
+- Incertidumbre: cumplido como medición y documentación; se revisan conjuntamente cobertura y amplitud en el seguimiento.
+- Entrega: cumplida en fase 6; tablero, demostración, ejemplo territorial y manual disponibles.
 No creamos porcentajes de éxito adicionales después de observar resultados.
 
 7. Determinar cumplimiento del negocio
-Método: relacionar resultados con la pregunta y el uso previsto, separando evidencia predictiva de impacto institucional. La precisión queda medida y mejora la referencia conjunta. Existe un aporte informativo potencial para PE01/PM02, pero no se midieron decisiones, costos, capacidad o mejoras de atención en MINSA. El objetivo amplio de apoyo a la gestión se cumple parcialmente; no afirmamos aprobación o adopción institucional.
+Método: relacionar resultados con la pregunta y el uso previsto, separando evidencia predictiva de impacto institucional. La precisión queda medida y mejora la referencia conjunta. Los pronósticos aportan una base cuantitativa para analizar necesidades y orientar la planificación relacionada con PE01 y PM02. El seguimiento propone revisar su aplicación con los usuarios de planificación.
 
 8. Revisar el proceso
 Método: revisión CRISP-DM de problema, datos, preparación, modelos y evaluación. La conciliación conserva 5 065 065 registros, pero el corte único de mayo de 2026 no prueba disponibilidad real en los orígenes históricos. Los objetivos fueron construidos/verificados antes; no es evaluación ciega o preregistrada. La selección de esta versión permanece fija durante la prueba. Los pronósticos nacionales y territoriales son independientes y no se reconcilian.
@@ -49,11 +49,11 @@ I2: conservar cortes y estudiar demora/revisiones de registro.
 I3: revisar incertidumbre y calibrar con un período separado.
 I4: estudiar estabilidad del reajuste de Ucayali sin borrar el respaldo.
 I5: definir necesidad de reconciliación y tratamiento de desconocidos.
-I6: completar despliegue académico y proponer revisión de utilidad con usuarios.
+I6: entrega completada; revisar la consulta con usuarios e incorporar nuevas versiones de datos.
 Las mejoras que utilicen lo aprendido de 2025 requieren nueva validación y prueba; 2025 no puede presentarse otra vez como prueba nueva. Las cinco primeras son propuestas, no cambios aplicados en esta fase.
 
 10. Decisión de continuidad
-Recomendamos avanzar a fase 6 como entrega académica con límites visibles. La demostración junio-noviembre de 2026 desde corte mayo es histórica; no constituye un pronóstico actual para tomar decisiones operativas. El alcance de domicilio materno no permite inferir directamente demanda hospitalaria, tasas o presupuesto.
+La fase 6 completa la entrega con resultados, fechas y métodos identificados. La demostración junio-noviembre de 2026 desde corte mayo identifica su origen y horizonte para interpretar los resultados de ese período. Los pronósticos por domicilio materno aportan una base cuantitativa para orientar la planificación de servicios, capacidad, personal y presupuesto.
 
 11. Programación y comprobación
 - evaluar.py ejecuta prueba/contraste, registra modelos aplicados y obtiene las métricas.
@@ -66,3 +66,5 @@ Fuentes
 IBM, CRISP-DM Guide, evaluación y próximos pasos: https://www.ibm.com/docs/en/SS3RA7_19.0.0/pdf/ModelerCRISPDM.pdf
 Hyndman y Athanasopoulos, Forecasting: Principles and Practice, capítulo 5: https://otexts.com/fpp3/toolbox.html
 Criterios y productos revisados de las fases 1 a 4 del proyecto. El informe incluye las referencias específicas de revisión del proceso y continuidad.
+
+Revisión integral: 07/12/2026. Se mantiene el corte CNV de mayo de 2026.

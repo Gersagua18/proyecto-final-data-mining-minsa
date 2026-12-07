@@ -4,15 +4,15 @@ PLANIFICACIÓN DE SERVICIOS MATERNO-NEONATALES DEL MINSA MEDIANTE PRONÓSTICO DE
 
 Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-Corte CNV: 31/05/2026. Análisis: 30/11/2026.
+Corte CNV: 31/05/2026. Revisión integral: 07/12/2026.
 
 ## 1. Selección de los datos
 
-Preparamos los datos para pronosticar el número mensual de nacidos vivos registrados por departamento de domicilio materno. Partimos del corte CNV de mayo de 2026 y de los problemas identificados en la fase anterior. Organizamos la preparación en selección, limpieza, construcción, integración y formato. [1, 2]
+Transformamos la fuente individual en series mensuales para el pronóstico. La preparación parte del diagnóstico de la fase 2 y sigue cinco tareas: seleccionar, limpiar, construir, integrar y formatear los datos. En cada paso comprobamos que los conteos sigan representando la misma fuente. [1, 2]
 
 ### 1.1. Criterio de selección
 
-Aplicamos selección de variables por pertinencia al objetivo. Elegimos los campos que permiten definir cuándo ocurrió el nacimiento y a qué ámbito territorial corresponde su domicilio. Esta decisión responde al conteo mensual que recibirán ETS y SARIMA: no necesitamos convertir los atributos clínicos de cada registro en predictores de un nacimiento futuro.
+Seleccionamos las variables por su relación con la unidad de análisis: año y mes sitúan el nacimiento en el tiempo y el ubigeo permite identificar el domicilio materno. Estos tres campos bastan para construir el conteo mensual que utilizan ETS y SARIMA.
 
 | Variable seleccionada | Utilización | Justificación |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Seleccionamos tres de las 22 variables y conservamos los 5 065 065 registros de 
 
 ## 2. Reporte de limpieza de los datos
 
-Aplicamos limpieza basada en reglas a los campos seleccionados y a la estructura necesaria para leerlos correctamente. Tomamos como punto de partida el diagnóstico de calidad de la fase 2. Para cada incidencia definimos la acción, comprobamos cuántos casos afecta y verificamos su efecto en el conteo. [2]
+Definimos una regla para cada incidencia relevante del diagnóstico. Registramos qué tratamiento se aplica, cuántas líneas o celdas afecta y qué ocurre con el total. De esta manera, el reporte de limpieza distingue las correcciones efectivas de los controles que no requirieron cambios. [2]
 
 | Regla | Tratamiento aplicado | Resultado | Por qué lo aplicamos |
 | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ Elegimos una integración de muchos a uno porque el nombre de un departamento de
 | Meses sin correspondencia en calendario | 0. |
 | Domicilios desconocidos | 9 181, conservados en la serie ND y en el total nacional. |
 
-La integración es interna: relacionamos los registros con el catálogo de ámbitos utilizado en la fase 2 y con un calendario construido para el estudio. No incorporamos población, costos, presupuestos ni nuevas variables clínicas. La comprobación del prefijo tampoco acredita la existencia histórica de cada distrito.
+La integración relaciona los conteos con un catálogo de 25 ámbitos y con un calendario de 137 meses. El catálogo aporta los nombres territoriales; el calendario permite comprobar la continuidad y obtener año y mes. La posición ordinal queda en la tabla auxiliar de calendario y el panel conserva sus seis campos definidos.
 
 Mantenemos separadas las series departamentales, la nacional y la de desconocidos. La nacional ya incluye a las otras dos y no debe sumarse de nuevo para calcular un total.
 
@@ -186,6 +186,25 @@ ETS y SARIMA recibirán las historias mensuales de conteos. El rezago anual perm
 
 También preparamos seis meses de entradas para junio–noviembre de 2026, con origen mayo de 2026. No tienen objetivos observados en esta fuente y no los rellenamos con cero. Su uso será una demostración histórica del procedimiento, diferenciada de la validación y la prueba.
 
+## 5.4. Diccionario de las entradas del pronóstico
+
+Cada ventana tiene una tabla de entradas con ocho campos. Identifican la serie, el origen y los meses futuros y conservan el valor del año anterior para calcular REF_12. La tabla de objetivos guarda aparte el conteo observado cuando está disponible.
+
+| Campo | Tipo | Significado y uso |
+| --- | --- | --- |
+| id_serie | Texto | Código territorial de dos caracteres o PE para la serie nacional. |
+| departamento | Texto | Nombre que permite interpretar el código de la serie. |
+| origen | YYYY-MM | Último mes de la historia que puede recibir el ajuste. |
+| fecha_mes | YYYY-MM-01 | Mes para el que se emite el pronóstico. |
+| anio | Entero | Año del mes que se pronostica. |
+| mes | Entero 1–12 | Mes del calendario del horizonte. |
+| horizonte | Entero | Paso desde el origen: 1–6; en el contraste parcial, 1–5. |
+| rezago_12 | Entero no negativo | Conteo del mismo mes del año anterior, obtenido de la historia del propio origen. |
+
+ETS y SARIMA reciben la historia de nacidos_vivos. El rezago anual se utiliza para la referencia y para comprobar las entradas; no se incorpora como una variable externa de esos modelos.
+
+Por ejemplo, para el origen diciembre de 2023, enero de 2024 es el paso 1 y su rezago corresponde a enero de 2023. La lectura comprueba esa relación antes de modelar.
+
 ## 6. Reporte de registros totales estables
 
 Utilizamos este control para comprobar la conservación del número de registros durante la preparación. La estabilidad se refiere al total representado antes y después de las transformaciones; no significa que los nacimientos mensuales sean constantes ni que la serie sea estadísticamente estacionaria.
@@ -218,7 +237,7 @@ Comprobamos esta igualdad en los 137 meses, no solo en los ejemplos mostrados. T
 
 ## 7. Cierre de la preparación
 
-La fase entrega series mensuales regulares, con códigos y fechas definidos, reglas de limpieza documentadas y conteos conciliados. Conservamos todos los registros de la fuente, incluidos los domicilios desconocidos, y dejamos diferenciados el panel departamental y la serie nacional.
+Obtuvimos un panel regular de 3 425 filas, una serie nacional y otra de domicilio desconocido, ambas de 137 meses. Las reglas de preparación conservan los 5 065 065 registros y la conciliación mensual tiene diferencia cero en todo el período.
 
 | Comprobación | Resultado |
 | --- | --- |
@@ -230,9 +249,9 @@ La fase entrega series mensuales regulares, con códigos y fechas definidos, reg
 | Disponibilidad temporal | Historias hasta cada origen y objetivos separados de las entradas. |
 | Continuidad | Datos preparados para implementar la referencia anual, ETS y SARIMA. |
 
-El corte sigue siendo una fotografía del CNV a mayo de 2026. Las particiones históricas permiten una evaluación retrospectiva, pero no acreditan cuándo estuvo disponible cada registro en años anteriores. Mantendremos ese límite al interpretar los modelos.
+Las ventanas separan la historia disponible en cada origen de los meses que se pronostican. El corte de mayo de 2026 determina la información de esta versión y permite reproducir el diseño temporal utilizado en las fases de modelado y evaluación.
 
-Con estos conjuntos podemos continuar con el modelado: ajustar los candidatos, compararlos en 2024 y fijar las configuraciones antes de evaluar 2025.
+La fase 4 utiliza estas historias para comparar los candidatos con 2024. La fase 5 toma los objetivos separados para medir el error de 2025 y del contraste parcial de 2026.
 
 ## Referencias
 
@@ -242,4 +261,4 @@ Con estos conjuntos podemos continuar con el modelado: ajustar los candidatos, c
 
 [3] Hyndman, R. J., y Athanasopoulos, G. Forecasting: Principles and Practice, 3.ª ed. Capítulo 5, evaluación temporal de pronósticos. https://otexts.com/fpp3/toolbox.html
 
-Preparación: 30 de noviembre de 2026. Fuente: CNV con corte al 31 de mayo de 2026.
+Preparación original: 30 de noviembre de 2026. Revisión y segunda preparación completa: 7 de diciembre de 2026. Fuente: corte CNV al 31 de mayo de 2026.

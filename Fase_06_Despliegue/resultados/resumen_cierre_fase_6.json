@@ -2,9 +2,9 @@
   "correcto": true,
   "fecha": "2026-11-30",
   "controles_modelos": 90,
-  "controles_interfaz": 11,
+  "controles_interfaz": 12,
   "combinaciones_interfaz": 78,
-  "controles_documentos": 25,
+  "controles_documentos": 97,
   "modelos": 26,
   "pronosticos": 156,
   "documentos": [
@@ -15,22 +15,29 @@
       "tablas": 9
     },
     {
-      "documento": "Manual_Uso_y_Actualizacion_MINSA",
-      "paginas_pdf": 7,
-      "paginas_planificadas": 7,
-      "tablas": 4
-    },
-    {
       "documento": "Informe_Final_Proyecto_MINSA",
       "paginas_pdf": 9,
       "paginas_planificadas": 9,
       "tablas": 7
+    },
+    {
+      "documento": "Manual_Uso_y_Actualizacion_MINSA",
+      "paginas_pdf": 7,
+      "paginas_planificadas": 7,
+      "tablas": 4
     }
   ],
   "diapositivas": 10,
   "origen": "2026-05",
   "horizonte": "2026-06 a 2026-11",
-  "alcance": "Entrega académica local, sin publicación institucional",
+  "alcance": "Aplicación local de consulta y planificación materno-neonatal",
   "sin_objetivos_futuros": true,
-  "limite_pptx": "Paquete XML y correspondencia de textos comprobados; sin reapertura automatizada en PowerPoint."
+  "limite_pptx": "Paquete XML y correspondencia de textos comprobados; sin reapertura automatizada en PowerPoint.",
+  "verificacion_original": {
+    "fecha": "2026-11-30",
+    "controles_modelos": 90,
+    "controles_interfaz": 11,
+    "controles_documentos": 25
+  },
+  "fecha_revision": "2026-12-07"
 }
