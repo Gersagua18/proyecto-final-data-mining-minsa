@@ -1,23 +1,23 @@
-﻿variable,tipo_oficial,tipo_analitico,definicion,dominio,distintos,sin_informacion,porcentaje_sin_informacion
-FecNac_Año,VARCHAR(4),Entero; año,Año del nacimiento.,2015–2026; tiempo,12,0,0.0
-FecNac_Mes,VARCHAR(2),Entero; mes,Mes del nacimiento.,1–12; tiempo,12,0,0.0
-PESO_NACIDO,INT(4),Entero; gramos,Peso al nacer; descriptivo.,-1 sin información; no filtrar conteos,5166,1338,0.026416245398627657
-TALLA_NACIDO,"INT(4), definición admite un decimal",Decimal; cm,Talla al nacer; preservar decimales.,-1 sin información; no filtrar conteos,431,4811,0.09498397355216567
-DUR_EMB_PARTO,INT(2),Entero; semanas,Duración del embarazo.,Observado 3–99; alerta descriptiva,26,0,0.0
-Condicion_Parto,VARCHAR(50),Categoría nominal,Modalidad de atención del parto.,"Eutócico, instrumentado, cesárea, IGNORADO",4,16060,0.3170739171165622
-sexo_nacido,VARCHAR(20),Categoría nominal,Sexo registrado del nacido vivo.,"Masculino, femenino, IGNORADO observado",3,193,0.0038104150687108657
-Tipo_Parto,VARCHAR(20),Categoría ordinal,Cantidad de nacidos del parto; no confundir con cesárea.,"Único, doble, triple, más de tres, IGNORADO",5,8809,0.17391682041592754
-Edad_Madre,INT(2),Entero; años,Edad al nacimiento; 0 como alerta.,Observado 0–61; no filtrar conteos,61,0,0.0
-Estado_Civil,VARCHAR(20),Categoría nominal,Estado civil de la madre.,"Casada, conviviente, divorciada, separada, soltera, viuda, IGNORADO",7,209114,4.128555112323337
-Nivel_Intrucción_Madre,VARCHAR(50),Categoría ordinal,Nivel educativo; preservar nombre original.,11 categorías; incluye IGNORADO,11,2776,0.05480679912301224
-DESC_OCUPACION,VARCHAR(80),Texto nominal,Ocupación declarada; puede contener punto y coma.,Texto libre; IGNORADO sin información; puede contener punto y coma.,2895,3,5.922924977270776e-05
-Num_embar_madre,VARCHAR(5),Categoría ordinal,Embarazos previos según diccionario.,"-1, 1, 2, 3, 4, >=5; no conteo continuo",6,51354,1.0138862976092113
-Hijos_vivo_madre,VARCHAR(5),Categoría ordinal,Hijos vivos previos según diccionario.,"-1, 1, 2, 3, 4, >=5",6,39060,0.771164832040655
-Hijos_fallec_madre,VARCHAR(5),Categoría ordinal,Hijos fallecidos; -1 no significa cero.,"-1, 1, 2, 3, 4, >=5",6,4912089,96.97978209559008
-nacmuer_abort_madre,VARCHAR(10),Categoría ordinal,Antecedentes combinados de abortos o nonatos.,"NINGUNO, IGNORADO, 1–10, 11 A MAS",13,430066,8.490828844249778
-Pais_Madre,VARCHAR(80),Texto nominal,País de origen; no representa domicilio.,127 valores; catálogo no contrastado,127,0,0.0
-IdUbigeoInei,VARCHAR(6),Código; texto,Ubigeo de domicilio materno; prefijo departamental.,Seis dígitos o -1; conservar ceros iniciales,1893,9181,0.1812612473877433
-Ipress,INT(6) en origen,Código; texto,Establecimiento donde se registró el certificado.,-1 sin información; no identifica necesariamente lugar de atención,2400,1,1.9743083257569252e-05
-Lugar_Nacido,VARCHAR(50),Categoría nominal,Tipo de lugar del nacimiento.,"Establecimiento, domicilio, otro, centro de trabajo, vía pública, IGNORADO",6,254,0.00501474314742259
-Atiende_Parto,VARCHAR(50),Categoría nominal,Persona o profesional que atendió el parto.,13 categorías; incluye IGNORADO,13,4706,0.0929109498101209
-Financiador_Parto,VARCHAR(50),Categoría nominal,Financiamiento declarado de la atención.,9 categorías; incluye IGNORADO,9,40771,0.8049452474943559
+﻿variable,tipo_oficial,tipo_analitico,definicion,dominio,papel,distintos,sin_informacion_cnv,porcentaje_sin_informacion_cnv,sin_informacion_10_19,porcentaje_sin_informacion_10_19
+FecNac_Año,VARCHAR(4),Entero; año,Año del nacimiento.,2015–2026; tiempo,tiempo,12,0,0.0,0,0.0
+FecNac_Mes,VARCHAR(2),Entero; mes,Mes del nacimiento.,1–12; tiempo,tiempo,12,0,0.0,0,0.0
+PESO_NACIDO,INT(4),Entero; gramos,Peso al nacer; descriptivo.,-1 sin información; no filtrar conteos,descriptivo; no predictor futuro disponible,5166,1338,0.026416245398627657,219,0.032812478930343156
+TALLA_NACIDO,"INT(4), definición admite un decimal",Decimal; cm,Talla al nacer; preservar decimales.,-1 sin información; no filtrar conteos,descriptivo; no predictor futuro disponible,431,4811,0.09498397355216567,716,0.10727732837500319
+DUR_EMB_PARTO,INT(2),Entero; semanas,Duración del embarazo.,Observado 3–99; alerta descriptiva,descriptivo; no predictor futuro disponible,26,0,0.0,0,0.0
+Condicion_Parto,VARCHAR(50),Categoría nominal,Modalidad de atención del parto.,"Eutócico, instrumentado, cesárea, IGNORADO",descriptivo; no predictor futuro disponible,4,16060,0.3170739171165622,2792,0.4183216491941465
+sexo_nacido,VARCHAR(20),Categoría nominal,Sexo registrado del nacido vivo.,"Masculino, femenino, IGNORADO observado",descriptivo; no predictor futuro disponible,3,193,0.0038104150687108657,32,0.004794517469273885
+Tipo_Parto,VARCHAR(20),Categoría ordinal,Cantidad de nacidos del parto; no confundir con cesárea.,"Único, doble, triple, más de tres, IGNORADO",descriptivo; no predictor futuro disponible,5,8809,0.17391682041592754,1361,0.20391682111505494
+Edad_Madre,INT(2),Entero; años,Edad materna cumplida al parto; define la población objetivo de 10–19 años (10–14 y 15–19); 0 como alerta.,Observado 0–61; en fase 3 delimita 10–14 y 15–19 años,poblacion_objetivo_y_desglose,61,0,0.0,0,0.0
+Estado_Civil,VARCHAR(20),Categoría nominal,Estado civil de la madre.,"Casada, conviviente, divorciada, separada, soltera, viuda, IGNORADO",descriptivo; no predictor futuro disponible,7,209114,4.128555112323337,208253,31.2022702040217
+Nivel_Intrucción_Madre,VARCHAR(50),Categoría ordinal,Nivel educativo; preservar nombre original.,11 categorías; incluye IGNORADO,descriptivo; no predictor futuro disponible,11,2776,0.05480679912301224,293,0.043899800578039015
+DESC_OCUPACION,VARCHAR(80),Texto nominal,Ocupación declarada; puede contener punto y coma.,Texto libre; IGNORADO sin información; puede contener punto y coma.,descriptivo; no predictor futuro disponible,2895,3,5.922924977270776e-05,1,0.00014982867091480891
+Num_embar_madre,VARCHAR(5),Categoría ordinal,Embarazos previos según diccionario.,"-1, 1, 2, 3, 4, >=5; no conteo continuo",descriptivo; no predictor futuro disponible,6,51354,1.0138862976092113,10358,1.5519253733355907
+Hijos_vivo_madre,VARCHAR(5),Categoría ordinal,Hijos vivos previos según diccionario.,"-1, 1, 2, 3, 4, >=5",descriptivo; no predictor futuro disponible,6,39060,0.771164832040655,7941,1.1897894757344976
+Hijos_fallec_madre,VARCHAR(5),Categoría ordinal,Hijos fallecidos; -1 no significa cero.,"-1, 1, 2, 3, 4, >=5",descriptivo; no predictor futuro disponible,6,4912089,96.97978209559008,660560,98.97082685948618
+nacmuer_abort_madre,VARCHAR(10),Categoría ordinal,Antecedentes combinados de abortos o nonatos.,"NINGUNO, IGNORADO, 1–10, 11 A MAS",descriptivo; no predictor futuro disponible,13,430066,8.490828844249778,66575,9.974843766153404
+Pais_Madre,VARCHAR(80),Texto nominal,País de origen; no representa domicilio.,127 valores; catálogo no contrastado,descriptivo; no predictor futuro disponible,127,0,0.0,0,0.0
+IdUbigeoInei,VARCHAR(6),Código; texto,Ubigeo de domicilio materno; prefijo departamental.,Seis dígitos o -1; conservar ceros iniciales,geografia,1893,9181,0.1812612473877433,1020,0.1528252443331051
+Ipress,INT(6) en origen,Código; texto,Establecimiento donde se registró el certificado.,-1 sin información; no identifica necesariamente lugar de atención,descriptivo; no predictor futuro disponible,2400,1,1.9743083257569252e-05,0,0.0
+Lugar_Nacido,VARCHAR(50),Categoría nominal,Tipo de lugar del nacimiento.,"Establecimiento, domicilio, otro, centro de trabajo, vía pública, IGNORADO",descriptivo; no predictor futuro disponible,6,254,0.00501474314742259,53,0.007940919558484872
+Atiende_Parto,VARCHAR(50),Categoría nominal,Persona o profesional que atendió el parto.,13 categorías; incluye IGNORADO,descriptivo; no predictor futuro disponible,13,4706,0.0929109498101209,766,0.11476876192074363
+Financiador_Parto,VARCHAR(50),Categoría nominal,Financiamiento declarado de la atención.,9 categorías; incluye IGNORADO,descriptivo; no predictor futuro disponible,9,40771,0.8049452474943559,3816,0.5717462082109108

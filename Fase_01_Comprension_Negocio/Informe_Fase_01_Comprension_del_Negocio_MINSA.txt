@@ -1,155 +1,122 @@
-Fase 1. Comprensión del negocio
+# Fase 1. Comprensión del negocio
 
-Maternidad adolescente en el Perú. Evolución departamental y pronóstico de nacidos vivos de madres de 10 a 19 años para 2026
+PRONÓSTICO DEPARTAMENTAL DE NACIDOS VIVOS DE MADRES ADOLESCENTES DE 10 A 19 AÑOS EN EL PERÚ PARA 2026
 
-Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla · Data Mining · Universidad Nacional de Moquegua · 2026
+Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-1. Entender los objetivos del negocio
+Revisión: 09/12/2026. Cronograma conservado: 04/11–04/12/2026.
 
-1.1. Organización y decisión
+## 1. Descripción del negocio
 
-El Ministerio de Salud del Perú (MINSA) reúne en el Certificado de Nacido Vivo (CNV) información sobre los nacimientos registrados y el lugar de residencia de la madre. El proyecto toma como usuarios previstos a los equipos regionales de salud materna que revisan la programación de consejería y seguimiento posparto. En el mapa de procesos del MINSA, la gestión estratégica (PE01) y la gestión para la asignación de recursos en salud (PM02) ofrecen el contexto institucional para esta aplicación académica. [1, 2]
+El Ministerio de Salud del Perú (MINSA) orienta la atención materno-neonatal y registra los nacimientos en el Certificado de Nacido Vivo (CNV). Vinculamos el proyecto con PE01, Gestión Estratégica y Presupuestal, y PM02, Gestión para la Asignación de Recursos en Salud. Nuestro aporte brinda en mayo una proyección departamental para identificar dónde reforzar la atención y el seguimiento adolescente.
 
-Proponemos una revisión al cierre de mayo. Un equipo regional podría comparar los nacimientos previstos para los siete meses restantes con el volumen que tomó como referencia al programar sus actividades. Si la diferencia es importante frente al error histórico local, tendría un motivo para revisar esa programación con los establecimientos de su territorio. El CNV aporta una medida del volumen de nacimientos. Para decidir cuántas atenciones ofrecer harían falta también datos de cobertura del servicio y de las madres atendidas.
+## 2. Descripción del problema o necesidad del negocio
 
-1.2. Objetivo del negocio
+La maternidad en adolescentes de 10 a 19 años conlleva mayores riesgos obstétricos y neonatales, por lo que demanda control prenatal oportuno, atención segura del parto, consejería y seguimiento posparto en las redes regionales de salud pública. Aunque en el Perú los nacidos vivos registrados en este grupo etario disminuyeron de 47 265 en 2024 a 44 144 al cierre de 2025, dicho descenso nacional oculta comportamientos departamentales opuestos: mientras varias regiones redujeron sus registros, cinco departamentos aumentaron respecto del año previo, entre ellos Ucayali (de 2 605 a 2 831 nacimientos) y Loreto (de 4 590 a 4 659), incrementando su presión asistencial.
 
-Dar a cada equipo regional una estimación del volumen de nacimientos de madres adolescentes que aún cabe esperar en el año, para que pueda revisar oportunamente su programación de consejería y seguimiento posparto. El producto debe mostrar lo ya registrado, lo que falta por estimar y cuánto se ha equivocado el método en años anteriores.
+Tomar la reducción nacional como única referencia al revisar la programación anual lleva a subestimar personal, insumos y seguimiento precisamente en los territorios donde los partos adolescentes están creciendo o mantienen una proporción elevada. Al corte de mayo de 2026 solo se conocen los primeros cinco meses del año (18 809 nacimientos registrados) y los equipos regionales aún necesitan anticipar cuántos ocurrirán entre junio y diciembre para conocer cómo cerrará su departamento frente al volumen observado en 2025. Por ello analizamos las series mensuales del CNV desde enero de 2015 en los 24 departamentos y el Callao según el domicilio materno, conservando por separado los subgrupos de 10–14 y 15–19 años para examinarlos y presentarlos también de manera desagregada cuando la evaluación territorial lo requiera.
 
-2. Descripción del problema o necesidad del negocio
+Problema general: ¿Cuántos nacimientos de madres adolescentes de 10 a 19 años se esperan en cada departamento del Perú al cierre de 2026 y qué territorios prevén un aumento respecto de 2025 que amerite evaluar con mayor detalle las necesidades de atención materno-neonatal?
 
-En el Perú, los nacidos vivos registrados de madres de 10 a 19 años disminuyeron de 47 265 en 2024 a 44 144 en 2025. Sin embargo, en cinco departamentos el número aumentó. En Ucayali pasó de 2 605 a 2 831. Un equipo que hubiera tomado el descenso nacional como guía habría esperado menos nacimientos en un territorio donde se registraron más. [3]
+## 2.1. Objetivo general
 
-Al cierre de mayo, los equipos regionales conocen solo una parte de los nacimientos del año. Para revisar la programación de consejería y seguimiento posparto necesitan anticipar cuántos nacimientos de madres adolescentes cabe esperar en su territorio durante los meses restantes. ¿Con qué precisión se puede estimar, a partir de la historia mensual de cada departamento, cuántos se registrarán entre junio y diciembre y cuál será el total al cierre de 2026?
+Estimar cuántos nacimientos de madres adolescentes de 10 a 19 años se esperan en cada departamento del Perú al cierre de 2026 e identificar qué territorios prevén un aumento o concentración respecto de 2025, conservando el desglose de 10–14 y 15–19 años para apoyar la evaluación regional de las necesidades de atención materno-neonatal del MINSA.
 
-2.1. Definir el problema de minería de datos
+### 2.2. Objetivos específicos
 
-Es un problema de pronóstico de series temporales. La variable objetivo mensual es el número de nacidos vivos registrados de madres que tenían entre 10 y 19 años cumplidos al parto, agrupados por mes de nacimiento y departamento de domicilio materno. Un parto múltiple puede generar varios registros. El extracto permite contar nacidos vivos, pero carece de un identificador con el que se puedan contar madres distintas. El domicilio ubica a la población residente y puede diferir del departamento donde ocurrió el parto. [2]
-
-| Decisión de alcance | Aplicación |
+| Objetivo | Producto verificable |
 | --- | --- |
-| Población y territorio | 24 departamentos y el Callao. El domicilio desconocido se conserva por separado al conciliar el total nacional. |
-| Edad materna | Describir por separado 10–14 y 15–19 años. Para el pronóstico territorial se reúnen ambos grupos en una serie de 10–19 años. |
-| Historia y corte | El extracto cubre enero de 2015 a mayo de 2026. Se comparan años completos entre 2015 y 2025 y periodos equivalentes cuando interviene 2026. |
-| Producto por territorio | Sumar a los registros de enero–mayo una estimación de junio–diciembre para obtener el cierre anual. Conservar ambos componentes visibles. |
-| Pregunta de evaluación | Al simular el mismo corte en años ya cerrados, ¿se reduce el error frente a repetir los mismos siete meses del año anterior? |
+| Analizar la evolución territorial de los nacimientos adolescentes conservando los grupos de 10–14 y 15–19 años. | Diccionario y diagnóstico de calidad del CNV, reglas de limpieza, panel mensual de 137 meses con series separadas para 10–14, 15–19 y el total de 10–19 años. |
+| Proyectar el volumen restante de junio a diciembre en cada departamento validando los modelos en cortes previos. | Selección territorial entre ETS, SARIMA y REF_12 con los dos cortes previos de mayo y evaluación retrospectiva 2021–2025 (125 casos) con MAE y WAPE. |
+| Identificar los territorios con aumento previsto en 2026 frente a 2025 para orientar la revisión de necesidades. | Consulta departamental con observado enero–mayo, pronóstico junio–diciembre, variación esperada frente a 2025, desglose etario, caso regional y guía de actualización. |
 
-2.2. Objetivos específicos y productos verificables
+Para respaldar la identificación territorial validamos que el pronóstico mejore el WAPE conjunto de junio a diciembre en los 25 ámbitos frente a REF_12 (8,25 % frente a 12,38 % en el piloto 2021–2025). Durante el desarrollo y la presentación se mantienen disponibles los conteos separados de 10–14 y 15–19 años, así como el domicilio desconocido para conciliar el total nacional.
 
-| Objetivo | Producto que permite comprobarlo |
-| --- | --- |
-| Describir cómo cambian los nacimientos de madres adolescentes por edad y lugar de residencia. | Panel mensual y comparación de años completos por territorio para 10–14, 15–19 y el total de 10–19 años. |
-| Determinar qué estrategia anticipa mejor el volumen restante al cierre de mayo. | Comparación de ETS, SARIMA y REF_12 en los mismos territorios, cortes y horizontes. |
-| Comunicar cuánto se espera al cierre y con qué margen de error histórico debe interpretarse. | Ficha territorial con registros a mayo, pronóstico de los siete meses restantes, cierre estimado y error retrospectivo. |
+## 3. Metodología y técnicas de modelado
 
-3. Establecer criterios de éxito
+Organizamos el trabajo con CRISP-DM porque permite conectar la necesidad de planificación materno-neonatal con el estudio del CNV, la preparación del panel adolescente por grupos de edad, la construcción de modelos de pronóstico y la identificación de territorios con aumento previsto. Cada fase entrega un producto verificable para la siguiente y permite revisar decisiones cuando surge alguna dificultad. ETS y SARIMA son las técnicas estadísticas que comparamos dentro de este proceso.
 
-| Criterio | Cómo se verificará |
-| --- | --- |
-| Utilidad para la decisión | En un caso departamental, el lector debe poder identificar cuántos nacimientos se esperan después de mayo, compararlos con junio–diciembre del año anterior y reconocer si la diferencia es pequeña frente al error histórico local. |
-| Precisión frente a la referencia | El WAPE conjunto de los siete meses pendientes debe ser menor que el de REF_12 en los 125 casos de prueba. Se publicarán también el MAE y los resultados por territorio y año para identificar dónde la referencia funciona mejor. |
-| Integridad de los conteos | Cada mes debe conciliar la suma de 10–14 y 15–19 con 10–19, y la suma de los 25 territorios más el domicilio desconocido con el total nacional registrado. |
-| Uso de la información disponible | En cada corte de mayo se ajustan y seleccionan candidatos únicamente con información disponible hasta ese mes según el extracto. Los valores posteriores se reservan para medir el error. |
-| Entrega interpretable | Las 25 fichas o filas territoriales deben identificar la fecha de corte, el observado a mayo, lo previsto de junio a diciembre, el total anual estimado y el método elegido. |
+### 3.1. Justificación y funcionamiento de ETS
 
-3.1. Cómo se medirá el error
+ETS representa una serie temporal mediante componentes de nivel, tendencia, estacionalidad y error. Actualiza sus estados con suavizamiento exponencial, asignando mayor peso a las observaciones recientes. Lo elegimos porque ofrece una descripción interpretable de la evolución mensual de nacimientos adolescentes y permite proyectar los siete meses restantes del año. Comparamos seis configuraciones con período anual de doce meses; las formas multiplicativas exigen conteos positivos y la validación histórica define cuál se adapta mejor a cada departamento.
 
-Cada prueba representa un territorio y un año. Se compara el total pronosticado de junio a diciembre con el total efectivamente registrado en esos siete meses. El MAE promedia el tamaño absoluto de esas diferencias y se expresa en nacimientos. El WAPE divide la suma de las diferencias absolutas por la suma de los nacimientos observados de junio a diciembre y se expresa en porcentaje. Como enero–mayo ya se conoce, el error absoluto del cierre anual coincide con el error absoluto de los meses pendientes.
+### 3.2. Justificación y funcionamiento de SARIMA
 
-El piloto ya permite juzgar la viabilidad técnica. En los cortes de mayo de 2021 a 2025, la estrategia territorial obtuvo un WAPE de 8,25 % y un MAE de 98,70 nacimientos, frente a 12,38 % y 148,14 con REF_12. Son resultados conjuntos de 25 territorios durante cinco años. El error del pronóstico de 2026 quedará pendiente hasta disponer del cierre observado. La utilidad para un equipo regional se plantea como criterio de la entrega académica y aún requiere contraste con usuarios. [4]
+SARIMA relaciona el conteo mensual con sus valores pasados y errores anteriores, incorporando diferencias ordinarias o estacionales cuando la serie lo requiere. En la notación (p,d,q)(P,D,Q)12, los órdenes describen esas dependencias temporales y el ciclo anual de doce meses. Lo utilizamos para contrastar un enfoque autorregresivo y de medias móviles frente a los componentes de ETS, comparando ocho configuraciones ajustadas únicamente con la información disponible hasta cada corte de mayo.
 
-4. Planificar el proyecto
+### 3.3. Referencia y regla de comparación
 
-4.1. Metodología y selección de modelos
+La referencia anual REF_12 repite para junio–diciembre los conteos observados en esos mismos siete meses del año anterior. Para cada territorio y corte de mayo comparamos las seis configuraciones ETS, las ocho SARIMA y REF_12, eligiendo el candidato con menor suma de errores absolutos del total junio–diciembre en los dos ejercicios previos. Solo participan candidatos con ajuste válido en ambos cortes previos y en el origen actual; en caso de empate o fallo de ajuste aplicamos REF_12. Así, para evaluar 2021 seleccionamos con 2019 y 2020, y para emitir 2026 seleccionamos con 2024 y 2025 ajustando hasta mayo de 2026.
 
-Se aplicará CRISP-DM en seis fases. Primero se define la decisión y el dato que puede sustentarse con el CNV. Después se estudia la fuente, se preparan las series y se entrenan los modelos. La evaluación reproduce decisiones pasadas de mayo. El despliegue presenta el resultado en una consulta territorial que el equipo pueda actualizar con un nuevo corte. [5]
+## 4. Plan de aplicación del modelo CRISP-DM
 
-| Método | Por qué se incluye y cómo se aplicará |
-| --- | --- |
-| REF_12 | Repite para cada mes pendiente el conteo de ese mismo mes del año anterior. Es una regla fácil de aplicar y el punto de comparación que los demás candidatos deben superar. |
-| ETS | El suavizamiento exponencial actualiza el nivel de la serie y, según la configuración, incorpora tendencia y estacionalidad. Se comparan seis configuraciones sobre los conteos mensuales. |
-| SARIMA | Utiliza la relación entre meses previos y errores anteriores. Sus términos estacionales permiten recoger relaciones que se repiten cada doce meses. Se comparan ocho configuraciones. |
+El plan organiza las seis fases de CRISP-DM alrededor de nuestro problema general: estimar cuántos nacimientos de madres adolescentes cerrarán 2026 en cada departamento e identificar qué territorios prevén aumentos frente a 2025 que requieran evaluar con mayor detalle las necesidades de atención materno-neonatal.
 
-La selección se hace por territorio. Para cada mayo se elige el candidato con la menor suma de errores absolutos del total junio–diciembre en los dos ejercicios anteriores. Solo se consideran ajustes válidos en ambos ejercicios y en el origen actual. REF_12 tiene prioridad en caso de empate. Por ejemplo, para probar 2021 se selecciona con los ejercicios de 2019 y 2020. Para emitir 2026 se selecciona con 2024 y 2025 y se ajusta hasta mayo de 2026. [4]
+La tabla resume el trabajo y los productos de cada fase. Conservamos las fechas previstas del cronograma original.
 
-4.2. Equipo y calendario académico
+| Fase y período previsto de 2026 | Trabajo del proyecto | Responsables | Producto |
+| --- | --- | --- | --- |
+| 4.1. Comprensión del negocio — 04–06/11 | Delimitar la decisión regional en mayo, la población de 10–19 años, la unidad departamento-mes y los criterios vinculados con PE01 y PM02. | Gersael coordina; Mayerling delimita el análisis. Ambos revisamos. | Problema y objetivos delimitados, criterios de éxito y plan de trabajo. |
+| 4.2. Comprensión de los datos — 09–11/11 | Verificar la procedencia y el corte del CNV; describir edad, fechas y domicilio; explorar 10–14 y 15–19 por territorio y diagnosticar calidad. | Mayerling analiza; Gersael comprueba la lectura y el corte. | Diccionario, descripción, exploración por grupo etario y reporte de calidad. |
+| 4.3. Preparación de los datos — 12–18/11 | Filtrar madres de 10 a 19 años, normalizar fechas y códigos territoriales, construir el panel mensual, conciliar totales y preparar cortes de mayo. | Gersael programa; Mayerling revisa las reglas y la conciliación. | Panel mensual por edad, reporte de limpieza y cortes históricos sin fuga. |
+| 4.4. Modelado — 19–25/11 | Implementar REF_12, ajustar seis configuraciones ETS y ocho SARIMA, comparar errores en los dos cortes previos y fijar la selección territorial. | Gersael programa; Mayerling compara. Ambos seleccionamos. | Modelos ajustados, registro de parámetros y selección reproducible. |
+| 4.5. Evaluación — 26–30/11 | Evaluar los cinco cierres de 2021 a 2025 (125 casos), medir MAE y WAPE de junio–diciembre, examinar límites territoriales y revisar criterios. | Mayerling interpreta; Gersael verifica la ejecución. Ambos concluimos. | Métricas retrospectivas 2021–2025, análisis territorial y límites de uso. |
+| 4.6. Despliegue — 01–04/12 | Emitir el pronóstico de cierre de 2026 desde mayo, preparar la consulta territorial, desarrollar un caso departamental, guía y sustentación. | Gersael implementa; Mayerling interpreta y redacta la guía. Ambos entregamos. | Consulta territorial 2026, guía de actualización, informe final y sustentación. |
 
-Gersael Rojas Quijano asume la gestión del proyecto, la programación y la reproducción de resultados. Mayerling Dayana Pancca Ccalla es responsable del análisis, los controles de calidad y la interpretación territorial. Ambos revisan los hitos y preparan la sustentación. El cronograma conserva el periodo académico del 4 de noviembre al 4 de diciembre de 2026. Las fechas corresponden a la planificación.
+El diseño temporal abarca años completos de 2015 a 2025 y el corte a mayo de 2026. En cada mayo de prueba (2021–2025) seleccionamos la configuración por territorio con los dos cortes previos y medimos el error sobre junio–diciembre observados. Para 2026 combinamos los 18 809 registros de enero–mayo con el pronóstico de junio–diciembre para estimar el cierre anual por territorio.
 
-| Fase | Fechas de 2026 | Trabajo y producto de cierre |
+## 4.7. Organización y roles
+
+Gersael se encarga de la gestión y la programación; Mayerling, del análisis de datos. Ambos participan en la interpretación territorial de resultados y en la preparación de las conclusiones y la entrega final.
+
+| Integrante | Rol | Responsabilidades |
 | --- | --- | --- |
-| 1. Comprensión del negocio | 04–06 nov. | Acordar la decisión prevista, la población, los criterios y el plan. Entregar el informe y el cronograma. |
-| 2. Comprensión de los datos | 09–11 nov. | Examinar edad, fechas y domicilio, comparar territorios y años y documentar cobertura y calidad del CNV. |
-| 3. Preparación de los datos | 12–18 nov. | Filtrar edades, normalizar domicilio y fechas y conciliar el panel mensual. Preparar los cortes históricos de mayo. |
-| 4. Modelado | 19–25 nov. | Ajustar las configuraciones, compararlas con REF_12 y guardar la selección por territorio y corte. |
-| 5. Evaluación | 26–30 nov. | Medir el error para 2021–2025, examinar diferencias territoriales y contrastar los criterios de éxito. |
-| 6. Despliegue | 01–04 dic. | Entregar la consulta territorial de 2026, un ejemplo de lectura, la guía de actualización y la sustentación. |
+| Gersael Rojas Quijano | Gestor del proyecto | Coordinar alcance, objetivos, calendario, riesgos y entregas; mantener la coherencia entre el informe y Project. |
+| Gersael Rojas Quijano | Programador de datos y modelos | Implementar filtrado de 10–19 años, panel mensual, cortes de mayo, REF_12, ETS, SARIMA y consulta territorial; comprobar reproducción. |
+| Mayerling Dayana Pancca Ccalla | Analista de datos | Elaborar diccionario, exploración de 10–14 y 15–19 años y control de calidad; comparar errores territoriales, interpretar un caso y redactar la guía. |
+| Ambos integrantes | Revisión conjunta | Acordar criterios y regla de selección; verificar conciliación de conteos, conclusiones, informe final y sustentación. |
 
-4.3. Riesgos y respuesta prevista
+### Criterios de aceptación del proyecto
 
-| Riesgo | Respuesta del proyecto |
+| Dimensión | Criterio que utilizaremos |
 | --- | --- |
-| Confundir un año parcial con una caída de los nacimientos. | Comparar meses equivalentes y mostrar por separado lo observado y lo previsto. |
-| Ocultar diferencias regionales detrás del resultado nacional. | Mostrar conteos y errores por territorio. Mantener visible el grupo con domicilio desconocido. |
-| Interpretar un nacido vivo como una madre distinta o una atención realizada. | Explicitar la unidad de conteo en cada salida y presentar la consejería y el seguimiento como usos previstos. |
-| Sobreinterpretar cambios pequeños o meses con registros tardíos. | Comparar el cambio con errores históricos y documentar el corte. El ejercicio retrospectivo usa un solo extracto y puede incluir registros incorporados después de los cortes históricos simulados. |
+| Comprensión y preparación | Completaremos el diccionario y el diagnóstico de calidad del CNV. Conciliaremos cada mes para que 10–14 más 15–19 iguale 10–19 y los 25 territorios más domicilio desconocido igualen el total nacional. |
+| Precisión | Comprobaremos que el WAPE conjunto de junio–diciembre sea menor que el de REF_12 en los 125 casos de prueba (2021–2025). Publicaremos también el MAE y el detalle por territorio y año. |
+| Uso temporal e interpretación | Ajustaremos y seleccionaremos modelos en cada corte de mayo únicamente con datos hasta ese mes, aclarando que la unidad es nacido vivo registrado por domicilio materno y no madres únicas. |
+| Entrega | Presentaremos por territorio la fecha de corte, el observado enero–mayo, el pronóstico junio–diciembre, el cierre anual estimado, el método elegido, un caso departamental y la guía de actualización. |
 
-4.4. Cierre de la fase y continuidad
+## 4.8. Cronograma (continuación)
 
-La fase entrega una pregunta verificable, un criterio de comparación y un plan con responsables. En la fase 2 se documentarán las variables del CNV, el volumen por grupo de edad y los cambios por territorio que sustentan el planteamiento. El anexo permite seguir las dependencias hasta la entrega final.
+Organizamos el proyecto en 30 actividades y seis hitos, del 4 de noviembre al 4 de diciembre de 2026. Trabajaremos de lunes a viernes durante 23 días laborables. G corresponde a Gersael, M a Mayerling y G/M a las actividades compartidas.
 
-Fuentes
+El plan contempla tareas en paralelo. Gersael distribuye su dedicación entre los ajustes ETS y SARIMA; Mayerling, entre la medición de errores y el examen territorial. Los hitos reúnen los productos de cada fase antes de continuar.
 
-[1] Ministerio de Salud del Perú. Mapa de Procesos Institucional, pp. 11, 12 y 15. Documento institucional (../Datos/Documentacion/Mapa_Procesos_MINSA.pdf)
+### Detalle de actividades: fases 1, 2 y 3
 
-[2] Ministerio de Salud del Perú. Registros del Certificado de Nacido Vivo, extracto con corte al 31 de mayo de 2026. Procedencia del archivo (../Datos/Originales/README.md) · Diccionario del CNV (../Datos/Documentacion/Diccionario_oficial_CNV.pdf)
-
-[3] Elaboración propia a partir del CNV. Suma de los doce meses por domicilio materno y grupo de edad en 2024 y 2025. Panel mensual por edad y departamento (../Piloto_10_19/panel_mensual_por_edad.csv)
-
-[4] Piloto del proyecto. Configuraciones y selección (../Piloto_10_19/comparar_configuraciones.py) · Métricas de prueba (../Piloto_10_19/metricas_ets_sarima.csv) · Resultados territoriales (../Piloto_10_19/comparacion_ets_sarima.csv)
-
-[5] Rojas Paucar, W. Metodología CRISP-DM. Material del curso Data Mining, Universidad Nacional de Moquegua. Material del curso (../Datos/Documentacion/Metodologia_CRISP_DM.pdf)
-
-Anexo A. Cronograma de actividades
-
-El cronograma de Microsoft Project contiene 30 actividades y seis hitos. La columna EDT identifica cada elemento de la estructura de desglose del trabajo. G corresponde a Gersael y M a Mayerling. Las predecesoras indican qué trabajo debe terminar antes de que comience la actividad.
-
-Microsoft Project (cronograma/Cronograma_final.mpp) · Gantt en PDF (cronograma/Gantt_Planificacion_Servicios_MINSA.pdf) · Cronograma XML (cronograma/Gantt_Planificacion_Servicios_MINSA.xml)
-
-1. Comprensión del negocio
-
-| EDT | Actividad o hito | Fechas | Equipo | Predecesoras |
+| EDT | Actividad | Inicio–fin | Resp. | Predecesoras |
 | --- | --- | --- | --- | --- |
 | 1.1 | Entender los objetivos del negocio | 04/11 | G | — |
 | 1.2 | Definir el problema de minería de datos | 05/11 | G | 1.1 |
 | 1.3 | Establecer criterios de éxito | 05/11 | M | 1.1 |
 | 1.4 | Planificar el proyecto | 06/11 | G/M | 1.2, 1.3 |
-| 1.5 | H1. Alcance, criterios y calendario definidos | 06/11 | G/M | 1.4 |
-
-2. Comprensión de los datos
-
-| EDT | Actividad o hito | Fechas | Equipo | Predecesoras |
-| --- | --- | --- | --- | --- |
+| 1.5 / H1 | H1. Alcance, criterios y calendario definidos | 06/11 | Hito | 1.4 |
 | 2.1 | Verificar la procedencia y el corte del CNV | 09/11 | G | 1.5 |
 | 2.2 | Describir edad, fecha y domicilio materno | 09/11 | M | 1.5 |
 | 2.3 | Explorar los grupos 10–14 y 15–19 por territorio | 10/11 | M | 2.1, 2.2 |
 | 2.4 | Revisar fechas, edades y ubigeos | 11/11 | G/M | 2.2, 2.3 |
-| 2.5 | H2. Fuente, cobertura y calidad descritas | 11/11 | G/M | 2.4 |
-
-3. Preparación de los datos
-
-| EDT | Actividad o hito | Fechas | Equipo | Predecesoras |
-| --- | --- | --- | --- | --- |
+| 2.5 / H2 | H2. Fuente, cobertura y calidad descritas | 11/11 | Hito | 2.4 |
 | 3.1 | Seleccionar nacimientos de madres de 10 a 19 | 12/11 | G/M | 2.5 |
 | 3.2 | Normalizar fechas y códigos territoriales | 13/11 | G | 3.1 |
 | 3.3 | Agregar nacimientos por mes y grupo de edad | 16/11 | G | 3.2 |
 | 3.4 | Conciliar territorios, grupos y total nacional | 17/11 | G/M | 3.3 |
 | 3.5 | Preparar cortes de mayo sin datos futuros | 18/11 | G/M | 3.4 |
-| 3.6 | H3. Panel y cortes verificados | 18/11 | G/M | 3.5 |
+| 3.6 / H3 | H3. Panel y cortes verificados | 18/11 | Hito | 3.5 |
 
-4. Modelado
+## 4.8. Cronograma (continuación)
 
-| EDT | Actividad o hito | Fechas | Equipo | Predecesoras |
+### Detalle de actividades: fases 4, 5 y 6
+
+| EDT | Actividad | Inicio–fin | Resp. | Predecesoras |
 | --- | --- | --- | --- | --- |
 | 4.1 | Implementar la referencia estacional REF_12 | 19/11 | G | 3.6 |
 | 4.2 | Ajustar seis configuraciones ETS | 20/11–23/11 | G | 4.1 |
@@ -157,22 +124,12 @@ Microsoft Project (cronograma/Cronograma_final.mpp) · Gantt en PDF (cronograma/
 | 4.4 | Comparar errores en los dos cortes anteriores | 24/11 | M | 4.2, 4.3 |
 | 4.5 | Seleccionar configuración por territorio | 25/11 | G/M | 4.4 |
 | 4.6 | Registrar parámetros y descartes | 24/11 | G | 4.2, 4.3 |
-| 4.7 | H4. Selección temporal reproducible | 25/11 | G/M | 4.5, 4.6 |
-
-5. Evaluación
-
-| EDT | Actividad o hito | Fechas | Equipo | Predecesoras |
-| --- | --- | --- | --- | --- |
+| 4.7 / H4 | H4. Selección temporal reproducible | 25/11 | Hito | 4.5, 4.6 |
 | 5.1 | Evaluar cinco cierres de 2021 a 2025 | 26/11 | G/M | 4.7 |
 | 5.2 | Medir errores en nacimientos y porcentajes | 27/11 | M | 5.1 |
 | 5.3 | Examinar cambios y límites por territorio | 27/11 | M | 5.1 |
 | 5.4 | Revisar criterios y utilidad para la decisión | 30/11 | G/M | 5.2, 5.3 |
-| 5.5 | H5. Evaluación y alcance revisados | 30/11 | G/M | 5.4 |
-
-6. Despliegue académico
-
-| EDT | Actividad o hito | Fechas | Equipo | Predecesoras |
-| --- | --- | --- | --- | --- |
+| 5.5 / H5 | H5. Evaluación y alcance revisados | 30/11 | Hito | 5.4 |
 | 6.1 | Emitir el pronóstico de cierre de 2026 | 01/12 | G | 5.5 |
 | 6.2 | Preparar la consulta territorial | 02/12 | G | 6.1 |
 | 6.3 | Interpretar un caso departamental | 03/12 | M | 6.2 |
@@ -180,4 +137,20 @@ Microsoft Project (cronograma/Cronograma_final.mpp) · Gantt en PDF (cronograma/
 | 6.5 | Verificar cifras y reproducción de la entrega | 03/12 | G | 6.2, 6.4 |
 | 6.6 | Integrar el informe de las seis fases | 04/12 | G/M | 6.3, 6.5 |
 | 6.7 | Preparar la sustentación del proyecto | 04/12 | G/M | 6.3, 6.5 |
-| 6.8 | H6. Entrega académica y sustentación | 04/12 | G/M | 6.6, 6.7 |
+| 6.8 / H6 | H6. Entrega académica y sustentación | 04/12 | Hito | 6.6, 6.7 |
+
+Las predecesoras indican qué actividades deben terminar antes de comenzar la siguiente. Los hitos marcan el cierre de cada fase. Si encontramos un problema de calidad o un resultado que requiera cambios, revisaremos la fase correspondiente y ajustaremos el plan.
+
+## 4.9. Cierre de la fase 1 y continuidad
+
+Definimos una pregunta de pronóstico sobre maternidad adolescente, objetivos verificables y un plan que conecta la preparación de los conteos de 10 a 19 años con la evaluación retrospectiva en cortes de mayo y la consulta territorial de 2026. Los roles y criterios se mantienen durante las seis fases.
+
+La comprensión de los datos desarrollará este planteamiento mediante la verificación de la fuente CNV, el diccionario de variables, la exploración de los grupos de 10–14 y 15–19 años por departamento y el diagnóstico de calidad.
+
+## Anexo A. Diagrama de Gantt
+
+Presentamos el resumen por fases y el detalle de las actividades, con sus fechas, dependencias e hitos.
+
+[Cronograma XML para Microsoft Project](cronograma/Gantt_Planificacion_Servicios_MINSA.xml)
+
+[Gantt en PDF](cronograma/Gantt_Planificacion_Servicios_MINSA.pdf)

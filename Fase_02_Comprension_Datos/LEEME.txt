@@ -1,27 +1,27 @@
-FASE 2 — COMPRENSIÓN DE LOS DATOS
+FASE 2 — COMPRENSIÓN DE LOS DATOS (MATERNIDAD ADOLESCENTE 10–19 AÑOS)
 
-El informe reúne recolección inicial, descripción y volumen, diccionario de 22
-variables, exploración gráfica y verificación de calidad. Cada método incluye
-su justificación y las fórmulas empleadas.
+El informe reúne las cuatro tareas CRISP-DM de la fase: recolección de los datos
+iniciales, descripción y volumen (fuente completa y población objetivo de 10–19
+años con desglose en 10–14 y 15–19), exploración temporal, estacional y
+territorial, y verificación de la calidad de los datos.
 
-Informe_Fase_02_Comprension_Datos_MINSA.pdf: versión para lectura.
-Informe_Fase_02_Comprension_Datos_MINSA.docx: versión editable.
-Las versiones MD y TXT conservan el contenido para continuar el proyecto.
+Informe_Fase_02_Comprension_Datos_MINSA.pdf: versión final para lectura.
+Informe_Fase_02_Comprension_Datos_MINSA.docx: versión editable en Word.
+Informe_Fase_02_Comprension_Datos_MINSA.md / .txt: versiones sincronizadas para
+consulta y continuidad del proyecto.
 
-tablas/: frecuencias, calidad, volumen por período, diccionario, cobertura y
-estadísticas descriptivas.
-graficos/: las cinco figuras del informe.
-perfil_datos.json: resultados completos del perfilado.
-programacion/: programas del análisis y los gráficos.
+tablas/: frecuencias, calidad en el CNV y en 10–19 años, volumen anual y mensual
+por subgrupo adolescente, diccionario de 22 variables, cobertura y brechas
+territoriales, tramos de edad materna, incidencias estructurales y estadísticos IQR.
+graficos/: las cinco figuras exploratorias y de calidad del informe.
+perfil_datos.json: resultados completos y verificaciones automáticas del perfilado.
+programacion/: programas reproducibles del análisis y los gráficos.
 
 Reproducción desde la carpeta principal del proyecto:
 python Fase_02_Comprension_Datos/programacion/analizar_datos.py --salida Repeticiones/Fase02_revision
 python Fase_02_Comprension_Datos/programacion/graficar_datos.py --fase Repeticiones/Fase02_revision
 
-La fuente se encuentra en Datos/Originales. El análisis no la sobrescribe ni
-exporta registros individuales limpios. Los valores sin información se omiten
-solo de los estadísticos correspondientes, sin retirar nacimientos del volumen.
-La limpieza aplicada y la conciliación antes/después se presentan en la fase 3.
-
-REVISIÓN INTEGRAL — 07/12/2026
-Se recorrió nuevamente la fuente completa y se confirmaron los conteos y las tablas. Una repetición utiliza --salida con una carpeta nueva; una salida existente se conserva.
+La fuente se encuentra en Datos/Originales/DATOS_ABIERTOS_CNV_31052026.CSV. El
+análisis no la modifica ni exporta registros individuales limpios; la selección,
+limpieza aplicada, conciliación del panel y cortes históricos de mayo corresponden
+a la fase 3.

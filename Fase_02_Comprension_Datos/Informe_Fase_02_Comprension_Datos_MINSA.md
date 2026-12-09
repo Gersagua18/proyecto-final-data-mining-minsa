@@ -1,258 +1,226 @@
 # Fase 2. Comprensión de los datos
 
-PLANIFICACIÓN DE SERVICIOS MATERNO-NEONATALES DEL MINSA MEDIANTE PRONÓSTICO DE NACIDOS VIVOS REGISTRADOS
+PRONÓSTICO DEPARTAMENTAL DE NACIDOS VIVOS DE MADRES ADOLESCENTES DE 10 A 19 AÑOS EN EL PERÚ PARA 2026
 
 Gersael Rojas Quijano y Mayerling Dayana Pancca Ccalla.
 
-Corte CNV: 31/05/2026. Revisión integral: 07/12/2026.
+Corte CNV: 31/05/2026. Revisión actualizada: 09/12/2026.
 
 ## 1. Recolección de los datos iniciales
 
-Antes de construir los modelos revisamos qué información contenía el CNV y cómo estaba registrada. Utilizamos el archivo con corte al 31 de mayo de 2026 y lo contrastamos con su diccionario oficial. Esta revisión nos permitió reconocer la estructura, el volumen y los problemas que debíamos atender durante la preparación. [1, 2]
+Para responder cuántos nacimientos de madres adolescentes de 10 a 19 años se esperan en cada departamento al cierre de 2026 y qué territorios prevén aumentos frente a 2025, examinamos primero la fuente primaria del Certificado de Nacido Vivo (CNV) con corte al 31 de mayo de 2026 y la contrastamos con su diccionario oficial antes de aplicar cualquier filtro o transformación.
 
 | Elemento | Descripción |
 | --- | --- |
-| Fuente principal | Registros de nacidos vivos del CNV, MINSA. |
-| Recurso utilizado | DATOS_ABIERTOS_CNV_31052026.CSV. |
-| Unidad de registro | Una fila de nacido vivo registrado; no equivale a un parto ni identifica por sí sola a una persona única. |
-| Unidad de interés | Conteo mensual por departamento de domicilio materno. |
-| Estructura | CSV con separador punto y coma, codificación UTF-8 y 22 campos. |
-| Documentación | Diccionario oficial del CNV y guía CRISP-DM del curso. |
+| Fuente principal | Registros administrativos del Certificado de Nacido Vivo (CNV), Ministerio de Salud del Perú (MINSA). |
+| Recurso utilizado | DATOS_ABIERTOS_CNV_31052026.CSV (corte al 31 de mayo de 2026; SHA-256 verificado). |
+| Unidad de registro | Una fila por nacido vivo registrado; un parto múltiple genera más de una fila y la base carece de identificador personal de la madre. |
+| Población y unidad de análisis | Nacidos vivos de madres de 10 a 19 años cumplidos al parto, agregados por mes y departamento de domicilio materno, conservando los subgrupos 10–14 y 15–19 años. |
+| Estructura física | Archivo CSV separado por punto y coma (;), codificación UTF-8, 22 variables y 857,24 MB. |
+| Documentación contrastada | Diccionario oficial de datos del CNV, ficha local de procedencia y guía metodológica CRISP-DM del curso. |
 
 ### Cómo realizamos la revisión
 
-Realizamos un perfilado completo de datos (data profiling): leímos las 5 065 065 filas, contamos valores y resumimos cada variable. La lectura secuencial con Python y contadores de frecuencias permitió analizar la fuente completa sin cargar toda la tabla individual en memoria.
+Ejecutamos un perfilado secuencial completo (data profiling) en Python sobre los 5 065 065 registros del archivo original, verificando su huella SHA-256 y acumulando simultáneamente las distribuciones de toda la base y las del subconjunto de madres de 10 a 19 años (desglosado en 10–14 y 15–19 años) sin cargar la tabla individual completa en memoria.
 
-| Tarea de la fase | Método que aplicamos | Resultado |
+| Tarea CRISP-DM | Método que aplicamos | Producto obtenido |
 | --- | --- | --- |
-| Recolectar | Inventario de la fuente, revisión del corte y comprobación de integridad mediante SHA-256. | Origen, versión y características de acceso. |
-| Describir | Perfilado de estructura, frecuencias y documentación semántica. | Descripción, volumen y diccionario de 22 variables. |
-| Explorar | Análisis exploratorio de datos (EDA), gráficos y estadística descriptiva. | Patrones temporales, distribución territorial y alertas. |
-| Verificar calidad | Perfilado basado en reglas explícitas de completitud, formato, estructura y cobertura. | Indicadores por variable y diagnóstico de incidencias. |
+| Recolectar los datos iniciales | Inventario de la fuente local, verificación del corte temporal y comprobación de huella criptográfica SHA-256. | Origen, integridad del archivo y condiciones de lectura documentadas. |
+| Describir los datos | Perfilado secuencial completo de estructura, volumen global y volumen adolescente (10–14, 15–19 y 10–19) junto con documentación semántica. | Tablas de volumen, evolución anual y diccionario de las 22 variables. |
+| Explorar los datos | Análisis exploratorio de datos (EDA) temporal, estacional y departamental mediante series mensuales, índices relativos y brechas regionales. | Cinco gráficos y diagnóstico de territorios con alta proporción o aumento reciente. |
+| Verificar la calidad de los datos | Perfilado por reglas explícitas de completitud, formato, estructura, tramos de edad y valores extremos con criterio de Tukey (1,5 IQR). | Indicadores de calidad en el CNV completo y en 10–19 años, sin alterar la fuente. |
 
-En esta fase describimos la fuente y diagnosticamos su calidad. Los gráficos utilizan resúmenes exploratorios; las reglas de limpieza y la construcción de las series para el modelo se desarrollan en la fase 3. [3]
+En esta segunda fase describimos la fuente original, exploramos sus patrones territoriales y diagnosticamos su calidad sin alterar el archivo CSV ni exportar todavía un conjunto limpio; las reglas de selección, normalización y construcción de los cortes históricos de mayo se ejecutan en la fase 3.
 
 ## 2. Descripción de los datos y determinación del volumen
 
-La fuente contiene información temporal del nacimiento, características del recién nacido y de la madre, antecedentes, domicilio y datos de atención. Identificamos 25 ámbitos territoriales: los 24 departamentos y Callao. El ubigeo corresponde al domicilio materno; la IPRESS identifica el establecimiento donde se registró el certificado. [2]
+El archivo reúne variables temporales del nacimiento, datos antropométricos del recién nacido, edad y características sociodemográficas de la madre, antecedentes obstétricos, domicilio habitual e información de atención del parto. Identificamos los 25 ámbitos territoriales del país (24 departamentos y el Callao) mediante el prefijo departamental del ubigeo de domicilio materno.
 
 | Medida | Resultado | Cómo la obtuvimos |
 | --- | --- | --- |
-| Registros | 5 065 065 | Contamos las filas de datos; excluimos únicamente la cabecera del conteo. |
-| Variables | 22 | Contrastamos la cabecera real con el diccionario por nombre de campo. |
-| Volumen físico | 857,24 MB | Dividimos los 857 244 174 bytes entre 1 000 000. |
-| Celdas lógicas | 111 431 430 | Multiplicamos registros por variables: N × 22. |
-| Cobertura temporal | 137 meses | De enero de 2015 a mayo de 2026. |
-| Domicilio identificado | 5 055 884 | Registros con seis dígitos y prefijo territorial reconocido. |
-| Domicilio desconocido | 9 181 | Registros con el código -1; se describen por separado. |
+| Registros totales del CNV | 5 065 065 | Recorrido secuencial completo excluyendo únicamente la fila de cabecera; 111 431 430 celdas lógicas (N × 22). |
+| Volumen físico y cobertura | 857,24 MB · 137 meses | 857 244 174 bytes verificados; serie mensual continua desde enero de 2015 hasta mayo de 2026. |
+| Población objetivo (10–19 años) | 667 429 (13,18 %) | Registros con Edad_Madre entre 10 y 19 años cumplidos al momento del parto. |
+| Subgrupo 10–14 años | 26 072 (0,51 % del CNV) | Adolescencia temprana; representa el 3,91 % de todos los nacimientos adolescentes del período. |
+| Subgrupo 15–19 años | 641 357 (12,66 % del CNV) | Adolescencia tardía; concentra el 96,09 % de los nacimientos adolescentes registrados. |
+| Domicilio identificado en 10–19 | 666 409 (99,85 %) | Ubigeo de seis dígitos con prefijo departamental válido (01 a 25) en los 24 departamentos y el Callao. |
+| Domicilio desconocido en 10–19 | 1 020 (0,15 %) | Registros adolescentes con código -1 en IdUbigeoInei (74 en 10–14 y 946 en 15–19); en todo el CNV son 9 181. |
 
-### Distribución anual
+### Distribución anual general y por subgrupo adolescente
 
-| Año | Registros | Meses observados | Variación anual (%) |
-| --- | --- | --- | --- |
-| 2015 | 417 414 | 12 | — |
-| 2016 | 459 738 | 12 | 10,14 |
-| 2017 | 480 488 | 12 | 4,51 |
-| 2018 | 494 035 | 12 | 2,82 |
-| 2019 | 485 271 | 12 | -1,77 |
-| 2020 | 461 754 | 12 | -4,85 |
-| 2021 | 462 658 | 12 | 0,20 |
-| 2022 | 466 046 | 12 | 0,73 |
-| 2023 | 410 495 | 12 | -11,92 |
-| 2024 | 390 092 | 12 | -4,97 |
-| 2025 | 376 837 | 12 | -3,40 |
-| 2026 | 160 237 | 5 | — |
+| Año | Meses | Total CNV | 10–14 años | 15–19 años | Total 10–19 | % sobre CNV | Var. 10–19 (%) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2015 | 12 | 417 414 | 1 910 | 62 641 | 64 551 | 15,46 | — |
+| 2016 | 12 | 459 738 | 2 058 | 65 652 | 67 710 | 14,73 | 4,89 |
+| 2017 | 12 | 480 488 | 2 446 | 67 285 | 69 731 | 14,51 | 2,98 |
+| 2018 | 12 | 494 035 | 2 563 | 65 347 | 67 910 | 13,75 | -2,61 |
+| 2019 | 12 | 485 271 | 2 483 | 61 209 | 63 692 | 13,13 | -6,21 |
+| 2020 | 12 | 461 754 | 2 091 | 55 665 | 57 756 | 12,51 | -9,32 |
+| 2021 | 12 | 462 658 | 2 492 | 54 607 | 57 099 | 12,34 | -1,14 |
+| 2022 | 12 | 466 046 | 2 820 | 55 781 | 58 601 | 12,57 | 2,63 |
+| 2023 | 12 | 410 495 | 2 452 | 47 709 | 50 161 | 12,22 | -14,40 |
+| 2024 | 12 | 390 092 | 2 063 | 45 202 | 47 265 | 12,12 | -5,77 |
+| 2025 | 12 | 376 837 | 1 908 | 42 236 | 44 144 | 11,71 | -6,60 |
+| 2026 | 5 | 160 237 | 786 | 18 023 | 18 809 | 11,74 | — |
 
-Calculamos la variación anual como 100 × (N del año actual − N del año anterior) / N del año anterior. La usamos para describir el cambio en el volumen registrado. En 2026 solo tenemos cinco meses, por lo que no comparamos su total con un año completo.
+La variación anual de la última columna mide el cambio porcentual de los nacimientos en madres de 10 a 19 años respecto del año inmediato anterior: 100 × (N del año actual − N del año anterior) / N del año anterior. En 2026 el corte cubre únicamente cinco meses (18 809 nacimientos adolescentes: 786 de 10–14 años y 18 023 de 15–19), por lo que no se compara directamente con años cerrados de doce meses.
 
-La suma anual coincide con los 5 065 065 registros. Esta comprobación corresponde al volumen inicial de la fuente; no representa una comparación entre datos originales y datos limpios.
+Entre 2017 y 2025 el volumen anual adolescente descendió de 69 731 a 44 144 nacimientos y su proporción sobre el total del CNV bajó de 15,46 % en 2015 a 11,71 % en 2025, aunque con un repunte intermedio en 2022 (58 601 registros, +2,63 %).
 
 ## 3. Diccionario de datos
 
-Elaboramos el diccionario mediante documentación semántica: cotejamos cada nombre de la cabecera con su definición oficial y registramos tipo, unidad y valores esperados. Lo hacemos para interpretar las variables de manera consistente. El orden de ocupación difiere entre la cabecera y la documentación, por lo que la correspondencia se establece por nombre, no solo por posición. [2]
+Construimos el diccionario mediante documentación semántica, cotejando cada uno de los 22 nombres de la cabecera real del CSV con el diccionario oficial del MINSA y precisando su tipo analítico y su función dentro del estudio de maternidad adolescente. El cotejo se realiza por nombre de columna porque la posición de ocupación difiere en el documento de referencia.
 
-| Variable | Tipo y unidad | Significado | Valores y observaciones |
+| Variable | Tipo y unidad | Significado | Valores, rol y observaciones |
 | --- | --- | --- | --- |
-| FecNac_Año | Origen: VARCHAR(4).<br>Análisis: año. | Año del nacimiento. | Año de cuatro dígitos; observado 2015–2026. |
-| FecNac_Mes | Origen: VARCHAR(2).<br>Análisis: mes. | Mes del nacimiento. | Dos dígitos: 01–12. |
-| PESO_NACIDO | Origen: INT(4).<br>Análisis: entero, g. | Peso al nacimiento, en gramos. | -1 sin información; valores numéricos observados. |
-| TALLA_NACIDO | Origen: INT(4).<br>Análisis: decimal, cm. | Talla al nacimiento, en centímetros. | -1 sin información; se observan decimales. |
-| DUR_EMB_PARTO | Origen: INT(2).<br>Análisis: entero, semanas. | Duración del embarazo al parto, en semanas. | Valor numérico; rango observado 3–99, sujeto a revisión. |
-| Condicion_Parto | Origen: VARCHAR(50).<br>Análisis: texto/categoría. | Condición o modalidad del parto. | Eutócico, instrumentado, cesárea e IGNORADO. |
-| sexo_nacido | Origen: VARCHAR(20).<br>Análisis: texto/categoría. | Sexo registrado del nacido vivo. | Masculino, femenino e IGNORADO observado. |
-| Tipo_Parto | Origen: VARCHAR(20).<br>Análisis: ordinal. | Cantidad de nacidos del parto. | Único, doble, triple, más de tres e IGNORADO. |
-| Edad_Madre | Origen: INT(2).<br>Análisis: entero, años. | Edad materna al nacimiento, en años. | Rango observado 0–61; cero requiere verificación. |
-| Estado_Civil | Origen: VARCHAR(20).<br>Análisis: texto/categoría. | Estado civil de la madre. | Casada, conviviente, divorciada, separada, soltera, viuda e IGNORADO. |
-| Nivel_Intrucción_Madre | Origen: VARCHAR(50).<br>Análisis: ordinal. | Nivel educativo materno. | Once categorías, desde ningún nivel hasta superior; incluye IGNORADO. |
+| FecNac_Año | Origen: VARCHAR(4).<br>Análisis: entero, año. | Año de ocurrencia del nacimiento. | Cuatro dígitos (2015–2026); 100 % completo. Define el eje temporal del panel. |
+| FecNac_Mes | Origen: VARCHAR(2).<br>Análisis: entero, mes. | Mes de ocurrencia del nacimiento. | Dos dígitos (01–12); 100 % completo. Permite construir los 137 cortes mensuales. |
+| PESO_NACIDO | Origen: INT(4).<br>Análisis: entero, g. | Peso del recién nacido en gramos. | -1 sin información; descriptivo neonatal (mediana 3 140 g en madres de 10–19 años). |
+| TALLA_NACIDO | Origen: INT(4).<br>Análisis: decimal, cm. | Talla del recién nacido en centímetros. | -1 sin información; el archivo registra un decimal pese a declararse entero en origen. |
+| DUR_EMB_PARTO | Origen: INT(2).<br>Análisis: entero, semanas. | Edad gestacional al parto en semanas. | Rango 3–99 en CNV (20–99 en 10–19 años); valores como 99 requieren cautela descriptiva. |
+| Condicion_Parto | Origen: VARCHAR(50).<br>Análisis: nominal. | Modalidad clínica de atención del parto. | Eutócico, instrumentado, cesárea e IGNORADO. |
+| sexo_nacido | Origen: VARCHAR(20).<br>Análisis: nominal. | Sexo registrado del nacido vivo. | Masculino, femenino e IGNORADO. |
+| Tipo_Parto | Origen: VARCHAR(20).<br>Análisis: ordinal. | Multiplicidad del parto (nacidos por parto). | Único, doble, triple, más de tres e IGNORADO; explica por qué filas superan madres. |
+| Edad_Madre | Origen: INT(2).<br>Análisis: entero, años. | Edad materna cumplida al nacimiento. | Rango 0–61 (100 % completo). Delimita la población objetivo 10–19 y el desglose 10–14 / 15–19. |
+| Estado_Civil | Origen: VARCHAR(20).<br>Análisis: nominal. | Estado civil declarado de la madre. | Seis categorías más IGNORADO; en 10–19 años presenta 31,20 % sin información. |
+| Nivel_Intrucción_Madre | Origen: VARCHAR(50).<br>Análisis: ordinal. | Nivel educativo alcanzado por la madre. | Once niveles desde sin instrucción hasta superior, más IGNORADO; se respeta el nombre original. |
 
-En TALLA_NACIDO, el diccionario declara INT, pero su definición admite un decimal. Por ello distinguimos el tipo de origen de la representación analítica necesaria para describir lo observado.
+En Edad_Madre verificamos que el 100 % de las filas contiene un número entero, lo que permite separar sin ambigüedad los grupos de 10–14 y 15–19 años. En TALLA_NACIDO el diccionario declara entero, pero los registros incluyen décimas de centímetro, por lo que conservamos su lectura decimal.
 
 ## 3. Diccionario de datos (continuación)
 
-| Variable | Tipo y unidad | Significado | Valores y observaciones |
+| Variable | Tipo y unidad | Significado | Valores, rol y observaciones |
 | --- | --- | --- | --- |
-| DESC_OCUPACION | Origen: VARCHAR(80).<br>Análisis: texto/categoría. | Ocupación declarada por la madre. | Texto libre; puede contener punto y coma. IGNORADO sin información. |
-| Num_embar_madre | Origen: VARCHAR(5).<br>Análisis: ordinal. | Número de embarazos previos según el diccionario. | -1 (ignorado), 1, 2, 3, 4 y >=5. |
-| Hijos_vivo_madre | Origen: VARCHAR(5).<br>Análisis: ordinal. | Número de hijos vivos de la madre. | -1 (ignorado), 1, 2, 3, 4 y >=5. |
-| Hijos_fallec_madre | Origen: VARCHAR(5).<br>Análisis: ordinal. | Número de hijos fallecidos de la madre. | -1 (ignorado), 1, 2, 3, 4 y >=5; -1 no equivale a cero. |
-| nacmuer_abort_madre | Origen: VARCHAR(10).<br>Análisis: ordinal. | Antecedentes de abortos o nonatos. | NINGUNO, IGNORADO, 1–10 y «11 a más». |
-| Pais_Madre | Origen: VARCHAR(80).<br>Análisis: texto/categoría. | País de origen de la madre. | Texto; 127 valores distintos tras interpretar espacios laterales. |
-| IdUbigeoInei | Origen: VARCHAR(6).<br>Análisis: código. | Código INEI del domicilio materno. | Seis dígitos o -1. Conservamos su interpretación como código. |
-| Ipress | Origen: INT(6).<br>Análisis: código. | Código del establecimiento que registró el certificado. | Código de hasta seis dígitos o -1. |
-| Lugar_Nacido | Origen: VARCHAR(50).<br>Análisis: texto/categoría. | Tipo de lugar del nacimiento. | Establecimiento, domicilio, centro de trabajo, vía pública, otro e IGNORADO. |
-| Atiende_Parto | Origen: VARCHAR(50).<br>Análisis: texto/categoría. | Personal o persona que atendió el parto. | Trece categorías; incluye personal sanitario, familiar, partera e IGNORADO. |
-| Financiador_Parto | Origen: VARCHAR(50).<br>Análisis: texto/categoría. | Financiamiento declarado de la atención. | Nueve categorías: SIS, EsSalud, particular, privados, sanidades e IGNORADO. |
+| DESC_OCUPACION | Origen: VARCHAR(80).<br>Análisis: texto nominal. | Ocupación declarada por la madre. | Texto libre; incluye punto y coma interno en 402 filas (10 dentro de madres de 10–19 años). |
+| Num_embar_madre | Origen: VARCHAR(5).<br>Análisis: ordinal. | Número de embarazos reportados. | -1 (ignorado), 1, 2, 3, 4 y categoría abierta >=5. |
+| Hijos_vivo_madre | Origen: VARCHAR(5).<br>Análisis: ordinal. | Número de hijos actualmente vivos. | -1 (ignorado), 1, 2, 3, 4 y >=5. |
+| Hijos_fallec_madre | Origen: VARCHAR(5).<br>Análisis: ordinal. | Antecedente de hijos nacidos vivos fallecidos. | -1 en 96,98 % del CNV (98,97 % en 10–19); -1 indica dato no informado, no equivale a cero. |
+| nacmuer_abort_madre | Origen: VARCHAR(10).<br>Análisis: ordinal. | Antecedente de nacidos muertos o abortos. | NINGUNO, IGNORADO, 1–10 y categoría abierta «11 a más». |
+| Pais_Madre | Origen: VARCHAR(80).<br>Análisis: texto nominal. | País de nacimiento u origen materno. | 127 países tras recortar espacios laterales presentes en casi toda la columna. |
+| IdUbigeoInei | Origen: VARCHAR(6).<br>Análisis: código. | Código INEI del domicilio habitual materno. | Seis dígitos (prefijo 01–25 define departamento/Callao) o -1; variable geográfica del modelo. |
+| Ipress | Origen: INT(6).<br>Análisis: código. | Establecimiento que registró el certificado. | Hasta seis dígitos o -1; ubica el registro administrativo, no el domicilio materno. |
+| Lugar_Nacido | Origen: VARCHAR(50).<br>Análisis: nominal. | Ámbito físico donde ocurrió el nacimiento. | Establecimiento de salud, domicilio, centro de trabajo, vía pública, otro e IGNORADO. |
+| Atiende_Parto | Origen: VARCHAR(50).<br>Análisis: nominal. | Profesional o persona que atendió el parto. | Trece categorías entre personal de salud, partera, familiar e IGNORADO. |
+| Financiador_Parto | Origen: VARCHAR(50).<br>Análisis: nominal. | Seguro o fuente de financiamiento del parto. | Nueve categorías: SIS, EsSalud, privado, particular, sanidades e IGNORADO. |
 
-Los valores agrupados como >=5 son categorías abiertas, no cantidades exactas. Tampoco podemos interpretar un -1 como ausencia del antecedente.
+Las categorías abiertas como >=5 o «11 a más» agrupan recuentos altos y no deben tratarse como números exactos; del mismo modo, el código -1 representa falta de información y nunca equivale a cero eventos.
 
-El domicilio materno organiza el análisis territorial de los nacimientos. La unicidad de personas se comprueba mediante identificadores individuales.
+La distinción entre IdUbigeoInei e Ipress es esencial para nuestro problema general: IdUbigeoInei ubica el departamento de residencia de la madre adolescente cuya demanda territorial queremos proyectar, mientras que Ipress identifica dónde se inscribió el certificado.
 
-## 4. Reporte de exploración gráfica
+## 4. Exploración de los datos
 
-### 4.1. Evolución de los registros mensuales
+### 4.1. Evolución mensual de los nacimientos en madres adolescentes
 
-Aplicamos análisis exploratorio de datos (EDA) para reconocer cambios de nivel y posibles patrones temporales antes del modelado. La descripción general considera el corte completo; para los patrones que orientarán los modelos utilizamos 2015–2023, nuestro entrenamiento inicial. Así mantenemos separada esta exploración de la selección de 2024 y la prueba de 2025.
+Aplicamos análisis exploratorio de datos (EDA) sobre los 137 meses disponibles para examinar la trayectoria conjunta de madres de 10 a 19 años y comparar por separado la adolescencia tardía (15–19) con la adolescencia temprana (10–14). La línea vertical punteada señala enero de 2021, donde se inician los cinco ejercicios cuyos cortes de mayo se evalúan retrospectivamente.
 
-![Figura 1. Conteos nacionales mensuales en el período de entrenamiento.](graficos/01_evolucion_mensual.png)
+![Figura 1. Serie mensual nacional de nacidos vivos de madres de 10–19 años y desglose en 15–19 y 10–14 años (2015–mayo 2026).](graficos/01_evolucion_mensual.png)
 
-Obtuvimos cada punto contando los registros con el mismo año y mes de nacimiento: y(t) = número de registros del mes t. Elegimos un gráfico de líneas porque permite seguir la secuencia temporal sin confundir meses separados.
+En el agregado de 10 a 19 años, el máximo mensual ocurrió en marzo de 2017 con 6 210 nacimientos (5 999 de 15–19 y 211 de 10–14) y el mínimo en diciembre de 2025 con 3 387 (3 253 de 15–19 y 134 de 10–14). La curva superior evidencia tres etapas claras: crecimiento entre 2015 y 2017, descenso gradual con caída pronunciada en el cierre de 2020 y recuperación parcial en 2021–2022 seguida de una nueva reducción agregada entre 2023 y 2025.
 
-En este período, el mínimo mensual corresponde a 2015-02 con 30 354 registros y el máximo a 2018-03 con 44 521. Entre 2015 y 2018 aumenta el volumen anual; posteriormente cambia su trayectoria y en 2023 desciende a 410 495 registros.
+El panel inferior confirma por qué conviene mantener visibles ambos subgrupos: mientras 15–19 años desciende de forma sostenida desde 2018, el grupo de 10–14 años alcanzó su pico histórico recién en 2022 (2 820 nacimientos anuales) antes de bajar a 1 908 en 2025. Estos cambios de nivel y pendiente descartan usar un promedio fijo y respaldan modelos que actualicen nivel y tendencia.
 
-El comportamiento nos indica que una sola media constante puede resultar insuficiente para describir toda la historia. Sin embargo, el gráfico no permite atribuir los cambios a causas demográficas ni separar los efectos de registro o cobertura. Esa diferencia importa porque nuestro objetivo son los nacidos vivos registrados en el CNV.
+### 4.2. Perfil mensual relativo de la maternidad adolescente
 
-## 4. Reporte de exploración gráfica (continuación)
+![Figura 2. Índice estacional mensual medio y rango intercuartílico en nacimientos de madres de 10 a 19 años.](graficos/02_perfil_mensual.png)
 
-### 4.2. Perfil mensual relativo
+Para evaluar si existe un patrón estacional dentro del año sin que el descenso secular de largo plazo distorsione la comparación, normalizamos cada mes respecto del promedio mensual de su propio año mediante I(a,m) = 100 × y(a,m) / (N(a) / 12), donde N(a) es el total anual de nacimientos de madres de 10 a 19 años en el año completo a. Calculamos el índice primero en el bloque previo a las pruebas (2015–2020, seis años) y lo contrastamos con los once años completos (2015–2025).
 
-![Figura 2. Índice mensual medio y rango entre cuartiles, nueve años de entrenamiento.](graficos/02_perfil_mensual.png)
+Ambos períodos muestran una forma anual muy consistente: los valores más altos se concentran en marzo (índice medio 104,50 en 2015–2020 y 104,71 en 2015–2025), mayo (103,00 y 104,13) y septiembre (104,57 y 104,10), mientras que los registros descienden sistemáticamente en febrero (94,68, influido por su menor número de días calendario) y en el bimestre noviembre–diciembre (94,64 y 94,20).
 
-Para comparar meses sin que los años de mayor volumen dominen el resultado, dividimos el conteo de cada mes entre el promedio mensual de su propio año. Aplicamos I(a,m) = 100 × y(a,m) / (N(a) / 12), donde N(a) es el total del año a. Después calculamos la media del índice para cada mes entre 2015 y 2023. Un índice de 100 equivale al promedio mensual de ese año.
+Para nuestro problema de pronóstico al corte de mayo, este patrón tiene una implicación directa: los siete meses pendientes (junio–diciembre) combinan un trimestre alto (julio–septiembre) y un trimestre bajo (octubre–diciembre), lo que justifica contrastar componentes estacionales de período 12 en ETS, SARIMA y la referencia estacional REF_12.
 
-La banda muestra los cuartiles 25 y 75 de los nueve índices correspondientes a cada mes; describe su variación entre años. Elegimos esta normalización descriptiva para comparar la posición relativa de los meses, sin convertirla en un pronóstico ni asumir que el patrón será constante.
+### 4.3. Brecha territorial, proporción adolescente y variación 2024–2025
 
-El índice medio más alto corresponde a marzo (106,21) y el más bajo a noviembre (94,57). Esto aporta una señal para examinar componentes anuales al ajustar ETS y SARIMA, pero no demuestra por sí solo una estacionalidad estable.
+![Figura 3. Proporción de nacimientos de madres de 10–19 años sobre el total departamental en 2025 y cambio absoluto frente a 2024.](graficos/03_distribucion_territorial.png)
 
-No ajustamos los conteos por el número de días del mes. Por ello, parte de la diferencia puede relacionarse con la duración del calendario. Además, las variaciones entre años hacen necesario validar el pronóstico fuera de su historia de ajuste.
+La exploración departamental sustenta empíricamente la problemática planteada en la fase 1. Mientras en 2025 los nacimientos de madres de 10 a 19 años representaron el 11,71 % del CNV a nivel nacional, en Loreto alcanzaron el 24,49 % (4 659 de 19 023 nacimientos) y en Ucayali el 23,73 % (2 831 de 11 931), seguidos de Amazonas (18,92 %), San Martín (17,77 %), Cajamarca (15,35 %) y Tumbes (15,34 %). En contraste, Tacna (4,88 %), Arequipa (5,51 %), Moquegua (5,75 %) y Lima (6,68 %, aunque primera en volumen absoluto con 6 695 casos) registran proporciones inferiores a siete por ciento.
 
-## 4. Reporte de exploración gráfica (continuación)
-
-### 4.3. Distribución territorial
-
-![Figura 3. Participación de los ámbitos territoriales en 2015–2023; excluye desconocidos del denominador.](graficos/03_distribucion_territorial.png)
-
-Calculamos la participación como 100 × registros del territorio / total con domicilio identificado, usando exclusivamente el entrenamiento. El gráfico de barras permite comparar magnitudes sin presentar los conteos como tasas poblacionales.
-
-Lima concentra 30,14 % de los registros identificados del entrenamiento. En el extremo de menor volumen se encuentra Moquegua, con 21 538 registros. Estas diferencias justifican revisar los errores por territorio y no depender únicamente de un resultado nacional.
-
-Observamos registros en las 3 425 combinaciones territorio-mes del corte completo: 25 ámbitos por 137 meses. La presencia de datos en todas las combinaciones no demuestra que estén registrados todos los nacimientos reales.
+Además, el panel derecho confirma que entre 2024 y 2025 cinco departamentos incrementaron sus nacimientos adolescentes a contracorriente de la baja nacional: Ucayali (+226; +8,68 %), Loreto (+69; +1,50 %), Tumbes (+32; +6,30 %), Madre de Dios (+13; +2,61 %) y Amazonas (+3; +0,31 %). En las 3 425 combinaciones departamento-mes (25 × 137) el grupo integrado de 10–19 años no tiene ningún mes en cero, mientras que el subgrupo 10–14 presenta 271 celdas con cero, lo que respalda modelar la serie 10–19 por departamento y reportar 10–14 y 15–19 desagregados.
 
 ## 5. Verificación de la calidad de los datos
 
-### 5.1. Método e indicadores
+### 5.1. Método, indicadores y verificación de tramos de edad materna
 
-Aplicamos perfilado de datos basado en reglas. Tomamos ISO/IEC 25012 como referencia para organizar la evaluación de calidad de datos estructurados y definimos indicadores operativos adecuados al CNV. Elegimos este enfoque porque permite identificar el tipo y la magnitud de cada incidencia. Evaluamos los indicadores por separado, sin convertirlos en una calificación global. [4]
+Organizamos la verificación de calidad mediante reglas operativas inspiradas en el estándar ISO/IEC 25012 para datos estructurados, midiendo por separado completitud, validez formal, estructura física y cobertura espacio-temporal tanto en los 5 065 065 registros del CNV como en los 667 429 registros de madres adolescentes.
 
-| Aspecto | Regla o fórmula que aplicamos | Por qué la utilizamos |
+| Aspecto evaluado | Regla o fórmula operativa | Propósito en el diagnóstico |
 | --- | --- | --- |
-| Completitud | C(j) = 100 × (N − M(j)) / N. M(j) cuenta vacíos, -1 e IGNORADO de la variable j. | Distinguir un campo ocupado de un valor realmente informado. |
-| Falta de información | F(j) = 100 × M(j) / N. | Comparar la magnitud de los códigos desconocidos entre variables. |
-| Formato evaluable | V(j) = 100 × (K(j) − E(j)) / K(j). K(j) son valores informados y E(j), incumplimientos de la regla. | Verificar conversión numérica, códigos y dominios ordinales; no equivale a exactitud clínica. |
-| Estructura original | S = 100 × (N − A) / N. A cuenta líneas con un número de campos distinto de 22. | Medir cuántas filas admiten una lectura directa de la estructura esperada. |
-| Cobertura observada | 100 × combinaciones territorio-mes presentes / combinaciones esperadas. | Identificar meses ausentes por territorio, sin estimar cobertura poblacional. |
+| Completitud | C(j) = 100 × (N − M(j)) / N, donde M(j) suma vacíos, -1 e IGNORADO. | Distinguir celdas físicamente llenas de información efectivamente disponible. |
+| Falta de información | F(j) = 100 × M(j) / N, evaluada en el CNV total y en 10–19 años. | Comparar si la omisión de registro cambia dentro de las madres adolescentes. |
+| Formato y dominio | V(j) = 100 × (K(j) − E(j)) / K(j) sobre los K(j) valores informados. | Comprobar conversión numérica, códigos de ubigeo y categorías del diccionario. |
+| Estructura física | S = 100 × (N − A) / N, donde A cuenta filas con distinto de 22 campos. | Localizar separadores punto y coma no escapados sin modificar el CSV original. |
+| Cobertura y ceros | Conteo de meses presentes y meses con valor cero en 25 × 137 celdas. | Verificar continuidad temporal para ETS/SARIMA y diferencias entre 10–14 y 10–19. |
 
-N representa los 5 065 065 registros revisados. Los códigos -1 e IGNORADO se consideran sin información donde aparecen como centinelas; cero se examina según el significado de cada variable. Para evaluar el formato no contamos los valores desconocidos como si fueran errores de conversión.
-
-En año y mes comprobamos su formato y pertenencia al período disponible. Para el domicilio revisamos seis dígitos y un prefijo entre 01 y 25; esto no valida la existencia histórica de cada distrito. En los antecedentes verificamos las categorías del diccionario, incluida «11 a más». Los países y las IPRESS no se contrastaron con catálogos externos actualizados.
-
-La información disponible permite evaluar estructura y coherencia interna. No contamos con un registro externo de nacimientos o versiones históricas del CNV para verificar exactitud individual, subregistro o demora de incorporación.
-
-## 5. Verificación de la calidad (continuación)
-
-### 5.2. Completitud por variable
-
-No encontramos celdas físicamente vacías al interpretar la estructura, pero sí códigos que representan datos desconocidos. En la siguiente tabla mostramos su cantidad y el porcentaje de completitud calculado sobre todos los registros.
-
-| Variable | Sin información | Falta (%) | Completitud (%) |
+| Tramo de Edad_Madre en el CNV | Registros | % del CNV | Lectura diagnóstica para el proyecto |
 | --- | --- | --- | --- |
-| FecNac_Año | 0 | 0,000 | 100,000 |
-| FecNac_Mes | 0 | 0,000 | 100,000 |
-| PESO_NACIDO | 1 338 | 0,026 | 99,974 |
-| TALLA_NACIDO | 4 811 | 0,095 | 99,905 |
-| DUR_EMB_PARTO | 0 | 0,000 | 100,000 |
-| Condicion_Parto | 16 060 | 0,317 | 99,683 |
-| sexo_nacido | 193 | 0,004 | 99,996190 |
-| Tipo_Parto | 8 809 | 0,174 | 99,826 |
-| Edad_Madre | 0 | 0,000 | 100,000 |
-| Estado_Civil | 209 114 | 4,129 | 95,871 |
-| Nivel_Intrucción_Madre | 2 776 | 0,055 | 99,945 |
-| DESC_OCUPACION | 3 | 0,000059 | 99,999941 |
-| Num_embar_madre | 51 354 | 1,014 | 98,986 |
-| Hijos_vivo_madre | 39 060 | 0,771 | 99,229 |
-| Hijos_fallec_madre | 4 912 089 | 96,980 | 3,020 |
-| nacmuer_abort_madre | 430 066 | 8,491 | 91,509 |
-| Pais_Madre | 0 | 0,000 | 100,000 |
-| IdUbigeoInei | 9 181 | 0,181 | 99,819 |
-| Ipress | 1 | 0,000020 | 99,999980 |
-| Lugar_Nacido | 254 | 0,005 | 99,994985 |
-| Atiende_Parto | 4 706 | 0,093 | 99,907 |
-| Financiador_Parto | 40 771 | 0,805 | 99,195 |
+| Edad 0 (alerta) | 33 | 0,0007 | Valor biológicamente inviable como edad materna; alerta de digitación o centinela no documentado. |
+| 1–9 años (alerta) | 26 | 0,0005 | Edades inferiores al umbral de estudio; requieren revisión específica y quedan fuera del rango 10–19. |
+| 10–14 años (adolescencia temprana) | 26 072 | 0,5147 | Subgrupo objetivo de mayor vulnerabilidad clínica; presenta 271 celdas departamento-mes con cero registros. |
+| 15–19 años (adolescencia tardía) | 641 357 | 12,6624 | Subgrupo mayoritario de la población objetivo (96,09 % del total adolescente); sin meses vacíos por departamento. |
+| 20–34 años | 3 427 497 | 67,6694 | Grupo adulto joven de referencia demográfica; concentra dos tercios del CNV. |
+| 35–49 años | 969 208 | 19,1352 | Edad materna adulta tardía; fuera de la población objetivo del pronóstico adolescente. |
+| 50 años a más | 872 | 0,0172 | Cola superior hasta 61 años; casos poco frecuentes fuera del alcance del estudio. |
 
-La mayor falta de información corresponde a Hijos_fallec_madre: 4 912 089 registros (96,980 %). El código -1 no permite concluir que la madre no tuvo hijos fallecidos. También destacan nacmuer_abort_madre (8,491 %) y Estado_Civil (4,129 %).
+La revisión específica de Edad_Madre confirma 0 valores faltantes en toda la base, pero identifica 59 registros con edades atípicas inferiores a 10 años (33 con valor 0 y 26 entre 1 y 9 años) y 872 registros de 50 a 61 años. Delimitar el estudio en 10 a 19 años aísla exactamente los 667 429 nacimientos adolescentes sin arrastrar el centinela no documentado de edad cero.
 
-Año y mes están informados en todos los registros. En el domicilio, 9 181 filas tienen -1, equivalentes a 0,181 %. Esta ausencia limita su asignación territorial, aunque siguen formando parte del volumen nacional.
+### 5.2. Completitud por variable en el CNV y en madres de 10 a 19 años
 
-## 5. Verificación de la calidad (continuación)
+No existen celdas físicamente vacías tras interpretar las filas, pero sí códigos centinela (-1 e IGNORADO). La tabla compara su incidencia en todo el CNV frente al subconjunto de madres de 10 a 19 años.
+
+| Variable | Sin info. CNV | Falta CNV (%) | Sin info. 10–19 | Completitud 10–19 (%) |
+| --- | --- | --- | --- | --- |
+| FecNac_Año | 0 | 0,000 | 0 | 100,000 |
+| FecNac_Mes | 0 | 0,000 | 0 | 100,000 |
+| PESO_NACIDO | 1 338 | 0,026 | 219 | 99,967 |
+| TALLA_NACIDO | 4 811 | 0,095 | 716 | 99,893 |
+| DUR_EMB_PARTO | 0 | 0,000 | 0 | 100,000 |
+| Condicion_Parto | 16 060 | 0,317 | 2 792 | 99,582 |
+| sexo_nacido | 193 | 0,004 | 32 | 99,995 |
+| Tipo_Parto | 8 809 | 0,174 | 1 361 | 99,796 |
+| Edad_Madre | 0 | 0,000 | 0 | 100,000 |
+| Estado_Civil | 209 114 | 4,129 | 208 253 | 68,798 |
+| Nivel_Intrucción_Madre | 2 776 | 0,055 | 293 | 99,956 |
+| DESC_OCUPACION | 3 | 0,000 | 1 | 100,000 |
+| Num_embar_madre | 51 354 | 1,014 | 10 358 | 98,448 |
+| Hijos_vivo_madre | 39 060 | 0,771 | 7 941 | 98,810 |
+| Hijos_fallec_madre | 4 912 089 | 96,980 | 660 560 | 1,029 |
+| nacmuer_abort_madre | 430 066 | 8,491 | 66 575 | 90,025 |
+| Pais_Madre | 0 | 0,000 | 0 | 100,000 |
+| IdUbigeoInei | 9 181 | 0,181 | 1 020 | 99,847 |
+| Ipress | 1 | 0,000 | 0 | 100,000 |
+| Lugar_Nacido | 254 | 0,005 | 53 | 99,992 |
+| Atiende_Parto | 4 706 | 0,093 | 766 | 99,885 |
+| Financiador_Parto | 40 771 | 0,805 | 3 816 | 99,428 |
+
+Las cuatro variables requeridas para construir y desagregar las series territoriales presentan calidad sobresaliente en madres de 10 a 19 años: FecNac_Año, FecNac_Mes y Edad_Madre tienen 100,000 % de completitud, e IdUbigeoInei alcanza 99,847 % (solo 1 020 registros con -1, equivalentes a 0,153 %). En cambio, Estado_Civil concentra en las adolescentes casi toda la omisión del país: 208 253 de los 209 114 registros IGNORADO del CNV ocurren en madres de 10 a 19 años (31,202 % sin dato, asociado a minoría de edad).
 
 ### 5.3. Incidencias estructurales y de representación
 
-![Figura 4. Porcentaje sin información en las variables con al menos un caso.](graficos/04_sin_informacion.png)
+![Figura 4. Comparación del porcentaje sin información (-1 o IGNORADO) en el CNV completo y en madres de 10 a 19 años.](graficos/04_sin_informacion.png)
 
-Detectamos 402 líneas con más separadores de los esperados dentro del texto de ocupación. La proporción de filas con 22 campos en una lectura directa es 99,9921 %. Para poder perfilarlas interpretamos esos separadores como parte del texto, comprobando la posición de los diez campos finales. Esta interpretación de lectura no modifica el CSV original.
+Detectamos 402 líneas físicas del CSV con más de 21 separadores punto y coma porque el texto libre de DESC_OCUPACION incluye ese carácter sin comillas (estructura directa válida en el 99,9921 % del CNV). Diez de esas 402 líneas corresponden a madres de 10 a 19 años. Comprobamos que los diez campos finales —incluido IdUbigeoInei en la quinta posición desde el final— permanecen intactos, lo que permite reconstruir los 22 campos en la fase 3 sin perder ni desalinear ningún nacimiento adolescente.
 
-Pais_Madre presenta espacios laterales en 5 064 324 registros. Para contar sus categorías consultamos el texto sin esos espacios en memoria; conservamos el original. Registramos la incidencia porque puede generar comparaciones inconsistentes en una preparación posterior.
-
-No encontramos incumplimientos en las reglas de conversión numérica y dominios ordinales comprobados. Esto no convierte valores numéricos extremos en observaciones necesariamente correctas. Tampoco atribuimos validez de catálogo a campos que no contrastamos con una referencia externa.
-
-El corte termina en mayo de 2026. Por tanto, describe la disponibilidad de esa versión y no una situación actualizada al momento de presentar el proyecto. Sin fecha de registro o versiones anteriores tampoco podemos medir el retraso individual de incorporación al CNV.
-
-## 5. Verificación de la calidad (continuación)
+Asimismo, Pais_Madre contiene espacios en blanco laterales en 5 064 324 filas del CNV (667 420 dentro de 10–19 años). En las variables evaluables con reglas formales (año, mes, peso, talla, gestación, edad, antecedentes ordinales, ubigeo informado e IPRESS) los valores no faltantes cumplieron al 100 % su formato esperado. Al tratarse de un único corte al 31 de mayo de 2026, queda documentado que las evaluaciones en cortes pasados de mayo son retrospectivas respecto de posibles inscripciones tardías.
 
 ### 5.4. Revisión de valores extremos mediante IQR
 
-Aplicamos la regla de Tukey como exploración de valores atípicos. Calculamos Q1, mediana y Q3 y definimos IQR = Q3 − Q1. Señalamos los valores menores que Q1 − 1,5 × IQR o mayores que Q3 + 1,5 × IQR. Elegimos esta regla porque resume la dispersión central sin depender de la media y permite localizar extremos para revisión. [5]
+Aplicamos el criterio exploratorio de Tukey sobre las variables cuantitativas calculando Q1, mediana y Q3 por interpolación lineal y marcando como alerta toda observación fuera de [Q1 − 1,5 × IQR, Q3 + 1,5 × IQR], excluyendo únicamente los códigos -1 del cálculo estadístico.
 
-![Figura 5. Distribuciones numéricas del corte completo; los valores atípicos no se dibujan individualmente.](graficos/05_distribuciones_numericas.png)
+![Figura 5. Diagramas de caja y bigotes (1,5 IQR) de peso, talla y gestación en madres de 10–19 años y edad materna en el CNV.](graficos/05_distribuciones_numericas.png)
 
-| Variable | Mediana | Rango observado | Alertas IQR |
-| --- | --- | --- | --- |
-| Peso (g) | 3 270 | 30–8 000 | 156 281 |
-| Talla (cm) | 49,5 | 22–5 334 | 207 287 |
-| Gestación (semanas) | 39 | 3–99 | 129 818 |
-| Edad materna (años) | 28 | 0–61 | 921 |
+| Variable analizada | Ámbito | Mediana | Rango observado | Alertas 1,5 IQR (%) |
+| --- | --- | --- | --- | --- |
+| Peso al nacer (g) | Madres 10–19 años | 3 140 | 300–6 200 | 19 491 (2,92 %) |
+| Talla al nacer (cm) | Madres 10–19 años | 49,0 | 22–5 250 | 37 207 (5,58 %) |
+| Gestación (semanas) | Madres 10–19 años | 39 | 20–99 | 17 989 (2,70 %) |
+| Edad materna (años) | CNV completo | 28 | 0–61 | 921 (0,02 %) |
 
-Calculamos los cuantiles mediante interpolación lineal en la posición (n − 1) × p, con p igual a 0,25, 0,50 o 0,75. Utilizamos todos los valores numéricos informados y excluimos los centinelas del cálculo estadístico, sin eliminar sus registros de la fuente.
+En los recién nacidos de madres de 10 a 19 años, el peso mediano al nacer es 3 140 g (130 g inferior a la mediana general del CNV de 3 270 g) y la talla mediana es 49,0 cm. El máximo observado de talla (5 250 cm en adolescentes y 5 334 cm en el CNV) evidencia valores ingresados sin separador decimal (por ejemplo, 52,5 cm). Estas alertas no justifican eliminar filas de nuestro conteo de nacimientos, pues cada fila sigue representando un nacido vivo válido para la serie territorial.
 
-El máximo de talla de 5 334 cm y las edades de cero requieren verificación. Las alertas IQR no son diagnósticos clínicos ni una orden de eliminación: una distribución de nacimientos puede contener valores poco frecuentes que sean reales.
+## 6. Conclusiones de la comprensión de los datos
 
-## 6. Conclusiones de la comprensión de datos
+La recolección y verificación del CNV con corte al 31 de mayo de 2026 confirma una base íntegra de 5 065 065 registros distribuidos en 137 meses consecutivos (enero de 2015 a mayo de 2026), dentro de la cual se identifican exactamente 667 429 nacidos vivos de madres adolescentes de 10 a 19 años: 26 072 en el subgrupo de 10–14 años y 641 357 en el de 15–19 años.
 
-La fuente ofrece 137 meses consecutivos, de enero de 2015 a mayo de 2026, y registros para los 25 ámbitos territoriales. Identificamos 9 181 casos con domicilio desconocido que requieren un tratamiento separado al construir el panel.
+La exploración territorial demuestra con evidencia cuantitativa la necesidad del pronóstico departamental planteado en la fase 1: departamentos amazónicos y del norte como Loreto (24,49 %), Ucayali (23,73 %), Amazonas (18,92 %), San Martín (17,77 %) y Tumbes (15,34 %) duplican la proporción nacional de maternidad adolescente (11,71 % en 2025), y cinco territorios aumentaron sus registros en 2025 pese al descenso agregado del país. Asimismo, el índice mensual confirma picos recurrentes en marzo y septiembre frente a caídas en febrero, noviembre y diciembre.
 
-El diccionario permite distinguir campos que podrían confundirse: Tipo_Parto indica la cantidad de nacidos y Condicion_Parto la modalidad; el ubigeo identifica el domicilio materno y la IPRESS el registro del certificado. Estas diferencias orientan la selección de variables y evitan interpretar categorías abiertas o códigos desconocidos como cantidades exactas.
-
-La exploración muestra cambios de volumen y diferencias mensuales y territoriales que justifican comparar modelos de series temporales. El diagnóstico deja identificadas las 402 incidencias estructurales, los espacios laterales y las alertas IQR. Su tratamiento depende del objetivo del panel y se documenta en la preparación.
-
-## Referencias
-
-[1] Ministerio de Salud. Registros de nacidos vivos en el Perú, 2026. Recurso con corte al 31/05/2026. https://www.datosabiertos.gob.pe/dataset/registros-de-nacidos-vivos-en-el-per%C3%BA-2026
-
-[2] Ministerio de Salud. Diccionario de Datos – CNV. Documento oficial utilizado para interpretar las variables. https://www.datosabiertos.gob.pe/sites/default/files/Diccionario%20de%20Datos%20-%20CNV.pdf
-
-[3] Rojas Paucar, W. (2026). Metodología CRISP-DM. Universidad Nacional de Moquegua. Complemento: IBM, Data Understanding Overview. https://www.ibm.com/docs/en/spss-modeler/19.0.0?topic=understanding-data-overview
-
-[4] ISO/IEC 25012:2008. Data quality model. Referencia para organizar la revisión de calidad de datos estructurados. https://www.iso.org/standard/35736.html
-
-[5] NIST/SEMATECH. e-Handbook of Statistical Methods, 1.3.3.7, Box Plot. https://www.itl.nist.gov/div898/handbook/eda/section3/boxplot.htm
-
-Análisis original: 30 de noviembre de 2026. Revisión integral y recálculo completo de la fuente: 7 de diciembre de 2026. Corte CNV: mayo de 2026.
+El diagnóstico de calidad respalda plenamente las decisiones técnicas para la fase 3 de preparación de datos: (1) FecNac_Año, FecNac_Mes y Edad_Madre cuentan con 100 % de completitud; (2) las 10 filas adolescentes afectadas por punto y coma interno en DESC_OCUPACION se recuperan sin pérdida reconstruyendo la columna de texto libre; (3) los 1 020 nacimientos adolescentes con IdUbigeoInei igual a -1 deben conservarse en una serie separada de domicilio desconocido para que la suma territorial concilie al 100 % con el total nacional; y (4) la ausencia total de ceros mensuales en 10–19 años (frente a 271 celdas con cero en 10–14) permite entrenar modelos ETS y SARIMA consistentes por departamento manteniendo el desglose 10–14 y 15–19 disponible en el panel.

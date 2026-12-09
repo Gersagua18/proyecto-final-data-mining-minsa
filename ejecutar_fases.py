@@ -214,30 +214,37 @@ def phase2(report):
     report.heading(2)
     data = report.data
     p = data.read("Fase_02_Comprension_Datos/perfil_datos.json")
-    report.table("f02_volumen", "Fuente y cobertura", ("Indicador", "Valor"), [
-        ("Registros", p["registros"]), ("Columnas", len(p["variables"])), ("Celdas", p["celdas"]),
+    ad = p.get("adolescente", {})
+    report.table("f02_volumen", "Fuente general y población adolescente (10–19 años)", ("Indicador", "Valor"), [
+        ("Registros totales CNV", p["registros"]), ("Columnas", len(p["variables"])), ("Celdas", p["celdas"]),
         ("Tamaño MiB", p["bytes"] / 1024 ** 2), ("Primer / último mes", p["primer_mes"] + " / " + p["ultimo_mes"]),
-        ("Meses", p["meses"]), ("Domicilio identificado", p["territorio_identificado"]),
-        ("Domicilio desconocido", p["territorio_desconocido"]), ("Fechas inválidas", p["fechas_invalidas"]),
-        ("Anomalías de estructura", p["anomalias_estructura"])],
-        "Perfilado exhaustivo guardado de los registros", "Fase_02_Comprension_Datos/perfil_datos.json")
-    quality = p["calidad"]
-    report.table("f02_calidad", "Calidad por variable (22 columnas)",
-                 ("Variable", "Sin info.", "Completitud %", "Espacios", "Formato inválido"),
+        ("Meses", p["meses"]), ("Nacidos madres 10–19 años", ad.get("registros_10_19")),
+        ("Subgrupo 10–14 años", ad.get("registros_10_14")), ("Subgrupo 15–19 años", ad.get("registros_15_19")),
+        ("Domicilio identificado (10–19)", ad.get("territorio_identificado_10_19")),
+        ("Domicilio desconocido (10–19)", ad.get("territorio_desconocido_10_19")),
+        ("Anomalías de estructura (CNV / 10–19)", f'{p["anomalias_estructura"]} / {ad.get("anomalias_estructura_en_10_19", 0)}')],
+        "Perfilado exhaustivo guardado de la fuente y subconjunto adolescente", "Fase_02_Comprension_Datos/perfil_datos.json")
+    quality = ad.get("calidad_10_19", p["calidad"])
+    report.table("f02_calidad", "Calidad por variable en madres de 10–19 años (22 columnas)",
+                 ("Variable", "Sin info. 10–19", "Completitud %", "Espacios", "Formato inválido"),
                  [(r["variable"], r["sin_informacion"], r["completitud_pct"], r["espacios_laterales"],
                    r["errores_formato_regla"]) for r in quality],
-                 "Completitud=100*(1-sin información/N); formato solo donde hay regla", "perfil_datos.json: calidad", limit=22)
-    report.table("f02_evolucion_anual", "Exploración nacional por año",
-                 ("Año", "Meses", "Registros", "Variación %"),
-                 [(r["anio"], r["meses"], r["registros"], number(r["variacion_pct"])) for r in p["anual"]],
-                 "Suma anual y variación sobre año previo; 2026 parcial no se compara como año completo",
-                 "perfil_datos.json: anual", limit=12)
-    report.table("f02_patron_anual", "Patrón mensual nacional de entrenamiento (2015-2023)",
+                 "Completitud=100*(1-sin información/n_10_19); formato solo donde hay regla", "perfil_datos.json: adolescente.calidad_10_19", limit=22)
+    anual_adol = ad.get("anual", [])
+    if anual_adol:
+        report.table("f02_evolucion_anual", "Exploración nacional anual en maternidad adolescente",
+                     ("Año", "Meses", "10–14", "15–19", "Total 10–19", "% sobre CNV", "Var. 10–19 %"),
+                     [(r["anio"], r["meses"], r["nacidos_10_14"], r["nacidos_15_19"], r["nacidos_10_19"],
+                       r["proporcion_10_19_sobre_cnv_pct"], number(r["variacion_anual_10_19_pct"])) for r in anual_adol],
+                     "Suma anual por subgrupo y variación de 10–19 sobre año previo; 2026 parcial de 5 meses",
+                     "perfil_datos.json: adolescente.anual", limit=12)
+    season_adol = ad.get("perfil_mensual_2015_2020", p["perfil_mensual"])
+    report.table("f02_patron_anual", "Patrón mensual relativo en madres de 10–19 años (2015–2020)",
                  ("Mes", "Índice medio", "Mediana", "Años"),
-                 [(r["mes"], r["media_indice"], r["mediana"], r["n_anios"]) for r in p["perfil_mensual"]],
-                 "Índice mensual relativo al promedio del año; base=100; solo entrenamiento inicial",
-                 "perfil_datos.json: perfil_mensual", limit=12)
-    report.note("ND: sin dato o regla no aplicable; no significa cero. Las alertas IQR son diagnósticos, no eliminaciones. Los espacios detectados en Pais_Madre no se limpiaron en el panel porque ese campo no fue seleccionado.")
+                 [(r["mes"], r["media_indice"], r["mediana"], r["n_anios"]) for r in season_adol],
+                 "Índice mensual relativo al promedio anual de 10–19; base=100; preevaluación 2015–2020",
+                 "perfil_datos.json: adolescente.perfil_mensual_2015_2020", limit=12)
+    report.note("ND: sin dato o regla no aplicable; no significa cero. Las alertas IQR son diagnósticos exploratorios y no eliminan nacimientos.")
     return p
 
 

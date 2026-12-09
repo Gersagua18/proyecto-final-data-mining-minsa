@@ -4,7 +4,7 @@
 
 Entre 2024 y 2025, los nacimientos registrados de madres de 10 a 19 años en el Perú bajaron de 47 265 a 44 144. En ese mismo periodo aumentaron en cinco departamentos. En Ucayali pasaron de 2 605 a 2 831 y en Loreto de 4 590 a 4 659. Al revisar la programación territorial de consejería y seguimiento posparto en mayo, trasladar el descenso nacional a todos los departamentos puede llevar a anticipar cambios en la dirección equivocada. [Panel mensual del CNV por edad y domicilio](Piloto_10_19/panel_mensual_por_edad.csv)
 
-**Pregunta del proyecto.** Al cierre de mayo, ¿cuántos nacidos vivos de madres de 10 a 19 años se esperan de junio a diciembre en cada departamento y con qué precisión se puede estimar el total anual? La decisión metodológica es elegir el pronóstico territorial por su desempeño en cortes anteriores. El trabajo se desarrolla con el CNV del MINSA; la propuesta sobre gasto neonatal quedó archivada en la rama `nacidos-presupuesto`.
+**Problema general.** ¿Cuántos nacimientos de madres adolescentes de 10 a 19 años se esperan en cada departamento del Perú al cierre de 2026 y qué territorios prevén un aumento respecto de 2025 que amerite evaluar con mayor detalle las necesidades de atención materno-neonatal? Se conservan por separado los subgrupos de 10–14 y 15–19 años para analizarlos y mostrarlos también de forma desagregada cuando sea necesario. El trabajo se desarrolla con el CNV del MINSA; la propuesta sobre gasto neonatal quedó archivada en la rama `nacidos-presupuesto`.
 
 ## Alcance del piloto
 
@@ -24,7 +24,7 @@ La proyección nacional al corte del 31 de mayo es de **44 198 nacimientos** en 
 
 **Fuente de trabajo.** El extracto del MINSA tiene corte al 31 de mayo de 2026. El CSV se almacena fuera de Git. En el espacio de trabajo compartido está en `../proyecto-final-data-mining-minsa/Datos/Originales/DATOS_ABIERTOS_CNV_31052026.CSV`. [Ficha del archivo y huella digital](Datos/Originales/README.md)
 
-**Estado.** El [piloto CRISP-DM](Piloto_10_19/Resultados.md) está ejecutado y la [fase 1 de la entrega académica](Fase_01_Comprension_Negocio/Informe_Fase_01_Comprension_del_Negocio_MINSA.md) ya recoge los objetivos, la problemática, los criterios de éxito y el cronograma. El siguiente entregable académico es la comprensión de los datos. El error de 2026 se verificará cuando se disponga del cierre real del CNV.
+**Estado.** El [piloto CRISP-DM](Piloto_10_19/Resultados.md) está ejecutado; la [fase 1 de comprensión del negocio](Fase_01_Comprension_Negocio/Informe_Fase_01_Comprension_del_Negocio_MINSA.md) y la [fase 2 de comprensión de los datos](Fase_02_Comprension_Datos/Informe_Fase_02_Comprension_Datos_MINSA.md) ya están completas, verificadas sobre los 5 065 065 registros del CNV (`667 429` nacimientos de madres de 10 a 19 años: `26 072` de 10–14 y `641 357` de 15–19) y maquetadas con el diseño tipográfico definitivo en negro sin citas ni referencias. El siguiente entregable académico es la **fase 3 (preparación de los datos)**. El error de 2026 se verificará cuando se disponga del cierre real del CNV.
 
 ## Archivo del proyecto original
 
