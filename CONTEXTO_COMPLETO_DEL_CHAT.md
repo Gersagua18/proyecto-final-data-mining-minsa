@@ -1,4 +1,6 @@
-# Contexto completo del chat y pautas del proyecto
+# Historial del proyecto original de nacidos vivos
+
+Este archivo conserva las decisiones de la versión heredada de `main`. El alcance vigente de la rama `nacidos-adolecentes` está en [CONTEXTO_PROYECTO.md](CONTEXTO_PROYECTO.md).
 
 ## Estado comprobado en la revisión integral del 07/12/2026
 

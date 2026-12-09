@@ -1,16 +1,20 @@
-# Pronóstico de nacidos vivos registrados — MINSA
+# Maternidad adolescente en el Perú: evolución departamental y proyección para 2026
 
-Proyecto académico de Data Mining desarrollado mediante las seis fases de CRISP-DM. Comparamos ETS y SARIMA con una referencia estacional anual para pronosticar conteos mensuales por departamento de domicilio materno del Perú.
+Proyecto académico de Data Mining. En la rama `nacidos-adolecentes` se estudiarán los nacimientos registrados de madres de **10 a 19 años** por departamento de domicilio materno. Se describirá por separado la evolución de los grupos de 10–14 y 15–19 años y se estimará el cierre de 2026 para el grupo completo. [Alcance y estado de las fases](CONTEXTO_PROYECTO.md)
 
 **Integrantes:** Gersael Rojas Quijano (gestor y programador) y Mayerling Dayana Pancca Ccalla (analista). Universidad Nacional de Moquegua, Ingeniería de Sistemas e Informática, curso Data Mining, VII ciclo. Docente: Wildon Rojas Paucar.
 
-## Revisión integral — 7 de diciembre de 2026
+## Material de referencia heredado de main
+
+Los informes, modelos, resultados e instrucciones de ejecución que siguen corresponden al proyecto original de nacidos vivos de todas las edades maternas. Las seis fases de la investigación sobre maternidad adolescente están pendientes.
+
+### Revisión integral — 7 de diciembre de 2026
 
 Revisamos la fuente completa, las series preparadas, los modelos, las métricas, el tablero, el cronograma y los documentos. Los hallazgos, correcciones y comprobaciones están en [Informe de revisión integral](Revision_Integral_20261207/Informe_Revision_Integral_MINSA.md). Los nueve informes y guías PDF/Word/MD/TXT corresponden a esta revisión.
 
 ## Continuar el proyecto con todo el contexto
 
-Lee **[CONTEXTO_COMPLETO_DEL_CHAT.md](CONTEXTO_COMPLETO_DEL_CHAT.md)**: reúne las pautas del usuario, decisiones vigentes, solicitudes históricas, estado de las seis fases, resultados, límites y anexos del chat aportado. [CONTEXTO_PROYECTO.md](CONTEXTO_PROYECTO.md) conserva el registro técnico anterior.
+Para continuar esta rama, consulta el [contexto de maternidad adolescente](CONTEXTO_PROYECTO.md). El [historial del proyecto original](CONTEXTO_COMPLETO_DEL_CHAT.md) documenta las decisiones de la versión anterior.
 
 ## Ejecutar la demostración fase por fase
 

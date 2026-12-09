@@ -1,4 +1,22 @@
-# Contexto del proyecto
+# Maternidad adolescente en el Perú
+
+## Alcance acordado el 9 de diciembre de 2026
+
+La rama `nacidos-adolecentes` parte de `main`. El objetivo es estimar cuántos nacidos vivos de madres de **10 a 19 años cumplidos al momento del parto** se registrarán al cierre de 2026 en cada uno de los 24 departamentos del Perú y el Callao. Cada fila del CNV representa un nacido vivo. La base carece de un identificador que permita contar madres únicas.
+
+El análisis histórico abarcará los años completos de 2015 a 2025. Se formarán series por mes de nacimiento y departamento de domicilio materno, con un conteo total de 10–19 años y un desglose en **10–14** y **15–19**. Los 15 años pertenecen al segundo grupo. Los registros con domicilio desconocido se conservarán en el conteo nacional y se identificarán por separado al comparar territorios.
+
+En el corte local del CNV, en 2025 se contaron **44 144** nacidos vivos de madres de 10 a 19 años en el país: **1 908** de madres de 10–14 años y **42 236** de madres de 15–19 años. Esta diferencia de volumen justifica examinar la evolución de los dos grupos por separado. Los resultados del piloto exploratorio anterior corresponden exclusivamente al grupo de 15–19 años. La validación y las proyecciones para el rango ampliado quedan pendientes.
+
+Para la estimación de cierre se sumarán los nacimientos registrados de enero a mayo de 2026 y los pronosticados para junio a diciembre. En la evaluación histórica se reproducirá el mismo corte de mayo para medir si el pronóstico mejora la referencia de repetir los nacimientos de junio a diciembre del año anterior.
+
+**Fuente de trabajo.** El extracto del MINSA tiene corte al 31 de mayo de 2026. El CSV se almacena fuera de Git. En el espacio de trabajo compartido está en `../proyecto-final-data-mining-minsa/Datos/Originales/DATOS_ABIERTOS_CNV_31052026.CSV`. [Ficha del archivo y huella digital](Datos/Originales/README.md)
+
+**Estado.** Esta rama queda preparada para iniciar después la fase 1 de CRISP-DM. El planteamiento definitivo, los entregables de cada fase y la evaluación del modelo para 10–19 años se desarrollarán fase por fase.
+
+## Archivo del proyecto original
+
+Las notas siguientes describen la entrega anterior de pronóstico de nacimientos de todas las edades maternas.
 
 ## Estado comprobado en la revisión integral del 07/12/2026
 
