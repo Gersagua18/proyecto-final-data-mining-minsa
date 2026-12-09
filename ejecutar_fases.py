@@ -194,16 +194,20 @@ def phase1(report):
     report.heading(1)
     report.table("f01_proposito", "Propósito y configuración del proyecto", ("Elemento", "Valor"), [
         ("Ámbito", report.selection["departamento"]), ("Unidad", "Territorio-mes por domicilio materno"),
-        ("Objetivo", "Conteo de nacidos vivos registrados"), ("Frecuencia / ciclo", "Mensual / 12 meses"),
-        ("Horizonte principal", "6 meses"), ("Series", "25 territoriales + 1 nacional independiente"),
-        ("Familias / referencia", "ETS, SARIMA / REF_12"), ("Validación", "Dos semestres de 2024"),
-        ("Prueba / contraste", "2025 / enero-mayo de 2026"), ("Demostración", "Junio-noviembre de 2026"),
-        ("Éxito predictivo", "WAPE territorial 2025 menor que REF_12")],
-        "Delimitación del objetivo y protocolo temporal", "Fase 1 + protocolo_modelado.json")
+        ("Objetivo", "Nacidos vivos registrados de madres de 10 a 19 años cumplidos al parto"),
+        ("Edad", "Desglose descriptivo 10–14 y 15–19; pronóstico conjunto de 10–19"),
+        ("Frecuencia / ciclo", "Mensual / 12 meses"), ("Horizonte", "Junio–diciembre desde el cierre de mayo"),
+        ("Cobertura", "24 departamentos y el Callao; domicilio desconocido separado"),
+        ("Candidatos", "6 ETS, 8 SARIMA y REF_12"),
+        ("Selección", "Menor suma de errores absolutos del total junio–diciembre en los dos cortes previos"),
+        ("Evaluación", "Cortes de mayo de 2021–2025; 125 casos territoriales"),
+        ("Cierre 2026", "Registros de enero–mayo más pronóstico de junio–diciembre"),
+        ("Éxito predictivo", "WAPE conjunto de junio–diciembre menor que REF_12")],
+        "Delimitación y diseño de evaluación", "Informe de fase 1 y Piloto_10_19")
     report.table("f01_roles", "Responsables", ("Integrante", "Rol"),
                  [("Gersael Rojas Quijano", "Gestor y programador"), ("Mayerling Dayana Pancca Ccalla", "Analista")],
                  "Distribución del trabajo acordada", "Informe de fase 1")
-    report.note("Los pronósticos aportan una base cuantitativa para analizar necesidades materno-neonatales y orientar la planificación de capacidad, personal y presupuesto por territorio.")
+    report.note("El uso previsto es revisar en mayo la programación regional de consejería y seguimiento posparto. El CNV cuenta nacidos vivos por domicilio materno.")
 
 
 def phase2(report):

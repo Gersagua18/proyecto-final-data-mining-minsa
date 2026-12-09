@@ -1,9 +1,9 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Project xmlns="http://schemas.microsoft.com/project">
   <SaveVersion>14</SaveVersion>
   <Name>Gantt_Planificacion_Servicios_MINSA.xml</Name>
-  <Title>Planificación de servicios materno-neonatales del MINSA mediante pronóstico de nacidos vivos registrados</Title>
-  <Subject>CRISP-DM; PM02 y PE01; pronóstico CNV</Subject>
+  <Title>Maternidad adolescente en el Perú. Pronóstico departamental de nacidos vivos de madres de 10 a 19 años</Title>
+  <Subject>CRISP-DM y pronóstico territorial de cierre anual con registros del CNV</Subject>
   <Author>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Author>
   <CreationDate>2026-11-30T08:00:00</CreationDate>
   <ScheduleFromStart>1</ScheduleFromStart>
@@ -159,7 +159,7 @@
     <Task>
       <UID>0</UID>
       <ID>0</ID>
-      <Name>Planificación de servicios materno-neonatales del MINSA mediante pronóstico de nacidos vivos registrados</Name>
+      <Name>Proyecto de maternidad adolescente en el Perú</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -180,9 +180,8 @@
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Informe de comprensión del negocio y plan de las seis fases.
-Criterio: Ver criterios de sus tareas e hito.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Pronóstico territorial de nacidos vivos de madres de 10 a 19 años al cierre de 2026.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
     </Task>
     <Task>
       <UID>1</UID>
@@ -208,14 +207,13 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Informe de comprensión del negocio y plan de las seis fases.
-Criterio: Ver criterios de sus tareas e hito.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Informe de fase 1, criterios de éxito y plan de trabajo.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
     </Task>
     <Task>
       <UID>2</UID>
       <ID>2</ID>
-      <Name>Revisar el contexto institucional y las fuentes</Name>
+      <Name>Entender los objetivos del negocio</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -236,14 +234,13 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Gestor.
-Entregable: Inventario de fuentes y necesidad institucional.
-Criterio: Reconocer PM02 y PE01, los usuarios previstos y las restricciones de la fuente.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Identificar la decisión de revisión en mayo y a los equipos regionales como usuarios previstos.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
     </Task>
     <Task>
       <UID>3</UID>
       <ID>3</ID>
-      <Name>Formular el problema y los objetivos del proyecto</Name>
+      <Name>Definir el problema de minería de datos</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -264,9 +261,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Gestor.
-Entregable: Problema delimitado y objetivos.
-Criterio: Definir una pregunta de precisión predictiva, sin atribuir al MINSA fallas no demostradas.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Delimitar el conteo territorial, la edad materna, el corte de mayo y los siete meses por estimar.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>2</PredecessorUID>
         <Type>1</Type>
@@ -278,7 +274,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>4</UID>
       <ID>4</ID>
-      <Name>Delimitar la unidad, el territorio y el horizonte</Name>
+      <Name>Establecer criterios de éxito</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Mayerling Dayana Pancca Ccalla</Contact>
@@ -299,9 +295,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Mayerling Dayana Pancca Ccalla. Rol: Analista de datos.
-Entregable: Ficha de alcance.
-Criterio: Departamento-mes por domicilio materno; horizonte seis meses; corte CNV mayo 2026.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Acordar la comparación con REF_12, las métricas y los controles de conciliación.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>2</PredecessorUID>
         <Type>1</Type>
@@ -313,7 +308,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>5</UID>
       <ID>5</ID>
-      <Name>Acordar criterios, responsabilidades y plan</Name>
+      <Name>Planificar el proyecto</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -334,9 +329,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Gestor y analista.
-Entregable: Criterios de éxito, roles, riesgos y cronograma.
-Criterio: Plan correlacionado con Project; métricas MAE/WAPE; separación cronológica.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Asignar responsables, actividades, predecesoras, riesgos y entregables de las seis fases.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>3</PredecessorUID>
         <Type>1</Type>
@@ -355,7 +349,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>6</UID>
       <ID>6</ID>
-      <Name>H1. Alcance y criterios documentados</Name>
+      <Name>H1. Alcance, criterios y calendario definidos</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -376,9 +370,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Informe de comprensión del negocio y plan de las seis fases.
-Criterio: Verificación académica del entregable; no implica aprobación del MINSA.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Revisar el informe y su correspondencia con el cronograma.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>5</PredecessorUID>
         <Type>1</Type>
@@ -411,14 +404,13 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Informe de comprensión de datos para series temporales.
-Criterio: Ver criterios de sus tareas e hito.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Descripción de la fuente, calidad, cobertura y evolución territorial del CNV.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
     </Task>
     <Task>
       <UID>8</UID>
       <ID>8</ID>
-      <Name>Recopilar el CNV y comprobar su estructura</Name>
+      <Name>Verificar la procedencia y el corte del CNV</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -439,9 +431,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Inventario y descripción inicial.
-Criterio: Registrar archivo, corte, tamaño y estructura; conservar el original.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Comprobar el diccionario, tamaño y huella digital del extracto al 31/05/2026.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>6</PredecessorUID>
         <Type>1</Type>
@@ -453,7 +444,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>9</UID>
       <ID>9</ID>
-      <Name>Describir variables y elaborar el diccionario</Name>
+      <Name>Describir edad, fecha y domicilio materno</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Mayerling Dayana Pancca Ccalla</Contact>
@@ -474,9 +465,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Mayerling Dayana Pancca Ccalla. Rol: Analista de datos.
-Entregable: Diccionario de datos y descripción.
-Criterio: Precisar tipos, significado, unidad y valores desconocidos; diferenciar domicilio e IPRESS.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Relacionar cada campo con su uso para clasificar edades y construir las series.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>6</PredecessorUID>
         <Type>1</Type>
@@ -488,7 +478,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>10</UID>
       <ID>10</ID>
-      <Name>Explorar la evolución mensual y territorial</Name>
+      <Name>Explorar los grupos 10–14 y 15–19 por territorio</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Mayerling Dayana Pancca Ccalla</Contact>
@@ -509,9 +499,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Mayerling Dayana Pancca Ccalla. Rol: Analista de datos.
-Entregable: Informe de exploración gráfica.
-Criterio: Describir tendencia, estacionalidad, meses observados, volumen y cobertura territorial.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Comparar cantidades, proporciones y cambios en años completos y periodos equivalentes.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>8</PredecessorUID>
         <Type>1</Type>
@@ -530,7 +519,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>11</UID>
       <ID>11</ID>
-      <Name>Diagnosticar la calidad y el volumen inicial</Name>
+      <Name>Revisar fechas, edades y ubigeos</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -551,9 +540,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Gestor y analista.
-Entregable: Reporte de calidad y volumen.
-Criterio: Identificar anomalías, centinelas y brechas; proponer reglas sin entregar datos limpios.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Cuantificar edades fuera del rango, domicilio desconocido y registros de estructura irregular.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>9</PredecessorUID>
         <Type>1</Type>
@@ -572,7 +560,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>12</UID>
       <ID>12</ID>
-      <Name>H2. Calidad y cobertura documentadas</Name>
+      <Name>H2. Fuente, cobertura y calidad descritas</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -593,9 +581,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Informe de comprensión de datos para series temporales.
-Criterio: Verificación académica del entregable; no implica aprobación del MINSA.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Entregar diccionario, exploración territorial y diagnóstico.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>11</PredecessorUID>
         <Type>1</Type>
@@ -628,14 +615,13 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Panel mensual por departamento y conjuntos temporales.
-Criterio: Ver criterios de sus tareas e hito.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Panel mensual por edad y domicilio y ventanas retrospectivas.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
     </Task>
     <Task>
       <UID>14</UID>
       <ID>14</ID>
-      <Name>Seleccionar datos y justificar su utilización</Name>
+      <Name>Seleccionar nacimientos de madres de 10 a 19</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -656,9 +642,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Programador y analista.
-Entregable: Selección de campos y registros.
-Criterio: Seleccionar año, mes y domicilio; justificar exclusión de variables que no intervienen en el conteo.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Incluir ambos límites de edad y justificar la unidad de observación.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>12</PredecessorUID>
         <Type>1</Type>
@@ -670,7 +655,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>15</UID>
       <ID>15</ID>
-      <Name>Limpiar y documentar las correcciones</Name>
+      <Name>Normalizar fechas y códigos territoriales</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -691,9 +676,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Datos interpretables y reporte de limpieza.
-Criterio: Revisar las 402 anomalías estructurales del diagnóstico previo; conservar nacimientos y desconocidos.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Conservar los ceros iniciales del ubigeo y separar el domicilio desconocido.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>14</PredecessorUID>
         <Type>1</Type>
@@ -705,7 +689,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>16</UID>
       <ID>16</ID>
-      <Name>Construir los conteos mensuales</Name>
+      <Name>Agregar nacimientos por mes y grupo de edad</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -726,9 +710,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Series departamento-mes.
-Criterio: Agregar registros por período y departamento; separar territorio desconocido y conservar totales.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Construir conteos 10–14, 15–19 y 10–19 por territorio.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>15</PredecessorUID>
         <Type>1</Type>
@@ -740,7 +723,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>17</UID>
       <ID>17</ID>
-      <Name>Integrar calendario y catálogo territorial</Name>
+      <Name>Conciliar territorios, grupos y total nacional</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -761,9 +744,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Programador y analista.
-Entregable: Panel integrado y conciliado.
-Criterio: Relacionar calendario y nombres departamentales; departamentos más desconocidos deben conciliar con nacional.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Reconciliar registros filtrados, panel y serie de domicilio desconocido.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>16</PredecessorUID>
         <Type>1</Type>
@@ -775,7 +757,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>18</UID>
       <ID>18</ID>
-      <Name>Formatear y separar los conjuntos temporales</Name>
+      <Name>Preparar cortes de mayo sin datos futuros</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -796,9 +778,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Programador y analista.
-Entregable: Datos finales y particiones.
-Criterio: CSV, tipos y orden definidos; entrenamiento 2015–2023, validación 2024, prueba 2025 y contraste 2026 parcial.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Definir 2019–2020 como primeros ejercicios de selección y 2021–2025 como evaluación.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>17</PredecessorUID>
         <Type>1</Type>
@@ -810,7 +791,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>19</UID>
       <ID>19</ID>
-      <Name>H3. Series y particiones reproducibles</Name>
+      <Name>H3. Panel y cortes verificados</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -831,9 +812,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Panel mensual por departamento y conjuntos temporales.
-Criterio: Verificación académica del entregable; no implica aprobación del MINSA.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Revisar las claves, los 137 meses y la disponibilidad en cada origen.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>18</PredecessorUID>
         <Type>1</Type>
@@ -866,14 +846,13 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Modelos candidatos y protocolo congelado.
-Criterio: Ver criterios de sus tareas e hito.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Candidatos temporales y regla de selección por territorio.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
     </Task>
     <Task>
       <UID>21</UID>
       <ID>21</ID>
-      <Name>Definir pruebas e implementar referencia anual</Name>
+      <Name>Implementar la referencia estacional REF_12</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -894,9 +873,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Diseño temporal y referencia estacional.
-Criterio: Referencia del mismo mes previo; dos ventanas de seis meses en 2024; impedir uso de objetivos futuros.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Repetir junio–diciembre del año anterior y conservar los datos ya registrados en enero–mayo.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>19</PredecessorUID>
         <Type>1</Type>
@@ -908,7 +886,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>22</UID>
       <ID>22</ID>
-      <Name>Implementar y ajustar candidatos ETS</Name>
+      <Name>Ajustar seis configuraciones ETS</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -929,9 +907,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Ajustes ETS de validación.
-Criterio: Probar componentes de error, tendencia y estacionalidad anual; registrar parámetros y convergencia.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Comprobar validez y convergencia de modelos con estacionalidad anual.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>21</PredecessorUID>
         <Type>1</Type>
@@ -943,7 +920,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>23</UID>
       <ID>23</ID>
-      <Name>Implementar y ajustar candidatos SARIMA</Name>
+      <Name>Ajustar ocho configuraciones SARIMA</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -964,9 +941,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Ajustes SARIMA de validación.
-Criterio: Búsqueda acotada de órdenes (p,d,q)(P,D,Q)12; registrar ajuste, advertencias y fallos.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Probar los órdenes definidos con periodicidad de doce meses.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>21</PredecessorUID>
         <Type>1</Type>
@@ -978,7 +954,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>24</UID>
       <ID>24</ID>
-      <Name>Comparar pronósticos en la validación de 2024</Name>
+      <Name>Comparar errores en los dos cortes anteriores</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Mayerling Dayana Pancca Ccalla</Contact>
@@ -999,9 +975,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Mayerling Dayana Pancca Ccalla. Rol: Analista de datos.
-Entregable: Comparación de candidatos.
-Criterio: Calcular MAE/WAPE en las mismas observaciones; revisar residuos, intervalos y errores territoriales.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Medir por candidato y territorio el error absoluto de la suma junio–diciembre.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>22</PredecessorUID>
         <Type>1</Type>
@@ -1020,7 +995,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>25</UID>
       <ID>25</ID>
-      <Name>Seleccionar modelos y fijar las decisiones</Name>
+      <Name>Seleccionar configuración por territorio</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -1041,9 +1016,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Gestor y analista.
-Entregable: Configuraciones seleccionadas.
-Criterio: Mejora de WAPE frente a referencia; desempate MAE y simplicidad; sin mejora o ajuste válido, referencia.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Priorizar REF_12 en empates y descartar ajustes inválidos.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>24</PredecessorUID>
         <Type>1</Type>
@@ -1055,7 +1029,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>26</UID>
       <ID>26</ID>
-      <Name>Documentar parámetros y preparar los modelos</Name>
+      <Name>Registrar parámetros y descartes</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -1076,9 +1050,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Registro de ajustes y artefactos.
-Criterio: Guardar versiones, parámetros, intervalos y política de respaldo; completar el reajuste tras la selección. El reajuste final se completa con 4.5; las notas previas no fijan la selección.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Guardar origen, candidato y motivo de descarte de forma reproducible.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>22</PredecessorUID>
         <Type>1</Type>
@@ -1097,7 +1070,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>27</UID>
       <ID>27</ID>
-      <Name>H4. Configuración seleccionada con validación</Name>
+      <Name>H4. Selección temporal reproducible</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -1118,9 +1091,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Modelos candidatos y protocolo congelado.
-Criterio: Verificación académica del entregable; no implica aprobación del MINSA.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Verificar que los meses objetivo quedan fuera del ajuste y de la selección.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>25</PredecessorUID>
         <Type>1</Type>
@@ -1160,14 +1132,13 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Informe final de desempeño y alcance de uso.
-Criterio: Ver criterios de sus tareas e hito.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Métricas retrospectivas, diferencias territoriales y límites de interpretación.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
     </Task>
     <Task>
       <UID>29</UID>
       <ID>29</ID>
-      <Name>Evaluar las configuraciones sobre la prueba 2025</Name>
+      <Name>Evaluar cinco cierres de 2021 a 2025</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -1188,9 +1159,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Programador y analista.
-Entregable: Resultados de prueba independiente de la nueva selección.
-Criterio: Evaluar ambos semestres sin volver a elegir configuraciones con sus resultados; registrar antecedentes de uso.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Comparar la estrategia elegida con REF_12 sobre 125 casos territoriales.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>27</PredecessorUID>
         <Type>1</Type>
@@ -1202,7 +1172,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>30</UID>
       <ID>30</ID>
-      <Name>Analizar intervalos y errores por territorio</Name>
+      <Name>Medir errores en nacimientos y porcentajes</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Mayerling Dayana Pancca Ccalla</Contact>
@@ -1223,9 +1193,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Mayerling Dayana Pancca Ccalla. Rol: Analista de datos.
-Entregable: Reporte de incertidumbre y errores.
-Criterio: MAE/WAPE por departamento y horizonte; cobertura y amplitud de intervalos nominales del 95 %.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Calcular MAE del cierre y WAPE de junio–diciembre, por año y en conjunto.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>29</PredecessorUID>
         <Type>1</Type>
@@ -1237,7 +1206,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>31</UID>
       <ID>31</ID>
-      <Name>Contrastar 2026 parcial y valorar el uso previsto</Name>
+      <Name>Examinar cambios y límites por territorio</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Mayerling Dayana Pancca Ccalla</Contact>
@@ -1258,9 +1227,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Mayerling Dayana Pancca Ccalla. Rol: Analista de datos.
-Entregable: Contraste secundario y límites de interpretación.
-Criterio: Relacionar los volúmenes y sus variaciones con la planificación de servicios y recursos; enero–mayo de 2026 comprende cinco meses.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Revisar el sentido del cambio y contextualizarlo con errores históricos.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>29</PredecessorUID>
         <Type>1</Type>
@@ -1272,7 +1240,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>32</UID>
       <ID>32</ID>
-      <Name>Revisar resultados y decidir la continuidad</Name>
+      <Name>Revisar criterios y utilidad para la decisión</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -1293,9 +1261,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Gestor y analista.
-Entregable: Conclusiones y decisión de evaluación.
-Criterio: Declarar si se supera la referencia; documentar límites y cambios que requieran otra evaluación.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Interpretar mejoras y excepciones; registrar la dependencia del corte del CNV.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>30</PredecessorUID>
         <Type>1</Type>
@@ -1314,7 +1281,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>33</UID>
       <ID>33</ID>
-      <Name>H5. Evaluación y límites documentados</Name>
+      <Name>H5. Evaluación y alcance revisados</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -1335,9 +1302,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Informe final de desempeño y alcance de uso.
-Criterio: Verificación académica del entregable; no implica aprobación del MINSA.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Presentar resultados contrastables con la referencia.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>32</PredecessorUID>
         <Type>1</Type>
@@ -1370,14 +1336,13 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Tablero, pronósticos, informe CRISP-DM y sustentación.
-Criterio: Ver criterios de sus tareas e hito.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Consulta territorial, reproducción y sustentación del pronóstico de cierre.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
     </Task>
     <Task>
       <UID>35</UID>
       <ID>35</ID>
-      <Name>Actualizar modelos y generar la demostración</Name>
+      <Name>Emitir el pronóstico de cierre de 2026</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -1398,9 +1363,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Pronósticos con origen y corte identificados.
-Criterio: Con el corte mayo 2026, producir la demostración junio–noviembre 2026 y mostrar su carácter histórico.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Sumar los registros hasta mayo y la previsión de junio a diciembre.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>33</PredecessorUID>
         <Type>1</Type>
@@ -1412,7 +1376,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>36</UID>
       <ID>36</ID>
-      <Name>Implementar el tablero de consulta</Name>
+      <Name>Preparar la consulta territorial</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -1433,9 +1397,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Prototipo académico.
-Criterio: Consultar histórico, pronóstico, intervalos, origen, métricas y territorio.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Mostrar observados, pronóstico, cierre, modelo seleccionado y corte.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>35</PredecessorUID>
         <Type>1</Type>
@@ -1447,7 +1410,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>37</UID>
       <ID>37</ID>
-      <Name>Elaborar un escenario territorial de uso</Name>
+      <Name>Interpretar un caso departamental</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Mayerling Dayana Pancca Ccalla</Contact>
@@ -1468,9 +1431,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Mayerling Dayana Pancca Ccalla. Rol: Analista de datos.
-Entregable: Ejemplo de interpretación.
-Criterio: Explicar un resultado y qué costos, capacidad y atención serían necesarios para una decisión de recursos.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Relacionar el cambio esperado con una decisión de consejería y seguimiento posparto.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>36</PredecessorUID>
         <Type>1</Type>
@@ -1482,7 +1444,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>38</UID>
       <ID>38</ID>
-      <Name>Redactar el manual de actualización y seguimiento</Name>
+      <Name>Redactar la guía de actualización</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Mayerling Dayana Pancca Ccalla</Contact>
@@ -1503,9 +1465,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Mayerling Dayana Pancca Ccalla. Rol: Analista de datos.
-Entregable: Manual de operación.
-Criterio: Describir actualización de fuente, controles, reestimación, monitoreo y atención de fallos.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Indicar cómo repetir el corte y evaluar el pronóstico al disponer del año completo.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>35</PredecessorUID>
         <Type>1</Type>
@@ -1517,7 +1478,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>39</UID>
       <ID>39</ID>
-      <Name>Comprobar la coherencia y reproducción de la entrega</Name>
+      <Name>Verificar cifras y reproducción de la entrega</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano</Contact>
@@ -1538,9 +1499,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano. Rol: Programador.
-Entregable: Lista de comprobaciones.
-Criterio: Contrastar tablero, resultados e informe; repetir una ejecución y verificar archivos necesarios.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Contrastar los totales del informe con las tablas del piloto.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>36</PredecessorUID>
         <Type>1</Type>
@@ -1559,7 +1519,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>40</UID>
       <ID>40</ID>
-      <Name>Integrar y revisar el informe de las seis fases</Name>
+      <Name>Integrar el informe de las seis fases</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -1580,9 +1540,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Gestor y analista.
-Entregable: Informe final revisado.
-Criterio: Concordancia entre pregunta, objetivos, datos, modelos, evaluación y límites.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Revisar objetivos, evidencias y resultados del rango de 10–19 años.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>37</PredecessorUID>
         <Type>1</Type>
@@ -1601,7 +1560,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>41</UID>
       <ID>41</ID>
-      <Name>Preparar la sustentación y la entrega</Name>
+      <Name>Preparar la sustentación del proyecto</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -1622,9 +1581,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Gestor y analista.
-Entregable: Presentación y archivos finales.
-Criterio: Revisión de ambos integrantes; archivos accesibles y conclusiones acordes con los resultados.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Explicar la problemática territorial, el error y el uso previsto del pronóstico.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>37</PredecessorUID>
         <Type>1</Type>
@@ -1643,7 +1601,7 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
     <Task>
       <UID>42</UID>
       <ID>42</ID>
-      <Name>H6. Entrega y sustentación del proyecto</Name>
+      <Name>H6. Entrega académica y sustentación</Name>
       <Type>1</Type>
       <IsNull>0</IsNull>
       <Contact>Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla</Contact>
@@ -1664,9 +1622,8 @@ Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a 
       <CalendarUID>1</CalendarUID>
       <LevelingCanSplit>0</LevelingCanSplit>
       <Notes>Responsable propuesto: Gersael Rojas Quijano / Mayerling Dayana Pancca Ccalla. Rol: Equipo del proyecto.
-Entregable: Tablero, pronósticos, informe CRISP-DM y sustentación.
-Criterio: Verificación académica del entregable; no implica aprobación del MINSA.
-Plan original conservado: 04/11/2026–04/12/2026. Calendario técnico: lunes a viernes, 08:00–12:00 y 13:00–17:00; 23 días laborables. Las ocho horas son unidades de programación, no una declaración de dedicación real. Esta revisión documental del 30/11 no acredita ejecución ni modifica retrospectivamente el avance.</Notes>
+Entregar informe, archivos de consulta, cronograma y guía de reproducción.
+Calendario académico del 04/11/2026 al 04/12/2026. Las fechas corresponden al plan de trabajo.</Notes>
       <PredecessorLink>
         <PredecessorUID>40</PredecessorUID>
         <Type>1</Type>

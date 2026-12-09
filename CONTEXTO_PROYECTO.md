@@ -1,18 +1,30 @@
 # Maternidad adolescente en el Perú
 
-## Alcance acordado el 9 de diciembre de 2026
+## Problemática y decisión que orientan el trabajo
+
+Entre 2024 y 2025, los nacimientos registrados de madres de 10 a 19 años en el Perú bajaron de 47 265 a 44 144. En ese mismo periodo aumentaron en cinco departamentos. En Ucayali pasaron de 2 605 a 2 831 y en Loreto de 4 590 a 4 659. Al revisar la programación territorial de consejería y seguimiento posparto en mayo, trasladar el descenso nacional a todos los departamentos puede llevar a anticipar cambios en la dirección equivocada. [Panel mensual del CNV por edad y domicilio](Piloto_10_19/panel_mensual_por_edad.csv)
+
+**Pregunta del proyecto.** Al cierre de mayo, ¿cuántos nacidos vivos de madres de 10 a 19 años se esperan de junio a diciembre en cada departamento y con qué precisión se puede estimar el total anual? La decisión metodológica es elegir el pronóstico territorial por su desempeño en cortes anteriores. El trabajo se desarrolla con el CNV del MINSA; la propuesta sobre gasto neonatal quedó archivada en la rama `nacidos-presupuesto`.
+
+## Alcance del piloto
 
 La rama `nacidos-adolecentes` parte de `main`. El objetivo es estimar cuántos nacidos vivos de madres de **10 a 19 años cumplidos al momento del parto** se registrarán al cierre de 2026 en cada uno de los 24 departamentos del Perú y el Callao. Cada fila del CNV representa un nacido vivo. La base carece de un identificador que permita contar madres únicas.
 
-El análisis histórico abarcará los años completos de 2015 a 2025. Se formarán series por mes de nacimiento y departamento de domicilio materno, con un conteo total de 10–19 años y un desglose en **10–14** y **15–19**. Los 15 años pertenecen al segundo grupo. Los registros con domicilio desconocido se conservarán en el conteo nacional y se identificarán por separado al comparar territorios.
+El análisis histórico abarca los años completos de 2015 a 2025. Las series se agrupan por mes de nacimiento y departamento de domicilio materno, con un conteo total de 10–19 años y un desglose en **10–14** y **15–19**. Los 15 años pertenecen al segundo grupo. Los registros con domicilio desconocido se incluyen en el conteo nacional y se identifican por separado al comparar territorios.
 
-En el corte local del CNV, en 2025 se contaron **44 144** nacidos vivos de madres de 10 a 19 años en el país: **1 908** de madres de 10–14 años y **42 236** de madres de 15–19 años. Esta diferencia de volumen justifica examinar la evolución de los dos grupos por separado. Los resultados del piloto exploratorio anterior corresponden exclusivamente al grupo de 15–19 años. La validación y las proyecciones para el rango ampliado quedan pendientes.
+En el corte local del CNV, en 2025 se contaron **44 144** nacidos vivos de madres de 10 a 19 años en el país: **1 908** de madres de 10–14 años y **42 236** de madres de 15–19 años. Esta diferencia de volumen justifica examinar la evolución de los dos grupos por separado. El piloto de esta rama se entrenó y evaluó sobre el rango completo de 10–19 años.
 
-Para la estimación de cierre se sumarán los nacimientos registrados de enero a mayo de 2026 y los pronosticados para junio a diciembre. En la evaluación histórica se reproducirá el mismo corte de mayo para medir si el pronóstico mejora la referencia de repetir los nacimientos de junio a diciembre del año anterior.
+## Estrategia vigente y evidencia
+
+Se selecciona un modelo por territorio entre seis configuraciones ETS, ocho SARIMA y `REF_12`, que repite los mismos meses del año anterior. Se elige el candidato de menor error absoluto acumulado en los dos ejercicios anteriores al corte; la referencia tiene prioridad en caso de empate. Para 2026, se eligió SARIMA en 11 territorios, ETS en 8 y la referencia en 6.
+
+La validación reprodujo el corte de mayo para 25 territorios en cada año de 2021 a 2025. En esos 125 casos, el error absoluto medio fue de **98,70 nacimientos por territorio y año**, frente a **148,14** con la referencia. El error porcentual ponderado (WAPE) se calcula dividiendo la suma de errores absolutos entre los nacimientos observados **de junio a diciembre**: **8,25 %** con la estrategia elegida y **12,38 %** con la referencia. [Métricas verificadas](Piloto_10_19/metricas_ets_sarima.csv)
+
+La proyección nacional al corte del 31 de mayo es de **44 198 nacimientos** en 2026: 18 809 observados y 25 389 previstos. Del total estimado, 44 083 corresponden a los 25 territorios y 115 a domicilio desconocido. La diferencia frente al cierre observado de 2025 es de 54 nacimientos. Para exponer el resultado, conviene hablar de un cierre previsto cercano al de 2025. En el archivo de comparación, filtrar `anio = 2026` y `estrategia = ETS_SARIMA_REF`. [Estimaciones territoriales](Piloto_10_19/comparacion_ets_sarima.csv)
 
 **Fuente de trabajo.** El extracto del MINSA tiene corte al 31 de mayo de 2026. El CSV se almacena fuera de Git. En el espacio de trabajo compartido está en `../proyecto-final-data-mining-minsa/Datos/Originales/DATOS_ABIERTOS_CNV_31052026.CSV`. [Ficha del archivo y huella digital](Datos/Originales/README.md)
 
-**Estado.** Esta rama queda preparada para iniciar después la fase 1 de CRISP-DM. El planteamiento definitivo, los entregables de cada fase y la evaluación del modelo para 10–19 años se desarrollarán fase por fase.
+**Estado.** El [piloto CRISP-DM](Piloto_10_19/Resultados.md) está ejecutado y la [fase 1 de la entrega académica](Fase_01_Comprension_Negocio/Informe_Fase_01_Comprension_del_Negocio_MINSA.md) ya recoge los objetivos, la problemática, los criterios de éxito y el cronograma. El siguiente entregable académico es la comprensión de los datos. El error de 2026 se verificará cuando se disponga del cierre real del CNV.
 
 ## Archivo del proyecto original
 

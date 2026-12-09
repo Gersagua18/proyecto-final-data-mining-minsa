@@ -1,12 +1,18 @@
 # Maternidad adolescente en el Perú: evolución departamental y proyección para 2026
 
-Proyecto académico de Data Mining. En la rama `nacidos-adolecentes` se estudiarán los nacimientos registrados de madres de **10 a 19 años** por departamento de domicilio materno. Se describirá por separado la evolución de los grupos de 10–14 y 15–19 años y se estimará el cierre de 2026 para el grupo completo. [Alcance y estado de las fases](CONTEXTO_PROYECTO.md)
+Proyecto académico de Data Mining. A partir del Certificado de Nacido Vivo (CNV) del MINSA, estimamos cuántos nacimientos de madres de **10 a 19 años** se registrarán en cada departamento del Perú al cierre de 2026. El análisis histórico distingue los grupos de 10–14 y 15–19 años. El pronóstico territorial cubre el grupo completo.
+
+**Resultado de trabajo.** Con datos hasta mayo, el cierre nacional estimado es de **44 198 nacimientos**: 18 809 registrados y 25 389 previstos de junio a diciembre. Para cada territorio se eligió entre ETS, SARIMA y la referencia estacional `REF_12`. En la evaluación de 2021–2025, el error ponderado de los siete meses pronosticados fue **8,25 %**. [Contexto y problemática](CONTEXTO_PROYECTO.md) · [Informe de las seis fases del piloto](Piloto_10_19/Resultados.md) · [Resultados por territorio y estrategia](Piloto_10_19/comparacion_ets_sarima.csv)
 
 **Integrantes:** Gersael Rojas Quijano (gestor y programador) y Mayerling Dayana Pancca Ccalla (analista). Universidad Nacional de Moquegua, Ingeniería de Sistemas e Informática, curso Data Mining, VII ciclo. Docente: Wildon Rojas Paucar.
 
+## Fase 1. Comprensión del negocio
+
+El informe desarrolla la problemática territorial, la decisión que se propone tomar en mayo, los criterios de éxito y el plan de las seis fases. [Informe en PDF](Fase_01_Comprension_Negocio/Informe_Fase_01_Comprension_del_Negocio_MINSA.pdf) · [Versión editable en Word](Fase_01_Comprension_Negocio/Informe_Fase_01_Comprension_del_Negocio_MINSA.docx) · [Cronograma de Microsoft Project](Fase_01_Comprension_Negocio/cronograma/Cronograma_final.mpp)
+
 ## Material de referencia heredado de main
 
-Los informes, modelos, resultados e instrucciones de ejecución que siguen corresponden al proyecto original de nacidos vivos de todas las edades maternas. Las seis fases de la investigación sobre maternidad adolescente están pendientes.
+El [piloto de maternidad adolescente](Piloto_10_19/Resultados.md) incluye las seis fases, la validación histórica y el pronóstico 2026. Las instrucciones que siguen corresponden a los materiales heredados del proyecto original de todas las edades maternas.
 
 ### Revisión integral — 7 de diciembre de 2026
 

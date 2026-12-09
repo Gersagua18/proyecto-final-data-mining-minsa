@@ -1,0 +1,27 @@
+﻿anio,codigo,departamento,metodo,observados_ene_may,previstos_jun_dic,cierre_estimado,cierre_anterior,variacion_frente_a_2025,mae_historico_2021_2025
+2026,01,Amazonas,mismos_meses,407,560,967,974,-7,95.8
+2026,02,Áncash,ajuste_interanual,633,896,1529,1541,-12,113.4
+2026,03,Apurímac,ETS,217,321,538,533,5,31.4
+2026,04,Arequipa,ajuste_interanual,307,422,729,848,-119,50.6
+2026,05,Ayacucho,ETS,408,590,998,993,5,70.4
+2026,06,Cajamarca,ETS,1237,1771,3008,2878,130,131.8
+2026,07,Callao,ETS,433,582,1015,951,64,22.6
+2026,08,Cusco,ajuste_interanual,598,801,1399,1530,-131,90.4
+2026,09,Huancavelica,ajuste_interanual,296,417,713,713,0,86.8
+2026,10,Huánuco,ETS,686,981,1667,1688,-21,117.8
+2026,11,Ica,ajuste_interanual,585,738,1323,1314,9,40.4
+2026,12,Junín,ajuste_interanual,1016,1378,2394,2326,68,232.6
+2026,13,La Libertad,ajuste_interanual,1380,1938,3318,3171,147,262.0
+2026,14,Lambayeque,ajuste_interanual,754,967,1721,1710,11,137.4
+2026,15,Lima,ajuste_interanual,2791,3711,6502,6695,-193,329.4
+2026,16,Loreto,ETS,2081,2908,4989,4659,330,259.2
+2026,17,Madre de Dios,mismos_meses,221,312,533,512,21,37.2
+2026,18,Moquegua,mismos_meses,32,62,94,106,-12,18.8
+2026,19,Pasco,mismos_meses,263,309,572,522,50,37.6
+2026,20,Piura,ETS,1483,2144,3627,3586,41,289.4
+2026,21,Puno,ajuste_interanual,346,460,806,894,-88,87.8
+2026,22,San Martín,ETS,1070,1457,2527,2350,177,173.4
+2026,23,Tacna,mismos_meses,77,85,162,157,5,8.2
+2026,24,Tumbes,mismos_meses,229,293,522,540,-18,75.0
+2026,25,Ucayali,ETS,1213,1652,2865,2831,34,292.6
+2026,ND,Domicilio desconocido,ETS,46,70,116,122,-6,23.6
